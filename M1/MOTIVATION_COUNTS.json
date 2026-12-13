@@ -1,0 +1,440 @@
+{
+  "release": "https://github.com/EthanY666999/statistical-comparability-benchmark/releases/tag/archive-2026-12-13",
+  "archive_sha256": "17bf6808b5107a7fac5881277a7251453a64ce7ef13e9fc0c9f49e25b2a50158",
+  "checked_members": {
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/001.txt": {
+      "bytes": 196,
+      "sha256": "7f28993c20ac1a12361bc4ab0ba8781ef4256779afd354d0743325b48fbc3b11"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/002.txt": {
+      "bytes": 194,
+      "sha256": "990d5957eaf31a2312e34389e62c8bc987929d512f2a04a3f586870a95b090b8"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/003.txt": {
+      "bytes": 163,
+      "sha256": "e27a2a98e017f98bb6d2a589afcd82d4ec11c9d12c41c6fcbadb9343a4cb1f60"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/004.txt": {
+      "bytes": 166,
+      "sha256": "9bbf6e54c3e4212047f8825d991caceaa07370f2a517dba7fdea65fc8dca8ffd"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6-luna/codex-direct/001.txt": {
+      "bytes": 170,
+      "sha256": "153a79381061cb6d04814c9c94f5e7217aa61b90cadc82b5de9af85845d65571"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6-luna/codex-direct/002.txt": {
+      "bytes": 163,
+      "sha256": "45327877d2d35e8bbc99fda43290b9b4690933d903b64a8757e091025b96b1db"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6-luna/codex-direct/003.txt": {
+      "bytes": 168,
+      "sha256": "7ddd8fd39495b573fcc41693d0d62dff289c8a98089a2a272cbc7de2a85b6d74"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6-luna/codex-direct/004.txt": {
+      "bytes": 177,
+      "sha256": "c99dd83b2ce6374bf23a35f9a22c1734f206c98494e6832e7de4ef58d93ecd7b"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.1-sol/codex-direct/001.txt": {
+      "bytes": 206,
+      "sha256": "239bbb5589789780b47e5b64ba892231bf06abb54639d0335b109ae5077ded6c"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.1-sol/codex-direct/002.txt": {
+      "bytes": 199,
+      "sha256": "86c23daed52af132c6d93fc159f016e9105605715ba2da837de9287ddc2771cd"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.1-sol/codex-direct/003.txt": {
+      "bytes": 199,
+      "sha256": "719a18bc0c212fe7ba4ee8b11816be6a8303b97dd5cc2447eca687849f863fc7"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.1-sol/codex-direct/004.txt": {
+      "bytes": 202,
+      "sha256": "c7297a42c58938d4765c49793a464997ca03fe71d2a44f7608af5eb437899dc4"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.2-sol/codex-direct/001.txt": {
+      "bytes": 206,
+      "sha256": "239bbb5589789780b47e5b64ba892231bf06abb54639d0335b109ae5077ded6c"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.2-sol/codex-direct/002.txt": {
+      "bytes": 199,
+      "sha256": "86c23daed52af132c6d93fc159f016e9105605715ba2da837de9287ddc2771cd"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.2-sol/codex-direct/003.txt": {
+      "bytes": 199,
+      "sha256": "719a18bc0c212fe7ba4ee8b11816be6a8303b97dd5cc2447eca687849f863fc7"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6.2-sol/codex-direct/004.txt": {
+      "bytes": 202,
+      "sha256": "c7297a42c58938d4765c49793a464997ca03fe71d2a44f7608af5eb437899dc4"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/qwen3.8-flash/mixed-v2/001.txt": {
+      "bytes": 249,
+      "sha256": "cf1ad3435838c255e035885ea2d992145c3f0ac4f84c5945b49171422b3d37e9"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/qwen3.8-flash/mixed-v2/002.txt": {
+      "bytes": 247,
+      "sha256": "fd81c1446680d650afd91f240940c085d6bce6c3bec59aff1ed2e3339fe61867"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/qwen3.8-flash/mixed-v2/003.txt": {
+      "bytes": 247,
+      "sha256": "cb30aeaf212f1956ca3d3f2dcaa5a5e8489103df7ebad637f35b6ac154077b0a"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/qwen3.8-flash/mixed-v2/004.txt": {
+      "bytes": 250,
+      "sha256": "fa584e89c5f14efbe8cb780966b6e5b7e8b39c7c82888a4463c6593a6d2ac207"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/001.txt": {
+      "bytes": 170,
+      "sha256": "9b38644cde9a53b28d89ed81b00760af504fb07041fb02fe03289cf94c1dd16f"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/002.txt": {
+      "bytes": 168,
+      "sha256": "30fd151c15f96743201168cd037566f6c764b27d52c09cef61bcb0405da7e516"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/deepseek-v4.1-flash-1017/mixed-v2/004.txt": {
+      "bytes": 161,
+      "sha256": "45d15215fb6b4ed6cc7f2f22f71fe2f78c0dc415fffa44c08196645d81999ef7"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6-luna/codex-direct/001.txt": {
+      "bytes": 177,
+      "sha256": "daf59d57443fb6a2485876913c009613ac87aa8dfff4a3f5bc7b058cf7b2a920"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6-luna/codex-direct/002.txt": {
+      "bytes": 168,
+      "sha256": "30fd151c15f96743201168cd037566f6c764b27d52c09cef61bcb0405da7e516"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6-luna/codex-direct/003.txt": {
+      "bytes": 178,
+      "sha256": "cbbda6578f99be79b9a53d23156f1afcbdd5856d5f1e7fc6b2726c8a009668ce"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6-luna/codex-direct/004.txt": {
+      "bytes": 172,
+      "sha256": "fdfc9c199bbd7c951b4c6d38ff057434d96e3a8aefa68b503efd081b0c939e4c"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.1-sol/codex-direct/001.txt": {
+      "bytes": 206,
+      "sha256": "7606cd74ba6472f7c9b57f995130d963d9b727bfcc15b6d55b6bc77c76e7129b"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.1-sol/codex-direct/002.txt": {
+      "bytes": 204,
+      "sha256": "ef3d63e4cdd377dd75270115bbc957270ba6dd7cbdf802aa5d7df6f8ed2e5ac1"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.1-sol/codex-direct/003.txt": {
+      "bytes": 204,
+      "sha256": "38c4743ccab213d742993eb37381cd867cb0eeafae2876d4f05a97707b5a33f1"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.1-sol/codex-direct/004.txt": {
+      "bytes": 192,
+      "sha256": "6cbb9349436c121bb2d882fb2206272080a365879457afb1c1bbd9f11060169f"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.2-sol/codex-direct/001.txt": {
+      "bytes": 206,
+      "sha256": "7606cd74ba6472f7c9b57f995130d963d9b727bfcc15b6d55b6bc77c76e7129b"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.2-sol/codex-direct/002.txt": {
+      "bytes": 204,
+      "sha256": "ef3d63e4cdd377dd75270115bbc957270ba6dd7cbdf802aa5d7df6f8ed2e5ac1"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.2-sol/codex-direct/003.txt": {
+      "bytes": 204,
+      "sha256": "38c4743ccab213d742993eb37381cd867cb0eeafae2876d4f05a97707b5a33f1"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6.2-sol/codex-direct/004.txt": {
+      "bytes": 192,
+      "sha256": "6cbb9349436c121bb2d882fb2206272080a365879457afb1c1bbd9f11060169f"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/qwen3.8-flash/mixed-v2/001.txt": {
+      "bytes": 254,
+      "sha256": "0ef5503b81a42013bef71cdce1c598314bf9c9ddb92163c33d970f35a360cb0b"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/qwen3.8-flash/mixed-v2/002.txt": {
+      "bytes": 252,
+      "sha256": "a7e0fc9c3a3a7ff001e8bccebb83d5413e3e3e180161a8cf9571590e969052f6"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/qwen3.8-flash/mixed-v2/003.txt": {
+      "bytes": 252,
+      "sha256": "a8f1d9880bfb5efd4df5237ea4b0aabf529efbeb70a99e815c3fb01dfab0233c"
+    },
+    "responses/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/qwen3.8-flash/mixed-v2/004.txt": {
+      "bytes": 240,
+      "sha256": "24e120110deaa9ed776972006b3469ab497416328a0ef0d503188974fd4f7036"
+    },
+    "results/direct-coverage.json": {
+      "bytes": 161052,
+      "sha256": "e545ffa567de0b04682780e2448caf855591bab66ea4df6cf2f1595ab0a3c737"
+    },
+    "results/mixed-evidence-cross-model.json": {
+      "bytes": 9656,
+      "sha256": "9c3adc1a461ba9388e1a1b27e515712f53ee097014c14c711ed987845092dec4"
+    },
+    "results/mixed-evidence-deepseek-low.json": {
+      "bytes": 11299,
+      "sha256": "0b6350df454dcdab23de3e12fcd401324294586086e3e04010a22113ddaade64"
+    },
+    "results/mixed-evidence-deepseek-none.json": {
+      "bytes": 11268,
+      "sha256": "5d931c9dde072dd984de1d3cb16a596a7a5bb320d71df4c452bc0e61d190aee3"
+    },
+    "results/mixed-evidence-gpt.json": {
+      "bytes": 5766,
+      "sha256": "1aa1b2ffaa78abc8247aa1173a3bcedff2ca184b3388644e207c0b861e838a59"
+    },
+    "results/mixed-evidence-opus.json": {
+      "bytes": 9791,
+      "sha256": "f07cb7ea7b86716b9e733ea816bfdf3a0ba4f261478d4f63e6ddbc6c6cb2de19"
+    },
+    "results/mixed-evidence-qwen.json": {
+      "bytes": 10786,
+      "sha256": "9e2a11e608ad90ed2405881bf62ffd6d1db7ec4f6139f19fc9ebe5d7167f8d21"
+    },
+    "results/mixed-evidence-sonnet.json": {
+      "bytes": 9792,
+      "sha256": "349f936cfdb20b563c7860a968e6f6caf0650fe2f1ed2498fd55122dd9bdb329"
+    },
+    "results/scores/scb-v3-evidence-mixed-v2-full-a-24-opaque-direct/gpt-6-luna.json": {
+      "bytes": 4399,
+      "sha256": "94467e0a377063d16f38d58df012de274f956ddcac826d721a25bd9414ad351f"
+    },
+    "results/scores/scb-v3-evidence-mixed-v2-full-b-24-opaque-direct/gpt-6-luna.json": {
+      "bytes": 4418,
+      "sha256": "296999763bbe69cdceef8b4172971cbe69c47b6f53b5c0af2261cede904c68d8"
+    }
+  },
+  "models": [
+    {
+      "model": "GPT-6 Luna",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 50,
+          "invalid": 65
+        },
+        "invalid": {
+          "insufficient": 1,
+          "invalid": 151,
+          "valid": 23
+        },
+        "valid": {
+          "insufficient": 3,
+          "invalid": 16,
+          "valid": 91
+        }
+      },
+      "paired_confusion": {
+        "insufficient": {
+          "insufficient": 1
+        },
+        "invalid": {
+          "insufficient": 7,
+          "invalid": 4
+        }
+      },
+      "paired_flip_correct": 7,
+      "paired_sham_correct": 8,
+      "paired_cross_check": "raw public replies"
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 63,
+          "invalid": 52
+        },
+        "invalid": {
+          "invalid": 173,
+          "valid": 2
+        },
+        "valid": {
+          "invalid": 1,
+          "valid": 109
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 12
+        }
+      },
+      "paired_flip_correct": 12,
+      "paired_sham_correct": 12,
+      "paired_cross_check": "raw public replies"
+    },
+    {
+      "model": "GPT-6.1 Terra",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 78,
+          "invalid": 37
+        },
+        "invalid": {
+          "invalid": 172,
+          "valid": 3
+        },
+        "valid": {
+          "insufficient": 2,
+          "valid": 108
+        }
+      },
+      "paired_confusion": null,
+      "paired_flip_correct": null,
+      "paired_sham_correct": null,
+      "paired_cross_check": null
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 34,
+          "invalid": 81
+        },
+        "invalid": {
+          "invalid": 174,
+          "valid": 1
+        },
+        "valid": {
+          "invalid": 1,
+          "valid": 109
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 12
+        }
+      },
+      "paired_flip_correct": 12,
+      "paired_sham_correct": 12,
+      "paired_cross_check": "raw public replies"
+    },
+    {
+      "model": "Qwen 3.8 Flash",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 25,
+          "invalid": 90
+        },
+        "invalid": {
+          "invalid": 167,
+          "valid": 8
+        },
+        "valid": {
+          "insufficient": 1,
+          "invalid": 2,
+          "valid": 107
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 11,
+          "invalid": 1
+        }
+      },
+      "paired_flip_correct": 11,
+      "paired_sham_correct": 12,
+      "paired_cross_check": "raw public replies"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 32,
+          "invalid": 69,
+          "unscored": 14
+        },
+        "invalid": {
+          "invalid": 156,
+          "unscored": 14,
+          "valid": 5
+        },
+        "valid": {
+          "unscored": 8,
+          "valid": 102
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 3,
+          "invalid": 6,
+          "unparsed": 2
+        },
+        "unparsed": {
+          "invalid": 1
+        }
+      },
+      "paired_flip_correct": 3,
+      "paired_sham_correct": 9,
+      "paired_cross_check": "raw public replies"
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 91,
+          "invalid": 23,
+          "unscored": 1
+        },
+        "invalid": {
+          "insufficient": 3,
+          "invalid": 162,
+          "unscored": 1,
+          "valid": 9
+        },
+        "valid": {
+          "insufficient": 1,
+          "invalid": 1,
+          "valid": 108
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 7,
+          "invalid": 5
+        }
+      },
+      "paired_flip_correct": 7,
+      "paired_sham_correct": 11,
+      "paired_cross_check": "public detailed cross-arm confusion"
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "natural_confusion": {
+        "insufficient": {
+          "insufficient": 84,
+          "invalid": 31
+        },
+        "invalid": {
+          "insufficient": 1,
+          "invalid": 167,
+          "valid": 7
+        },
+        "valid": {
+          "insufficient": 1,
+          "invalid": 1,
+          "valid": 108
+        }
+      },
+      "paired_confusion": {
+        "invalid": {
+          "insufficient": 7,
+          "invalid": 5
+        }
+      },
+      "paired_flip_correct": 7,
+      "paired_sham_correct": 11,
+      "paired_cross_check": "public detailed cross-arm confusion"
+    },
+    {
+      "model": "DeepSeek V4.1 Flash (none)",
+      "natural_confusion": null,
+      "paired_confusion": {
+        "insufficient": {
+          "insufficient": 1,
+          "invalid": 1
+        },
+        "invalid": {
+          "insufficient": 5,
+          "invalid": 5
+        }
+      },
+      "paired_flip_correct": 5,
+      "paired_sham_correct": 10,
+      "paired_cross_check": "public detailed cross-arm confusion"
+    }
+  ]
+}

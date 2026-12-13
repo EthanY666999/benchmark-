@@ -1,0 +1,24 @@
+{
+  "h3.a.journal.jsonl": {
+    "planned": 12800,
+    "terminal": 2439,
+    "outcomes": {
+      "success": 2439
+    },
+    "stop_responses": {
+      "401": 1
+    },
+    "outstanding": 0
+  },
+  "h3.b.journal.jsonl": {
+    "planned": 12800,
+    "terminal": 2348,
+    "outcomes": {
+      "success": 2348
+    },
+    "stop_responses": {
+      "401": 1
+    },
+    "outstanding": 0
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "mode": "completed_main_stage_2",
+  "replayed_at_utc": "2026-12-13T14:17:54.416239+00:00",
+  "freeze_sha256": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "frozen_at_utc": "2026-12-13T13:03:53+00:00",
+  "verified_frozen_files": 25,
+  "blocks": {
+    "main.a": {
+      "plan": "plans/main.a.jsonl",
+      "journal": "runs/main.a.journal.jsonl",
+      "scheduled": 25596,
+      "terminal": 25596,
+      "status": "complete",
+      "snapshot_bytes": 119329706,
+      "journal_sha256": "e87a86dcf356afcd454b82ae8cfd852850f72be485b7c17ccd8f82299b4ffde1",
+      "valid": 25513,
+      "terminal_by_model": {
+        "deepseek-v4-pro-0813": 1734,
+        "MiniMax-M3.1-Flash": 4626,
+        "qwen3.8-flash": 4676,
+        "glm-5.4": 1718,
+        "qwen3.8-max": 1776,
+        "MiniMax-M4": 1753,
+        "deepseek-v4.1-flash": 4673,
+        "glm-5.3-flash": 4640
+      },
+      "failures_by_reason": {
+        "finish_length": 72,
+        "invalid_json_output": 11
+      }
+    },
+    "main.b": {
+      "plan": "plans/main.b.jsonl",
+      "journal": "runs/main.b.journal.jsonl",
+      "scheduled": 25596,
+      "terminal": 25596,
+      "status": "complete",
+      "snapshot_bytes": 120504654,
+      "journal_sha256": "9ede611cf1afdac3aa5e01b94336be4eca76ff0a245d2f2b47414d50809fe62f",
+      "valid": 25479,
+      "terminal_by_model": {
+        "MiniMax-M3.1-Flash": 4722,
+        "deepseek-v4.1-flash": 4675,
+        "qwen3.8-flash": 4672,
+        "glm-5.3-flash": 4708,
+        "deepseek-v4-pro-0813": 1716,
+        "qwen3.8-max": 1674,
+        "MiniMax-M4": 1697,
+        "glm-5.4": 1732
+      },
+      "failures_by_reason": {
+        "finish_length": 101,
+        "invalid_json_output": 15,
+        "retryable_transport": 1
+      }
+    },
+    "h3.a": {
+      "plan": "plans/h3.a.jsonl",
+      "journal": "runs/h3.a.journal.jsonl",
+      "scheduled": 12800,
+      "terminal": null,
+      "status": "omitted_from_stage_2",
+      "journal_present": true
+    },
+    "h3.b": {
+      "plan": "plans/h3.b.jsonl",
+      "journal": "runs/h3.b.journal.jsonl",
+      "scheduled": 12800,
+      "terminal": null,
+      "status": "omitted_from_stage_2",
+      "journal_present": true
+    },
+    "repeat": {
+      "plan": "plans/repeat.jsonl",
+      "journal": "runs/repeat.journal.jsonl",
+      "scheduled": 5016,
+      "terminal": null,
+      "status": "omitted_from_stage_2",
+      "journal_present": false
+    },
+    "effort": {
+      "plan": "plans/effort.jsonl",
+      "journal": "runs/effort.journal.jsonl",
+      "scheduled": 800,
+      "terminal": null,
+      "status": "omitted_from_stage_2",
+      "journal_present": false
+    }
+  },
+  "figures": {
+    "a_sdt.png": "figures/a_sdt.png",
+    "b_recall.png": "figures/b_recall.png",
+    "c_prompt_intervention.png": null,
+    "d_rankings.png": "figures/d_rankings.png"
+  },
+  "interim": true,
+  "estimate_status": "provisional_stage_2",
+  "missing_blocks": [
+    "h3.a",
+    "h3.b",
+    "repeat",
+    "effort"
+  ],
+  "holm_scope": "Use the frozen five-test family. H3 family members are unestimable in this replay, so stage-2 inference is provisional.",
+  "natural_source_sensitivity": {
+    "excluding_healthfc": "confirm.no_healthfc.json",
+    "single_source": "confirm.by_natural_source.json"
+  },
+  "pricing_reconciliation": "confirm.costs.json"
+}

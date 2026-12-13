@@ -1,0 +1,173 @@
+{
+  "currency": "CNY",
+  "authorized_budget_upper_cny": 5000,
+  "basis": "Actual key-wide provider quota delta divided by quota_per_cny. Shared use of the same key may contribute. Individual charges are only asserted if separately reconciled.",
+  "provider_key_cumulative_delta_cny": "105.79972",
+  "checkpoints": [
+    {
+      "read_at_utc": "2026-12-13T12:22:52.631155+00:00",
+      "checkpoint": "before_first_smoke",
+      "quota_per_cny": 500000,
+      "used_quota": 0
+    },
+    {
+      "read_at_utc": "2026-12-13T12:29:54.790Z",
+      "checkpoint": "after_smoke",
+      "quota_per_cny": 500000,
+      "used_quota": 976
+    },
+    {
+      "read_at_utc": "2026-12-13T12:42:20.806Z",
+      "checkpoint": "after_development",
+      "quota_per_cny": 500000,
+      "used_quota": 475443
+    },
+    {
+      "read_at_utc": "2026-12-13T12:47:13.564Z",
+      "checkpoint": "after_calibration",
+      "quota_per_cny": 500000,
+      "used_quota": 616728
+    },
+    {
+      "read_at_utc": "2026-12-13T13:04:58.227Z",
+      "checkpoint": "before_confirmation",
+      "quota_per_cny": 500000,
+      "used_quota": 653623
+    },
+    {
+      "read_at_utc": "2026-12-13T14:11:43.657Z",
+      "checkpoint": "after_main_before_h3",
+      "quota_per_cny": 500000,
+      "used_quota": 45153151
+    },
+    {
+      "read_at_utc": "2026-12-13T14:23:52.215Z",
+      "checkpoint": "h3_quota_stop",
+      "quota_per_cny": 500000,
+      "used_quota": 52771243
+    },
+    {
+      "read_at_utc": "2026-12-13T14:32:00.633Z",
+      "checkpoint": "payment_block_verified",
+      "quota_per_cny": 500000,
+      "used_quota": 52899860
+    },
+    {
+      "read_at_utc": "2026-12-13T14:45:28.961Z",
+      "checkpoint": "before_h3_resume_after_recharge",
+      "quota_per_cny": 500000,
+      "used_quota": 52899860
+    }
+  ],
+  "local_attempt_usage_per_model": {
+    "MiniMax-M3.1-Flash": {
+      "attempts": 9963,
+      "terminal": 9961,
+      "reported_usage": 9961,
+      "unreported_usage": 2,
+      "prompt_tokens": 4313388,
+      "completion_tokens": 1925905,
+      "reasoning_tokens": 1816753,
+      "reported_reasoning_tokens": 9961,
+      "cached_prompt_tokens": 2662896,
+      "reported_cached_tokens": 9961
+    },
+    "MiniMax-M4": {
+      "attempts": 4061,
+      "terminal": 4061,
+      "reported_usage": 4061,
+      "unreported_usage": 0,
+      "prompt_tokens": 1725083,
+      "completion_tokens": 768227,
+      "reasoning_tokens": 731419,
+      "reported_reasoning_tokens": 4032,
+      "cached_prompt_tokens": 1102540,
+      "reported_cached_tokens": 4061
+    },
+    "deepseek-v4-pro-0813": {
+      "attempts": 4046,
+      "terminal": 4038,
+      "reported_usage": 4038,
+      "unreported_usage": 8,
+      "prompt_tokens": 1757394,
+      "completion_tokens": 1491158,
+      "reasoning_tokens": 1448466,
+      "reported_reasoning_tokens": 4038,
+      "cached_prompt_tokens": 0,
+      "reported_cached_tokens": 4038
+    },
+    "deepseek-v4.1-flash": {
+      "attempts": 10514,
+      "terminal": 10514,
+      "reported_usage": 10514,
+      "unreported_usage": 0,
+      "prompt_tokens": 3063244,
+      "completion_tokens": 2199250,
+      "reasoning_tokens": 2094627,
+      "reported_reasoning_tokens": 10514,
+      "cached_prompt_tokens": 1323520,
+      "reported_cached_tokens": 10514
+    },
+    "glm-5.3-flash": {
+      "attempts": 10681,
+      "terminal": 10555,
+      "reported_usage": 10555,
+      "unreported_usage": 126,
+      "prompt_tokens": 2645770,
+      "completion_tokens": 4493425,
+      "reasoning_tokens": 4403544,
+      "reported_reasoning_tokens": 10555,
+      "cached_prompt_tokens": 99200,
+      "reported_cached_tokens": 10555
+    },
+    "glm-5.4": {
+      "attempts": 4063,
+      "terminal": 4063,
+      "reported_usage": 4063,
+      "unreported_usage": 0,
+      "prompt_tokens": 1470535,
+      "completion_tokens": 944432,
+      "reasoning_tokens": 907260,
+      "reported_reasoning_tokens": 4063,
+      "cached_prompt_tokens": 983680,
+      "reported_cached_tokens": 4063
+    },
+    "minimax-m3": {
+      "attempts": 10,
+      "terminal": 10,
+      "reported_usage": 10,
+      "unreported_usage": 0,
+      "prompt_tokens": 4270,
+      "completion_tokens": 1263,
+      "reasoning_tokens": 1155,
+      "reported_reasoning_tokens": 10,
+      "cached_prompt_tokens": 1792,
+      "reported_cached_tokens": 10
+    },
+    "qwen3.8-flash": {
+      "attempts": 10557,
+      "terminal": 10552,
+      "reported_usage": 10552,
+      "unreported_usage": 5,
+      "prompt_tokens": 3224803,
+      "completion_tokens": 3530632,
+      "reasoning_tokens": 3400068,
+      "reported_reasoning_tokens": 10552,
+      "cached_prompt_tokens": 0,
+      "reported_cached_tokens": 10552
+    },
+    "qwen3.8-max": {
+      "attempts": 4086,
+      "terminal": 4052,
+      "reported_usage": 4051,
+      "unreported_usage": 35,
+      "prompt_tokens": 1221978,
+      "completion_tokens": 1350056,
+      "reasoning_tokens": 1304289,
+      "reported_reasoning_tokens": 4051,
+      "cached_prompt_tokens": 4352,
+      "reported_cached_tokens": 4051
+    }
+  },
+  "public_used_quota_basis": "Change from first recorded checkpoint. Absolute account balances are omitted."
+}

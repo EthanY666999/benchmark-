@@ -1,0 +1,35 @@
+{
+  "files": {
+    "gpt-6-luna.plan.jsonl": {
+      "channel": "codex",
+      "rows": 600,
+      "sha256": "94c11ae157b0bb6a6f8f49290cbf708c8f2ee3791443af6648cbcd314586fc52"
+    },
+    "gpt-6.1-sol.plan.jsonl": {
+      "channel": "codex",
+      "rows": 600,
+      "sha256": "dac2cd9736f6c5e0b10f83d3ed94bb13ea9c53ea6813e696d97bfb0861ab92be"
+    }
+  },
+  "matrix": "exploratory_secondary",
+  "models": [
+    "gpt-6-luna",
+    "gpt-6.1-sol"
+  ],
+  "planned_requests": 1200,
+  "rows_by_condition": {
+    "CLAIM-ONLY": 150,
+    "FULL": 150,
+    "NATURAL": 150,
+    "OMIT-EI": 50,
+    "OMIT-NEI": 100
+  },
+  "rows_per_model": 600,
+  "scope_change": "Use GPT-6 Luna and GPT-6.1 Sol; postpone Claude.",
+  "source_exploratory_manifest": "../EXPLORATORY_PLAN_MANIFEST.json",
+  "source_exploratory_manifest_sha256": "dec82076a4b6ab910afd6aa06a56e477ed79ef28cd400ab04a6e9627f8eed858",
+  "source_freeze_manifest_sha256": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "source_stimulus_plan": "../gpt-6-luna.plan.jsonl",
+  "source_stimulus_plan_sha256": "d20911107016bf2b91f3801b55f1c1005ded518265f7e125a4b779c351d21791",
+  "status": "planned_only_no_calls"
+}

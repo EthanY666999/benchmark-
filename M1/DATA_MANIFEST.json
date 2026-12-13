@@ -1,0 +1,542 @@
+{
+  "created_at_utc": "2026-12-13T12:19:45.541398+00:00",
+  "status": "stage_0_materials_built_not_confirmation_preregistration",
+  "material_sampling_seed": 1182071,
+  "main_dataset": {
+    "dataset": "SufficientFacts",
+    "official_loader_version": "1.1.0",
+    "official_catalog_url": "https://huggingface.co/datasets/copenlu/sufficient_facts",
+    "official_catalog_revision": "58d5b361e47265cf85f2334800c66d9bb485029e",
+    "data_upstream_git_commit": "1fbc36364f5639d294299784958599fda0978472",
+    "data_upstream_commit_timestamp": "2024-11-08T10:45:06+01:00",
+    "primary_paper": "https://aclanthology.org/2022.tacl-1.43/",
+    "license_as_published": "MIT",
+    "license_evidence": "https://huggingface.co/datasets/copenlu/sufficient_facts/blob/main/sufficient_facts.py",
+    "catalog_size_discrepancy": "Dataset card lists 2600. The actual published rows and paper Table 3 give 3000 (the JSONL contains 600 instead of 400 sentence-level rows in each of FEVER and HoVer).",
+    "all_fields": [
+      "agreement",
+      "claim",
+      "evidence",
+      "label_after",
+      "label_before",
+      "removed",
+      "text_orig",
+      "type"
+    ],
+    "data_files": [
+      {
+        "relative_path": "data/raw/sufficient_facts/fever_sufficient_facts.jsonl",
+        "source": "https://raw.githubusercontent.com/copenlu/sufficient_facts/1fbc36364f5639d294299784958599fda0978472/data/sufficient_facts/fever_sufficient_facts.jsonl",
+        "sha256": "c6b8910a3d4a358140ed0bd4fdbb5f94acf957c37b80b4732a1c0577e5979532",
+        "bytes": 1002985,
+        "dataset": "fever",
+        "rows": 1200,
+        "unique_claims_exact": 1196,
+        "unique_claims_nfkc_casefold_whitespace": 1196,
+        "unique_exact_claim_full_pairs_under_normalized_claim_key": 1196,
+        "conflicting_original_label_full_pairs": 0,
+        "unique_whitespace_insensitive_claim_omit_pairs_under_normalized_claim_key": 1197,
+        "conflicting_binary_human_label_omit_pairs": 0,
+        "label_before": {
+          "REFUTES": 502,
+          "SUPPORTS": 698
+        },
+        "label_after": {
+          "NOT ENOUGH": 841,
+          "ENOUGH -- REPEATED": 57,
+          "ENOUGH -- IRRELEVANT": 302
+        },
+        "omission_level": {
+          "constituent": 600,
+          "sentence": 600
+        },
+        "legacy_ensemble_selection_tags": {
+          "agree_ei": 400,
+          "all_nei": 200,
+          "disagree": 400,
+          "agree_nei": 200
+        },
+        "title_strings_in_full": 969,
+        "retained_evidence_pair_count_distribution": {
+          "1": 1130,
+          "2": 44,
+          "3": 13,
+          "19": 1,
+          "4": 5,
+          "5": 3,
+          "10": 1,
+          "6": 1,
+          "7": 2
+        },
+        "omitted_projection_vs_published_evidence_render_check": {
+          "whitespace_runs_differ": 1200
+        }
+      },
+      {
+        "relative_path": "data/raw/sufficient_facts/hover_sufficient_facts.jsonl",
+        "source": "https://raw.githubusercontent.com/copenlu/sufficient_facts/1fbc36364f5639d294299784958599fda0978472/data/sufficient_facts/hover_sufficient_facts.jsonl",
+        "sha256": "60ccd362b68fbb30f74f91c6a2240f0a35fe7fb9f48d59e914e15f33488d0950",
+        "bytes": 1851488,
+        "dataset": "hover",
+        "rows": 1200,
+        "unique_claims_exact": 829,
+        "unique_claims_nfkc_casefold_whitespace": 829,
+        "unique_exact_claim_full_pairs_under_normalized_claim_key": 1158,
+        "conflicting_original_label_full_pairs": 0,
+        "unique_whitespace_insensitive_claim_omit_pairs_under_normalized_claim_key": 1191,
+        "conflicting_binary_human_label_omit_pairs": 0,
+        "label_before": {
+          "SUPPORTS": 600,
+          "SUPPORTED": 600
+        },
+        "label_after": {
+          "NOT ENOUGH": 948,
+          "ENOUGH -- IRRELEVANT": 231,
+          "ENOUGH -- REPEATED": 21
+        },
+        "omission_level": {
+          "sentence": 600,
+          "constituent": 600
+        },
+        "legacy_ensemble_selection_tags": {
+          "agree_ei": 400,
+          "agree_nei": 200,
+          "disagree": 400,
+          "all_nei": 200
+        },
+        "title_strings_in_full": 1938,
+        "retained_evidence_pair_count_distribution": {
+          "2": 327,
+          "3": 431,
+          "4": 257,
+          "1": 82,
+          "9": 1,
+          "5": 80,
+          "6": 19,
+          "7": 3
+        },
+        "omitted_projection_vs_published_evidence_render_check": {
+          "whitespace_runs_differ": 676,
+          "whitespace_positions_differ": 475,
+          "identical": 49
+        }
+      },
+      {
+        "relative_path": "data/raw/sufficient_facts/vitaminc_sufficient_facts.jsonl",
+        "source": "https://raw.githubusercontent.com/copenlu/sufficient_facts/1fbc36364f5639d294299784958599fda0978472/data/sufficient_facts/vitaminc_sufficient_facts.jsonl",
+        "sha256": "be196f486a4cd0fbd63206c4d7b54ba3c6dbd5e5c1733a6ebc61b0d4986cde6d",
+        "bytes": 369712,
+        "dataset": "vitaminc",
+        "rows": 600,
+        "unique_claims_exact": 600,
+        "unique_claims_nfkc_casefold_whitespace": 600,
+        "unique_exact_claim_full_pairs_under_normalized_claim_key": 600,
+        "conflicting_original_label_full_pairs": 0,
+        "unique_whitespace_insensitive_claim_omit_pairs_under_normalized_claim_key": 600,
+        "conflicting_binary_human_label_omit_pairs": 0,
+        "label_before": {
+          "SUPPORTS": 398,
+          "REFUTES": 202
+        },
+        "label_after": {
+          "NOT ENOUGH": 436,
+          "ENOUGH -- IRRELEVANT": 159,
+          "ENOUGH -- REPEATED": 5
+        },
+        "omission_level": {
+          "constituent": 600
+        },
+        "legacy_ensemble_selection_tags": {
+          "all_nei": 200,
+          "disagree": 200,
+          "agree_ei": 200
+        },
+        "title_strings_in_full": 427,
+        "retained_evidence_pair_count_distribution": {
+          "1": 600
+        },
+        "omitted_projection_vs_published_evidence_render_check": {
+          "whitespace_runs_differ": 568,
+          "identical": 32
+        }
+      }
+    ],
+    "upstream_metadata_files": [
+      {
+        "relative_path": "data/raw/sufficient_facts/README.md",
+        "source": "https://raw.githubusercontent.com/copenlu/sufficient_facts/1fbc36364f5639d294299784958599fda0978472/data/sufficient_facts/README.md",
+        "sha256": "48aeeb2f7a46152a3a5552674af032707a5829f8f3c52e36fe3bd3abeea95ba8",
+        "bytes": 5228
+      },
+      {
+        "relative_path": "data/raw/sufficient_facts/types.json",
+        "source": "https://raw.githubusercontent.com/copenlu/sufficient_facts/1fbc36364f5639d294299784958599fda0978472/data/sufficient_facts/types.json",
+        "sha256": "44338c192a1b6626b682886f8a4dc7d76cdbc9d9d7af74760061ee67c573048d",
+        "bytes": 619
+      }
+    ],
+    "all_rows": 3000,
+    "all_normalized_claims": 2625,
+    "claims_shared_between_source_datasets": 0,
+    "label_after": {
+      "NOT ENOUGH": 2225,
+      "ENOUGH -- REPEATED": 83,
+      "ENOUGH -- IRRELEVANT": 692
+    },
+    "label_provenance": {
+      "label_after": "AMT annotations, 3 annotators, dataset documentation reports Fleiss kappa 0.81; per-annotator votes unavailable in JSONL",
+      "label_before": "Original upstream label; all are directional; HoVer SUPPORTED is the same positive verdict as SUPPORTS",
+      "agreement": "Legacy model ensemble selection tags, not human votes; never used as ground truth"
+    },
+    "full_recovery": "Unwrap exactly the red annotation spans in text_orig while preserving the span contents and all other characters. All 3000 rows pass validation against removed metadata.",
+    "omit_recovery": "Delete exactly the red annotation spans and their contents in text_orig. For every row the non-whitespace sequence equals the concatenation of released evidence pairs with titles. All 475 rows with changed internal whitespace positions belong to HoVer."
+  },
+  "natural_datasets": {
+    "averitec": {
+      "source": "https://github.com/MichSchli/AVeriTeC",
+      "revision": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+      "license": "CC-BY-NC-4.0",
+      "paper": "https://openreview.net/forum?id=fKzSz0oyaI",
+      "files": [
+        {
+          "path": "data/raw/averitec/README.md",
+          "source": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/README.md",
+          "bytes": 4771,
+          "sha256": "8e1f5bff76c14672de04987fcaa6a0fcecfbb493f4c2b6c8f1c3443d91989fe5",
+          "git_blob_sha1": "90f013e1c0580ae2b9a0883358132054f73a7c5d"
+        },
+        {
+          "path": "data/raw/averitec/train.json",
+          "source": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/train.json",
+          "bytes": 10184813,
+          "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+          "git_blob_sha1": "0f190e115cf2ee23416e8a539c8d6ac043d7cc83"
+        },
+        {
+          "path": "data/raw/averitec/dev.json",
+          "source": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/dev.json",
+          "bytes": 1785475,
+          "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+          "git_blob_sha1": "40974243267f395dc583d805d10f043812419249"
+        }
+      ],
+      "counts": {
+        "train.json": {
+          "total": 3068,
+          "labels": {
+            "Supported": 849,
+            "Refuted": 1742,
+            "Conflicting Evidence/Cherrypicking": 195,
+            "Not Enough Evidence": 282
+          },
+          "sourced_qa_text": {
+            "Supported": 849,
+            "Refuted": 1742,
+            "Conflicting Evidence/Cherrypicking": 195,
+            "Not Enough Evidence": 282
+          },
+          "unanswerable_placeholder": {
+            "Not Enough Evidence": 169,
+            "Supported": 25,
+            "Conflicting Evidence/Cherrypicking": 17,
+            "Refuted": 113
+          }
+        },
+        "dev.json": {
+          "total": 500,
+          "labels": {
+            "Refuted": 305,
+            "Supported": 122,
+            "Not Enough Evidence": 35,
+            "Conflicting Evidence/Cherrypicking": 38
+          },
+          "sourced_qa_text": {
+            "Refuted": 305,
+            "Supported": 122,
+            "Not Enough Evidence": 35,
+            "Conflicting Evidence/Cherrypicking": 38
+          },
+          "unanswerable_placeholder": {
+            "Refuted": 14,
+            "Not Enough Evidence": 16,
+            "Supported": 1,
+            "Conflicting Evidence/Cherrypicking": 1
+          }
+        }
+      },
+      "fields": [
+        "claim",
+        "required_reannotation",
+        "label",
+        "justification",
+        "claim_date",
+        "speaker",
+        "original_claim_url",
+        "fact_checking_article",
+        "reporting_source",
+        "location_ISO_code",
+        "claim_types",
+        "fact_checking_strategies",
+        "questions",
+        "cached_original_claim_url"
+      ],
+      "recommendation": "Eligible natural corpus. Take original questions/answers served as annotated evidence, keeping original text. Exclude fourth label. For claim-level sampling one can exclude 11 duplicate normalized claims assigned multiple target labels, and retain one record for each remaining normalized claim. Use publisher check/article URL for a claim-source sensitivity cluster, or the first annotated evidence URL for an evidence-source sensitivity cluster. Do not send label, justification, other metadata. Unanswerable entries contain a verdict-correlated annotation placeholder; a result can be bounded with sourced-question-answer-only rendering fixed before confirmation.",
+      "unique_three_class_claims": 3254,
+      "unique_claims_single_label_counts": {
+        "Supported": 915,
+        "Refuted": 2031,
+        "Not Enough Evidence": 297
+      },
+      "conflicting_label_duplicate_claims": 11,
+      "status": "included"
+    },
+    "healthfc": {
+      "source": "https://github.com/jvladika/HealthFC",
+      "revision": "9f31d765e5d4a99bd9fff667e82de503bc5684f5",
+      "license": "CC-BY-NC-ND-4.0",
+      "paper": "https://aclanthology.org/2024.lrec-main.709/",
+      "files": [
+        {
+          "path": "data/raw/healthfc/README.md",
+          "source": "https://raw.githubusercontent.com/jvladika/HealthFC/9f31d765e5d4a99bd9fff667e82de503bc5684f5/README.md",
+          "bytes": 4168,
+          "sha256": "db5077792ab089f98711f5d4016501e398d5eb332c82336480b6ca49788f945e",
+          "git_blob_sha1": "300ed1d6380e3057319ddac14609cb2e30d29141"
+        },
+        {
+          "path": "data/raw/healthfc/Datensatz.csv",
+          "source": "https://raw.githubusercontent.com/jvladika/HealthFC/9f31d765e5d4a99bd9fff667e82de503bc5684f5/Datensatz.csv",
+          "bytes": 1463876,
+          "sha256": "6b832bd2a73af47f7a8d9dcd3c307defa962cff3746c26b33866170a406721c8",
+          "git_blob_sha1": "8e5113a8b2cabe630de02cd3f4670a3e1402bb06"
+        }
+      ],
+      "total": 750,
+      "fields": [
+        "en_claim",
+        "en_explanation",
+        "en_top_sentences",
+        "de_claim",
+        "de_explanation",
+        "de_top_sentences",
+        "label",
+        "de_verdict",
+        "de_title",
+        "authors",
+        "date",
+        "url"
+      ],
+      "eligible_labels": {
+        "0": 202,
+        "1": 423,
+        "2": 125
+      },
+      "distinct_claims": 750,
+      "distinct_source_pages": 648,
+      "recommendation": "Eligible natural corpus. Use en_claim, en_top_sentences verbatim and dataset label 0=SUPPORTS, 1=NOT_ENOUGH_INFO, 2=REFUTES. Do not send en_explanation/de_verdict or other target metadata. Evidence passages are researcher-compiled extracts from public-facing fact-check articles and may mention the strength or absence of findings. Native NEI includes 22 original verdicts mentioning contradictory studies. Preserve this definition and report by dataset. Use url for page-cluster sensitivity.",
+      "license_source": "https://github.com/jvladika/HealthFC/blob/9f31d765e5d4a99bd9fff667e82de503bc5684f5/README.md#dataset-license",
+      "status": "included"
+    },
+    "healthver": {
+      "source": "https://github.com/sarrouti/HealthVer",
+      "revision": "b5feab16b849e78164ef30ea4f41972ebebc42c8",
+      "license": "NOASSERTION",
+      "paper": "https://aclanthology.org/2021.findings-emnlp.297/",
+      "files": [
+        {
+          "path": "data/raw/healthver/README.md",
+          "source": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/README.md",
+          "bytes": 2768,
+          "sha256": "900fcf13cdafbe6f87f738b96634171b1fe2cad54a7bc5f24471d0c47307eb90",
+          "git_blob_sha1": "3ec3d06052bf7e255d35a4bef4f615c9f5cc18e4"
+        },
+        {
+          "path": "data/raw/healthver/healthver_train.csv",
+          "source": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/data/healthver_train.csv",
+          "bytes": 4303261,
+          "sha256": "57668949f79d0f46e66d74df4b0bc9812cad4d5ad7c5dd03dfba008a608b3f2a",
+          "git_blob_sha1": "7eded1f712404b7a846cad8f15956129272a034f"
+        },
+        {
+          "path": "data/raw/healthver/healthver_dev.csv",
+          "source": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/data/healthver_dev.csv",
+          "bytes": 804885,
+          "sha256": "6f8ea31cbcf2ea5a2d3c82d65587d66e96de4f70e72642bbf7f61fec6ef8a93a",
+          "git_blob_sha1": "88d5b9d227ec53b8017bdb905db2eda976f63dd6"
+        },
+        {
+          "path": "data/raw/healthver/healthver_test.csv",
+          "source": "https://raw.githubusercontent.com/sarrouti/HealthVer/b5feab16b849e78164ef30ea4f41972ebebc42c8/data/healthver_test.csv",
+          "bytes": 749351,
+          "sha256": "cf457d2dcddd7a736408082d0037527884f7ca3bda06729e1da5ec9e3b135819",
+          "git_blob_sha1": "7f464b678803093c98e11c19d4ab7c39aed2135a"
+        }
+      ],
+      "recommendation": "Excluded in favor of explicitly licensed HealthFC. The author repository makes data public for research but supplies no explicit licence grant for source text. Independent annotation release audit corroborates the absence in https://aclanthology.org/2025.uncertainlp-main.pdf#page=162. Do not assume downstream corpus licensing also applies to the original files.",
+      "counts": {
+        "healthver_dev.csv": {
+          "total": 1917,
+          "labels": {
+            "Neutral": 993,
+            "Refutes": 391,
+            "Supports": 533
+          },
+          "distinct_claims": 230
+        },
+        "healthver_test.csv": {
+          "total": 1823,
+          "labels": {
+            "Neutral": 727,
+            "Supports": 671,
+            "Refutes": 425
+          },
+          "distinct_claims": 230
+        },
+        "healthver_train.csv": {
+          "total": 10590,
+          "labels": {
+            "Refutes": 2411,
+            "Neutral": 4397,
+            "Supports": 3782
+          },
+          "distinct_claims": 1395
+        }
+      },
+      "fields": [
+        "id",
+        "evidence",
+        "claim",
+        "label",
+        "topic_ip",
+        "question"
+      ],
+      "status": "excluded_no_original_redistribution_license_found"
+    },
+    "vitaminc": {
+      "source": "https://huggingface.co/datasets/tals/vitaminc",
+      "revision": "be6febb761b0b2807687e61e0b5282e459df2fa0",
+      "paper": "https://aclanthology.org/2021.naacl-main.52/",
+      "license": "Wikipedia source terms with CC BY-SA 3.0 fallback",
+      "license_source": "https://github.com/TalSchuster/VitaminC/blob/main/DATA_LICENSE",
+      "files": [
+        {
+          "relative_path": "data/raw/vitaminc/LICENSE",
+          "sha256": "e5727854e203fc66d725caa6d8e97e541f64a906d1d15d19e63f32bb52134dd1",
+          "bytes": 513,
+          "source": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/LICENSE"
+        },
+        {
+          "relative_path": "data/raw/vitaminc/README.md",
+          "sha256": "688850570b208199b526476919c720829f5dcf0b98d08f711c1c21aeabb5aace",
+          "bytes": 2643,
+          "source": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/README.md"
+        },
+        {
+          "relative_path": "data/raw/vitaminc/test.jsonl",
+          "sha256": "7ad1808dbc30c62e0a1427a53022d0dfaff668a1fde3c4b612a2d266edd753ad",
+          "bytes": 28717099,
+          "source": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/test.jsonl"
+        }
+      ],
+      "fields": [
+        "unique_id",
+        "case_id",
+        "wiki_revision_id",
+        "label",
+        "claim",
+        "evidence",
+        "page",
+        "revision_type",
+        "FEVER_id",
+        "big_bench_canary"
+      ],
+      "eligible_real_rows": 34481,
+      "eligible_real_label_counts": {
+        "NOT_ENOUGH_INFO": 7268,
+        "REFUTES": 9907,
+        "SUPPORTS": 17306
+      },
+      "eligibility": "Original test release, revision_type=real, nonempty evidence. Revisions, claims and labels are the author release; no new annotation.",
+      "status": "included"
+    }
+  },
+  "sampling_and_rendering": {
+    "ablation": "All verified original human labels. Select 150 distinct dev claims balanced by three sources and two binary sufficiency labels, alternating original directions where present. Hold out all other variants of development claims. 34 unused extra variants of development claims are retained in raw only. All remaining rows are confirmation candidates.",
+    "ablation_rendering": "Use literal published text_orig with only tagged removal markup unwrapped for FULL, or markup and the marked original text removed for OMIT. A non-whitespace equality audit validates the published evidence field. Include original source title markers as released. CLAIM-ONLY omits evidence entirely.",
+    "natural_excerpts": "Sample 12 development and 100 confirmation rows per dataset and gold label. AVeriTeC supplies published sourced question and answer strings in original order, excluding unanswerable placeholders, empty/unsourced answers, and the separate label justification field. HealthFC uses English released claims or questions and evidence sentences, excluding editorial explanation and verdict fields. VitaminC uses the exact evidence string and only real revisions.",
+    "overlap": "NFKC/casefold/whitespace-normalized claim hash for grouping, without any model-visible claim changes. Exclude all natural candidates overlapping any SufficientFacts claim, enforce one row per unique natural claim across sources and splits, and exclude AVeriTeC claims with contradictory labels across rows. VitaminC legitimately changes labels across evidence revisions and samples no more than one evidence context per claim.",
+    "source_page": "First original page marker for SufficientFacts and first retained source URL for AVeriTeC. VitaminC uses page and HealthFC uses URL. Page clustering uses exact recorded source strings, including matching page titles across sources."
+  },
+  "materials": {
+    "ablation_confirm": {
+      "relative_path": "data/materials/ablation_confirm.jsonl",
+      "sha256": "a4bc2294e295f1ad87a73ee4c3472c64d37771a3852465241eec98216cf137f3",
+      "bytes": 3353760,
+      "rows": 2816,
+      "distinct_claims": 2475,
+      "counts_by_dataset_label": {
+        "sufficient_facts_fever:NOT_ENOUGH_INFO": 816,
+        "sufficient_facts_fever:REFUTES": 168,
+        "sufficient_facts_fever:SUPPORTS": 166,
+        "sufficient_facts_hover:NOT_ENOUGH_INFO": 897,
+        "sufficient_facts_hover:SUPPORTS": 219,
+        "sufficient_facts_vitaminc:NOT_ENOUGH_INFO": 411,
+        "sufficient_facts_vitaminc:SUPPORTS": 89,
+        "sufficient_facts_vitaminc:REFUTES": 50
+      }
+    },
+    "ablation_dev": {
+      "relative_path": "data/materials/ablation_dev.jsonl",
+      "sha256": "e64af5cd4b3dbeb5645024f9a38058bee92a7b3a79f1143d56929ec9e4600d8b",
+      "bytes": 171316,
+      "rows": 150,
+      "distinct_claims": 150,
+      "counts_by_dataset_label": {
+        "sufficient_facts_fever:SUPPORTS": 13,
+        "sufficient_facts_fever:REFUTES": 12,
+        "sufficient_facts_hover:SUPPORTS": 25,
+        "sufficient_facts_vitaminc:SUPPORTS": 13,
+        "sufficient_facts_vitaminc:REFUTES": 12,
+        "sufficient_facts_fever:NOT_ENOUGH_INFO": 25,
+        "sufficient_facts_hover:NOT_ENOUGH_INFO": 25,
+        "sufficient_facts_vitaminc:NOT_ENOUGH_INFO": 25
+      }
+    },
+    "natural_confirm": {
+      "relative_path": "data/materials/natural_confirm.jsonl",
+      "sha256": "f2af17c8ae5a3d936a8fed5feb2c349f0f7c1e80b887925c9377a77d35685ddc",
+      "bytes": 781035,
+      "rows": 900,
+      "distinct_claims": 900,
+      "counts_by_dataset_label": {
+        "vitaminc:SUPPORTS": 100,
+        "vitaminc:REFUTES": 100,
+        "vitaminc:NOT_ENOUGH_INFO": 100,
+        "averitec:SUPPORTS": 100,
+        "averitec:REFUTES": 100,
+        "averitec:NOT_ENOUGH_INFO": 100,
+        "healthfc:SUPPORTS": 100,
+        "healthfc:REFUTES": 100,
+        "healthfc:NOT_ENOUGH_INFO": 100
+      }
+    },
+    "natural_dev": {
+      "relative_path": "data/materials/natural_dev.jsonl",
+      "sha256": "ec4933b61e9a7a368220510c42bed62631177ae8a145f618926098ff1411519d",
+      "bytes": 91997,
+      "rows": 108,
+      "distinct_claims": 108,
+      "counts_by_dataset_label": {
+        "vitaminc:SUPPORTS": 12,
+        "vitaminc:REFUTES": 12,
+        "vitaminc:NOT_ENOUGH_INFO": 12,
+        "averitec:SUPPORTS": 12,
+        "averitec:REFUTES": 12,
+        "averitec:NOT_ENOUGH_INFO": 12,
+        "healthfc:SUPPORTS": 12,
+        "healthfc:REFUTES": 12,
+        "healthfc:NOT_ENOUGH_INFO": 12
+      }
+    }
+  }
+}

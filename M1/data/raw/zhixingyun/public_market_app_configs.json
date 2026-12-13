@@ -1,0 +1,8 @@
+{
+  "source": "https://gpu.ai-galaxy.cn/api/deepai/get_app_configs",
+  "response_sha256": "34b9e9ca3403d5a1bbbedca0ff9166b526be8eac7c670f47a7aced8c5351e3cf",
+  "data": {
+    "DollarRate": 1,
+    "QuotaPerDollar": 500000
+  }
+}

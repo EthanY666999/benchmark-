@@ -1,0 +1,159 @@
+{
+  "converged": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "claim_clusters": 1931,
+  "paired_observations": 22192,
+  "quadrature_nodes": 24,
+  "random_intercept_sd": 3.168806337440797,
+  "boundary_variance": false,
+  "reference_model": "MiniMax-M3.1-Flash",
+  "models": {
+    "MiniMax-M3.1-Flash": {
+      "full_fixed_log_odds": -5.7661038122748165,
+      "omit_nei_fixed_log_odds": 0.34652431223674024,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.112628124511557,
+        "ci95_wald": [
+          5.772637329437019,
+          6.452618919586095
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.0,
+        "ci95_wald": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "MiniMax-M4": {
+      "full_fixed_log_odds": -4.317454150528179,
+      "omit_nei_fixed_log_odds": 2.521608581474949,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.8390627320031285,
+        "ci95_wald": [
+          6.338903556953849,
+          7.339221907052408
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.7264346074915715,
+        "ci95_wald": [
+          0.16042272140857283,
+          1.29244649357457
+        ]
+      }
+    },
+    "deepseek-v4-pro-0813": {
+      "full_fixed_log_odds": -4.72743905743975,
+      "omit_nei_fixed_log_odds": 1.6698402902166056,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.397279347656356,
+        "ci95_wald": [
+          5.893530188393376,
+          6.901028506919337
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.28465122314479907,
+        "ci95_wald": [
+          -0.28617711717757854,
+          0.8554795634671767
+        ]
+      }
+    },
+    "deepseek-v4.1-flash": {
+      "full_fixed_log_odds": -3.858273315096808,
+      "omit_nei_fixed_log_odds": 2.6596682680986965,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.517941583195505,
+        "ci95_wald": [
+          6.227229287965391,
+          6.808653878425618
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.40531345868394775,
+        "ci95_wald": [
+          0.015391707322161718,
+          0.7952352100457338
+        ]
+      }
+    },
+    "glm-5.3-flash": {
+      "full_fixed_log_odds": -5.572040211706139,
+      "omit_nei_fixed_log_odds": 0.6401681147694255,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.212208326475564,
+        "ci95_wald": [
+          5.881246984900077,
+          6.543169668051052
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.09958020196400791,
+        "ci95_wald": [
+          -0.31049287476029036,
+          0.5096532786883061
+        ]
+      }
+    },
+    "glm-5.4": {
+      "full_fixed_log_odds": -6.099638740719945,
+      "omit_nei_fixed_log_odds": 0.6964862071926554,
+      "omit_minus_full_log_odds": {
+        "estimate": 6.7961249479126,
+        "ci95_wald": [
+          6.179047975670004,
+          7.4132019201551955
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.6834968234010432,
+        "ci95_wald": [
+          0.01696064745379877,
+          1.3500329993482878
+        ]
+      }
+    },
+    "qwen3.8-flash": {
+      "full_fixed_log_odds": -4.149246391171577,
+      "omit_nei_fixed_log_odds": 2.864499863507841,
+      "omit_minus_full_log_odds": {
+        "estimate": 7.013746254679418,
+        "ci95_wald": [
+          6.707005351580924,
+          7.3204871577779125
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 0.9011181301678612,
+        "ci95_wald": [
+          0.5046646391373417,
+          1.2975716211983808
+        ]
+      }
+    },
+    "qwen3.8-max": {
+      "full_fixed_log_odds": -4.286511886576564,
+      "omit_nei_fixed_log_odds": 3.1674608769853982,
+      "omit_minus_full_log_odds": {
+        "estimate": 7.453972763561962,
+        "ci95_wald": [
+          6.935151653990325,
+          7.972793873133599
+        ]
+      },
+      "interaction_vs_reference_log_odds": {
+        "estimate": 1.3413446390504058,
+        "ci95_wald": [
+          0.7622364519581938,
+          1.920452826142618
+        ]
+      }
+    }
+  },
+  "finite_positive_information": true,
+  "interim": true,
+  "estimate_status": "provisional_stage_2"
+}

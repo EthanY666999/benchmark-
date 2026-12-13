@@ -1,0 +1,28 @@
+{
+  "currency": "CNY",
+  "pricing_version": "a42d372ccf0b5dd13ecf71203521f9d2",
+  "tariff_observed_utc": "2026-12-13T12:29:17.873657+00:00",
+  "attempt_count": 57981,
+  "attempt_status_counts": {
+    "estimated": 57805,
+    "missing_usage": 176
+  },
+  "estimated_cost_cny": "100.3691167808",
+  "attempts_missing_cache_read_count": 0,
+  "estimate_basis": "Observed public rates; use attempt start for time tiers, subtract reported cache from prompt, treat unreported cache as zero, and count reasoning inside completion.",
+  "provider_comparison": {
+    "status": "compared",
+    "first_checkpoint": "before_first_smoke",
+    "last_checkpoint": "payment_block_verified",
+    "window_start_utc": "2026-12-13T12:22:52.631155+00:00",
+    "window_end_utc": "2026-12-13T14:32:00.633000+00:00",
+    "provider_key_cost_basis": "exact_key_aggregate",
+    "provider_key_cumulative_delta_cny": "105.79972",
+    "attempts_contained_in_window": 57981,
+    "unfinished_untimed_or_boundary_attempts": 0,
+    "attempts_in_window_without_estimate": 176,
+    "tariff_estimate_in_window_cny": "100.3691167808",
+    "provider_minus_tariff_cny": "5.4306032192",
+    "provider_quota_per_cny": 500000
+  }
+}

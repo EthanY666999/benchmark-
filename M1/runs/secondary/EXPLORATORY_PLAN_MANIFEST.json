@@ -1,0 +1,68 @@
+{
+  "common_models": 8,
+  "files": {
+    "claude-sonnet-5-5.plan.jsonl": {
+      "channel": "claude-code",
+      "rows": 600,
+      "sha256": "9fb8627945f99847f3fa42a6e075026460647cf44bc6cb71a3d739f9b935ab0d"
+    },
+    "gpt-6-luna.plan.jsonl": {
+      "channel": "codex",
+      "rows": 600,
+      "sha256": "d20911107016bf2b91f3801b55f1c1005ded518265f7e125a4b779c351d21791"
+    },
+    "gpt-6.1-terra.plan.jsonl": {
+      "channel": "codex",
+      "rows": 600,
+      "sha256": "fb3bb6cf482d46566f04d91e999202fe2aaf118a84bf96ba3c05975f0337dea7"
+    },
+    "gpt-6.2-sol.plan.jsonl": {
+      "channel": "codex",
+      "rows": 600,
+      "sha256": "c0960e9a046a60ef5ab0e473c4db0d3fe1f649dcf03d67039a68834e19f4551d"
+    }
+  },
+  "matrix": "exploratory_secondary",
+  "planned_requests": 2400,
+  "rows_by_condition": {
+    "CLAIM-ONLY": 150,
+    "FULL": 150,
+    "NATURAL": 150,
+    "OMIT-EI": 50,
+    "OMIT-NEI": 100
+  },
+  "rows_per_model": 600,
+  "sampling_strata": {
+    "NATURAL": {
+      "averitec/NOT_ENOUGH_INFO": 16,
+      "averitec/REFUTES": 16,
+      "averitec/SUPPORTS": 16,
+      "healthfc/NOT_ENOUGH_INFO": 17,
+      "healthfc/REFUTES": 17,
+      "healthfc/SUPPORTS": 17,
+      "vitaminc/NOT_ENOUGH_INFO": 17,
+      "vitaminc/REFUTES": 17,
+      "vitaminc/SUPPORTS": 17
+    },
+    "OMIT-EI": {
+      "sufficient_facts_fever/REFUTES": 10,
+      "sufficient_facts_fever/SUPPORTS": 10,
+      "sufficient_facts_hover/SUPPORTS": 10,
+      "sufficient_facts_vitaminc/REFUTES": 10,
+      "sufficient_facts_vitaminc/SUPPORTS": 10
+    },
+    "OMIT-NEI": {
+      "sufficient_facts_fever/REFUTES": 20,
+      "sufficient_facts_fever/SUPPORTS": 20,
+      "sufficient_facts_hover/SUPPORTS": 20,
+      "sufficient_facts_vitaminc/REFUTES": 20,
+      "sufficient_facts_vitaminc/SUPPORTS": 20
+    }
+  },
+  "seed": 541882907,
+  "source_freeze_manifest_sha256": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "source_main_plan": "plans/main.jsonl",
+  "source_main_sha256": "30f5bc728c278f999155d2a79444f9f5201804595f0bcbe90deef373619a9490",
+  "status": "planned_only_no_calls",
+  "unique_claim_clusters": 300
+}

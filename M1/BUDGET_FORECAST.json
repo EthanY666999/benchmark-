@@ -1,0 +1,112 @@
+{
+  "scope": "M1 main, H3, repeat, effort. Price-level planning, platform balances can differ.",
+  "method": "Per-model token planning uses larger available sample; use ~1.5x of typical simulated token consumption for conservative scenario. Use higher (peak) rate where applicable, no discounts beyond visible price, no cache savings. Do not treat as actual spend. For MiniMax-M4 small dev format sample, floor tokens at typical cross-model rates.",
+  "by_model": {
+    "MiniMax-M3.1-Flash": {
+      "sample_size": 10,
+      "planned_input_tokens_per_call": 427.4,
+      "planned_output_tokens_per_call": 330.3,
+      "requests": {
+        "main": 9348,
+        "h3": 3200,
+        "repeat": 927
+      },
+      "base_cny": 22.85551345,
+      "conservative_cny": 34.283270175
+    },
+    "MiniMax-M4": {
+      "sample_size": 6,
+      "planned_input_tokens_per_call": 410.33,
+      "planned_output_tokens_per_call": 210,
+      "requests": {
+        "main": 3450,
+        "h3": 3200,
+        "repeat": 327
+      },
+      "base_cny": 40.564626849999996,
+      "conservative_cny": 60.846940275
+    },
+    "deepseek-v4-pro-0813": {
+      "sample_size": 10,
+      "planned_input_tokens_per_call": 328.5,
+      "planned_output_tokens_per_call": 627.7,
+      "requests": {
+        "main": 3450,
+        "h3": 3200,
+        "repeat": 327
+      },
+      "base_cny": 62.49284946,
+      "conservative_cny": 93.73927419
+    },
+    "deepseek-v4.1-flash": {
+      "sample_size": 558,
+      "planned_input_tokens_per_call": 266.96,
+      "planned_output_tokens_per_call": 227.09,
+      "requests": {
+        "main": 9348,
+        "h3": 3200,
+        "repeat": 927,
+        "effort": 400
+      },
+      "base_cny": 13.046239784946236,
+      "conservative_cny": 19.569359677419353
+    },
+    "glm-5.3-flash": {
+      "sample_size": 558,
+      "planned_input_tokens_per_call": 265,
+      "planned_output_tokens_per_call": 335.43,
+      "requests": {
+        "main": 9348,
+        "h3": 3200,
+        "repeat": 927,
+        "effort": 400
+      },
+      "base_cny": 8.785204408602151,
+      "conservative_cny": 13.177806612903227
+    },
+    "glm-5.4": {
+      "sample_size": 10,
+      "planned_input_tokens_per_call": 265,
+      "planned_output_tokens_per_call": 428.8,
+      "requests": {
+        "main": 3450,
+        "h3": 3200,
+        "repeat": 327
+      },
+      "base_cny": 39.42395712,
+      "conservative_cny": 59.13593568
+    },
+    "qwen3.8-flash": {
+      "sample_size": 558,
+      "planned_input_tokens_per_call": 300.32,
+      "planned_output_tokens_per_call": 315.8,
+      "requests": {
+        "main": 9348,
+        "h3": 3200,
+        "repeat": 927
+      },
+      "base_cny": 8.836164599462366,
+      "conservative_cny": 13.254246899193548
+    },
+    "qwen3.8-max": {
+      "sample_size": 10,
+      "planned_input_tokens_per_call": 319.4,
+      "planned_output_tokens_per_call": 238.4,
+      "requests": {
+        "main": 3450,
+        "h3": 3200,
+        "repeat": 327
+      },
+      "base_cny": 38.97938267999999,
+      "conservative_cny": 58.46907402
+    }
+  },
+  "by_phase_cny": {
+    "main": 126.42301667470969,
+    "h3": 95.78801431397851,
+    "repeat": 12.143532396580646,
+    "effort": 0.6293749677419356
+  },
+  "conservative_cny": 352.4759075295161,
+  "base_cny": 234.98393835301079
+}

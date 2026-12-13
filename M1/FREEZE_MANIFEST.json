@@ -1,0 +1,37 @@
+{
+  "frozen_at_utc": "2026-12-13T13:03:53+00:00",
+  "experiment": "M1",
+  "request_counts": {
+    "main": 51192,
+    "h3": 25600,
+    "repeat": 5016,
+    "effort": 800
+  },
+  "files": {
+    "PREREG.md": "3beb1f3d9bc8ab688ff66e27b2510542a22b6b600d93afc43b57b4ddfbcb841d",
+    "DATA_MANIFEST.json": "f6b561fe1a95839c87f03976a2f77dbac9efb110b70632855407b9b00742799c",
+    "BUDGET_FORECAST.json": "e45d7144df88d0b28f6fc3ea5a4c4d3b4c9e73b6a68b5c3e2d8702dd7c4aa8a8",
+    "MODEL_PRICES.json": "4fe60068c3302e40d4c3f1f4a2d686ee82a56e88a089358daa131cbeda25c27a",
+    "m1_data.py": "07c5b0af848ac4d5be6a417accdfc12722733739277b8c86399bc4ff2ee095b2",
+    "m1_design.py": "c1d142a710b7d3fd16f3841c51f4d04377de6aa40b9842d391ae12f552e1f1de",
+    "m1_run.py": "f661216631b2841baee779487c8e79acc0cdaf72cd25a8fd30a9c308496765de",
+    "m1_score.py": "e88797ebe0f765704984af29882fe6e556c85092961767e510b9bc534d77663b",
+    "m1_stats.py": "0f77fad23cc0ffd000c4c240261eeb7678ce18a066d207973fe41d7b84fdf179",
+    "m1_mixed.py": "0505eee16ef0aad9c7acfd524df317cb77971fb5d4e4b41543799fef19bd2574",
+    "m1_cost.py": "684bc729895ca38c44686fbae50d64398f85097febeeeccc57877a817d45b557",
+    "plans/models.json": "4c37439fba76d7b3d51ee1d103ca81f380c46433b6d542671477bd1e94e2e923",
+    "plans/models_effort.json": "0e254966121ad538c3983d2f98304587b9617cd825796039e4965f36050be4b4",
+    "data/materials/ablation_confirm.jsonl": "a4bc2294e295f1ad87a73ee4c3472c64d37771a3852465241eec98216cf137f3",
+    "data/materials/ablation_dev.jsonl": "e64af5cd4b3dbeb5645024f9a38058bee92a7b3a79f1143d56929ec9e4600d8b",
+    "data/materials/natural_confirm.jsonl": "f2af17c8ae5a3d936a8fed5feb2c349f0f7c1e80b887925c9377a77d35685ddc",
+    "data/materials/natural_dev.jsonl": "ec4933b61e9a7a368220510c42bed62631177ae8a145f618926098ff1411519d",
+    "plans/main.jsonl": "30f5bc728c278f999155d2a79444f9f5201804595f0bcbe90deef373619a9490",
+    "plans/main.a.jsonl": "1b05b6521f764d96bf7cf3a0cf56eb1c28acf42ea593c0da0c85f08fcea3b90f",
+    "plans/main.b.jsonl": "60e1312b2a743952c59cddf0253a8996e33ebe482585f19130a8581aa88db48a",
+    "plans/h3.jsonl": "ef8d6d67e402ee3f103f654b8adfb83f4512c35587f2a4c6d66d707c617ccc14",
+    "plans/h3.a.jsonl": "a87ea96f43829815c762c115c80d9732bc19af1e8193e2345bec143a925d804c",
+    "plans/h3.b.jsonl": "86bb0d68837e7327179f8591def6dbf19d588ec99679e60b7a2977d56a3fb3e8",
+    "plans/repeat.jsonl": "c043058550966715d0c17a243254c84c26b37b59182d36404447ac0abb7c4df0",
+    "plans/effort.jsonl": "b7a9f80de7654beb9e123ea7a79446e32159c9a414021ed6ca149d0a0f5f4cec"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "glm-5.3-flash": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "glm-5.4": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "qwen3.8-flash": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "qwen3.8-max": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "deepseek-v4.1-flash": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "deepseek-v4-pro-0813": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "MiniMax-M3.1-Flash": {
+    "temperature": 0,
+    "max_tokens": 4096
+  },
+  "minimax-m3": {
+    "temperature": 0,
+    "max_tokens": 4096
+  }
+}

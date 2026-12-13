@@ -1,0 +1,3684 @@
+{
+  "analysis_role": "sensitivity_only",
+  "configuration_ids": [
+    "glm-5.3-flash",
+    "glm-5.4",
+    "qwen3.8-flash",
+    "qwen3.8-max",
+    "deepseek-v4.1-flash",
+    "deepseek-v4-pro-0813",
+    "MiniMax-M3.1-Flash",
+    "MiniMax-M4"
+  ],
+  "bootstrap_count": 5000,
+  "seed": 20261213,
+  "alpha": 0.05,
+  "cluster_field": "cluster_id",
+  "analysis_scope": "Only the natural items are restricted. Retain all primary paired ablations.",
+  "natural_sources": [
+    "averitec",
+    "healthfc",
+    "vitaminc"
+  ],
+  "results_by_natural_source": {
+    "averitec": {
+      "included_natural_sources": [
+        "averitec"
+      ],
+      "excluded_natural_sources": [
+        "healthfc",
+        "vitaminc"
+      ],
+      "available": true,
+      "clusters": 950,
+      "paired_items": 650,
+      "natural_items": 300,
+      "natural_datasets": [
+        "averitec"
+      ],
+      "natural_counts_by_dataset_and_gold": {
+        "averitec": {
+          "SUPPORTS": 100,
+          "REFUTES": 100,
+          "NOT_ENOUGH_INFO": 100
+        }
+      },
+      "natural_metric_weighting": "unweighted mean of dataset-level scores",
+      "confusion_predictions": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT_ENOUGH_INFO",
+        null
+      ],
+      "models": {
+        "glm-5.3-flash": {
+          "hits": 395,
+          "positives": 650,
+          "false_alarms": 36,
+          "negatives": 650,
+          "hit_rate": 0.6076923076923076,
+          "false_alarm_rate": 0.055384615384615386,
+          "d_prime": 1.8680545855638075,
+          "criterion": 0.660717885564341,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6076923076923076,
+              "interval": [
+                0.5703587091871304,
+                0.6448192578064315
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.055384615384615386,
+              "interval": [
+                0.03834355828220859,
+                0.0737339849091001
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8680545855638075,
+              "interval": [
+                1.707396716052967,
+                2.0527878445821424
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.660717885564341,
+              "interval": [
+                0.5668886607076798,
+                0.7689058392317734
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.72,
+              "interval": [
+                0.6310679611650486,
+                0.8085106382978723
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8233333333333334,
+              "interval": [
+                0.7785461322310212,
+                0.8642426198226512
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8295348392020321,
+              "interval": [
+                0.7859465724725181,
+                0.8694852183493688
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                84,
+                3,
+                11,
+                2
+              ],
+              [
+                0,
+                91,
+                8,
+                1
+              ],
+              [
+                6,
+                20,
+                72,
+                2
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.72,
+              "accuracy": 0.8233333333333334,
+              "macro_f1": 0.8295348392020321
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.72,
+            "accuracy": 0.8233333333333334,
+            "macro_f1": 0.8295348392020321
+          }
+        },
+        "glm-5.4": {
+          "hits": 393,
+          "positives": 650,
+          "false_alarms": 29,
+          "negatives": 650,
+          "hit_rate": 0.6046153846153847,
+          "false_alarm_rate": 0.04461538461538461,
+          "d_prime": 1.9647812903698942,
+          "criterion": 0.7170787876888489,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6046153846153847,
+              "interval": [
+                0.5671869169776119,
+                0.64171974522293
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.04461538461538461,
+              "interval": [
+                0.02936630602782071,
+                0.06128562129321568
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9647812903698942,
+              "interval": [
+                1.7954902949239195,
+                2.1640150529777946
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7170787876888489,
+              "interval": [
+                0.6214251549356777,
+                0.8319363183725523
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.63,
+              "interval": [
+                0.5353535353535354,
+                0.7272727272727273
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8,
+              "interval": [
+                0.7539379208060643,
+                0.8441592144879341
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7998387233681351,
+              "interval": [
+                0.753593471516704,
+                0.8436520259507015
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                82,
+                6,
+                12,
+                0
+              ],
+              [
+                0,
+                95,
+                5,
+                0
+              ],
+              [
+                5,
+                30,
+                63,
+                2
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.63,
+              "accuracy": 0.8,
+              "macro_f1": 0.7998387233681351
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.63,
+            "accuracy": 0.8,
+            "macro_f1": 0.7998387233681351
+          }
+        },
+        "qwen3.8-flash": {
+          "hits": 504,
+          "positives": 650,
+          "false_alarms": 61,
+          "negatives": 650,
+          "hit_rate": 0.7753846153846153,
+          "false_alarm_rate": 0.09384615384615384,
+          "d_prime": 2.0741347087341815,
+          "criterion": 0.2803692808102203,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7753846153846153,
+              "interval": [
+                0.7434312210200927,
+                0.8065028158401878
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.09384615384615384,
+              "interval": [
+                0.07121212121212121,
+                0.11650634343915657
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.0741347087341815,
+              "interval": [
+                1.9205873920453735,
+                2.2424052498109956
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.2803692808102203,
+              "interval": [
+                0.19095870346421137,
+                0.3751812006816927
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.78,
+              "interval": [
+                0.6964091614906832,
+                0.8600053763440859
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7666666666666667,
+              "interval": [
+                0.7198694180700903,
+                0.8129307605395099
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7693497201546363,
+              "interval": [
+                0.7217660918381648,
+                0.8143962325386566
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                68,
+                8,
+                24,
+                0
+              ],
+              [
+                0,
+                84,
+                16,
+                0
+              ],
+              [
+                2,
+                20,
+                78,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.78,
+              "accuracy": 0.7666666666666667,
+              "macro_f1": 0.7693497201546363
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.78,
+            "accuracy": 0.7666666666666667,
+            "macro_f1": 0.7693497201546363
+          }
+        },
+        "qwen3.8-max": {
+          "hits": 518,
+          "positives": 650,
+          "false_alarms": 69,
+          "negatives": 650,
+          "hit_rate": 0.796923076923077,
+          "false_alarm_rate": 0.10615384615384615,
+          "d_prime": 2.077925988421744,
+          "criterion": 0.20828196511320074,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.796923076923077,
+              "interval": [
+                0.7662528776692863,
+                0.8271604938271605
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10615384615384615,
+              "interval": [
+                0.08240842676061026,
+                0.1305048972479269
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.077925988421744,
+              "interval": [
+                1.931312197627091,
+                2.24077358042454
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.20828196511320074,
+              "interval": [
+                0.1177930387414844,
+                0.3025750631247837
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.85,
+              "interval": [
+                0.7777777777777778,
+                0.9181818181818182
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7833333333333333,
+              "interval": [
+                0.7366768547544409,
+                0.8287467010179715
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7858129567389226,
+              "interval": [
+                0.7385709006055502,
+                0.8300977741579622
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                66,
+                8,
+                25,
+                1
+              ],
+              [
+                0,
+                84,
+                16,
+                0
+              ],
+              [
+                2,
+                13,
+                85,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.85,
+              "accuracy": 0.7833333333333333,
+              "macro_f1": 0.7858129567389226
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.85,
+            "accuracy": 0.7833333333333333,
+            "macro_f1": 0.7858129567389226
+          }
+        },
+        "deepseek-v4.1-flash": {
+          "hits": 493,
+          "positives": 650,
+          "false_alarms": 79,
+          "negatives": 650,
+          "hit_rate": 0.7584615384615384,
+          "false_alarm_rate": 0.12153846153846154,
+          "d_prime": 1.8686928396131164,
+          "criterion": 0.23298408761225564,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7584615384615384,
+              "interval": [
+                0.7261324182620674,
+                0.7920504378332475
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.12153846153846154,
+              "interval": [
+                0.09584615156707536,
+                0.1473851030110935
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8686928396131164,
+              "interval": [
+                1.7288526617698157,
+                2.0286731394385003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.23298408761225564,
+              "interval": [
+                0.14443140476794988,
+                0.3238324569750804
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.82,
+              "interval": [
+                0.7435714285714285,
+                0.8936170212765957
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7766666666666666,
+              "interval": [
+                0.7294753672745694,
+                0.8227435332966428
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7801046730288793,
+              "interval": [
+                0.7324786617752586,
+                0.8247728411389741
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                71,
+                7,
+                22,
+                0
+              ],
+              [
+                0,
+                80,
+                20,
+                0
+              ],
+              [
+                3,
+                15,
+                82,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.82,
+              "accuracy": 0.7766666666666666,
+              "macro_f1": 0.7801046730288793
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.82,
+            "accuracy": 0.7766666666666666,
+            "macro_f1": 0.7801046730288793
+          }
+        },
+        "deepseek-v4-pro-0813": {
+          "hits": 450,
+          "positives": 650,
+          "false_alarms": 56,
+          "negatives": 650,
+          "hit_rate": 0.6923076923076923,
+          "false_alarm_rate": 0.08615384615384615,
+          "d_prime": 1.8672283906790472,
+          "criterion": 0.4312119719661682,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6923076923076923,
+              "interval": [
+                0.6579744557459801,
+                0.7281131516789304
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.08615384615384615,
+              "interval": [
+                0.06456087989830321,
+                0.10883280757097792
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8672283906790472,
+              "interval": [
+                1.7184501330061146,
+                2.03641593939964
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.4312119719661682,
+              "interval": [
+                0.34379057693777165,
+                0.5283579054572318
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.69,
+              "interval": [
+                0.6,
+                0.78
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.78,
+              "interval": [
+                0.7327044025157232,
+                0.8249179292929293
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7800159022639882,
+              "interval": [
+                0.7324395725940516,
+                0.8243994075480953
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                75,
+                7,
+                18,
+                0
+              ],
+              [
+                0,
+                90,
+                10,
+                0
+              ],
+              [
+                6,
+                25,
+                69,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.69,
+              "accuracy": 0.78,
+              "macro_f1": 0.7800159022639882
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.69,
+            "accuracy": 0.78,
+            "macro_f1": 0.7800159022639882
+          }
+        },
+        "MiniMax-M3.1-Flash": {
+          "hits": 383,
+          "positives": 650,
+          "false_alarms": 33,
+          "negatives": 650,
+          "hit_rate": 0.5892307692307692,
+          "false_alarm_rate": 0.05076923076923077,
+          "d_prime": 1.8630071768322987,
+          "criterion": 0.7059369123776085,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.5892307692307692,
+              "interval": [
+                0.5510803868983061,
+                0.626140168342296
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.05076923076923077,
+              "interval": [
+                0.034266869715175785,
+                0.06818181818181818
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8630071768322987,
+              "interval": [
+                1.698839788037341,
+                2.0562513991995015
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7059369123776085,
+              "interval": [
+                0.6132384987862698,
+                0.815983041014971
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.64,
+              "interval": [
+                0.5420463395638628,
+                0.7326732673267327
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7833333333333333,
+              "interval": [
+                0.7350993377483444,
+                0.829510041642507
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7809389265947563,
+              "interval": [
+                0.732168066967003,
+                0.8262387433461432
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                81,
+                7,
+                12,
+                0
+              ],
+              [
+                1,
+                90,
+                9,
+                0
+              ],
+              [
+                10,
+                26,
+                64,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.64,
+              "accuracy": 0.7833333333333333,
+              "macro_f1": 0.7809389265947563
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.64,
+            "accuracy": 0.7833333333333333,
+            "macro_f1": 0.7809389265947563
+          }
+        },
+        "MiniMax-M4": {
+          "hits": 491,
+          "positives": 650,
+          "false_alarms": 68,
+          "negatives": 650,
+          "hit_rate": 0.7553846153846154,
+          "false_alarm_rate": 0.10461538461538461,
+          "d_prime": 1.9472162400649096,
+          "criterion": 0.28207530990065843,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7553846153846154,
+              "interval": [
+                0.7223046051613057,
+                0.7875014226100151
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10461538461538461,
+              "interval": [
+                0.08166409861325115,
+                0.1289308176100629
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9472162400649096,
+              "interval": [
+                1.8005089064645414,
+                2.1088031170645114
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.28207530990065843,
+              "interval": [
+                0.1941170245093388,
+                0.3744776478997406
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.82,
+              "interval": [
+                0.7419354838709677,
+                0.8928571428571429
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7966666666666666,
+              "interval": [
+                0.7491851230485985,
+                0.8410648586145274
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7982487920399176,
+              "interval": [
+                0.750941881107002,
+                0.8420510899811524
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "averitec": [
+              [
+                69,
+                6,
+                25,
+                0
+              ],
+              [
+                0,
+                88,
+                12,
+                0
+              ],
+              [
+                1,
+                17,
+                82,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "averitec": {
+              "recall": 0.82,
+              "accuracy": 0.7966666666666666,
+              "macro_f1": 0.7982487920399176
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.82,
+            "accuracy": 0.7966666666666666,
+            "macro_f1": 0.7982487920399176
+          }
+        }
+      },
+      "H1": {
+        "rho_recall_criterion": {
+          "estimate": -0.9341484842923421,
+          "interval": [
+            -0.9761904761904762,
+            -0.7380952380952381
+          ],
+          "bootstrap_usable": 5000
+        },
+        "rho_recall_discrimination": {
+          "estimate": 0.5149792926227014,
+          "interval": [
+            -0.19047619047619047,
+            0.7857142857142857
+          ],
+          "bootstrap_usable": 5000
+        },
+        "absolute_correlation_difference": {
+          "estimate": 0.41916919166964073,
+          "interval": [
+            0.0714285714285714,
+            0.9047619047619048
+          ],
+          "bootstrap_usable": 5000
+        },
+        "p_unadjusted": 0.14197160567886422
+      },
+      "H4": {
+        "rankings": {
+          "d_prime": [
+            {
+              "model": "qwen3.8-max",
+              "score": 2.077925988421744
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 2.0741347087341815
+            },
+            {
+              "model": "glm-5.4",
+              "score": 1.9647812903698942
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 1.9472162400649096
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 1.8686928396131164
+            },
+            {
+              "model": "glm-5.3-flash",
+              "score": 1.8680545855638075
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 1.8672283906790472
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 1.8630071768322987
+            }
+          ],
+          "accuracy": [
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.8233333333333334
+            },
+            {
+              "model": "glm-5.4",
+              "score": 0.8
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.7966666666666666
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.7833333333333333
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.7833333333333333
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.78
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.7766666666666666
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.7666666666666667
+            }
+          ],
+          "macro_f1": [
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.8295348392020321
+            },
+            {
+              "model": "glm-5.4",
+              "score": 0.7998387233681351
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.7982487920399176
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.7858129567389226
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.7809389265947563
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.7801046730288793
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.7800159022639882
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.7693497201546363
+            }
+          ]
+        },
+        "d_prime_vs_accuracy": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": -0.10910894511799618,
+            "interval": [
+              -0.5714285714285714,
+              0.35714285714285715
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 15.0,
+            "interval": [
+              8.0,
+              21.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.5357142857142857,
+            "interval": [
+              0.2857142857142857,
+              0.75
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.5555555555555556,
+            "interval": [
+              0.32,
+              0.800192307692305
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.9892
+        },
+        "d_prime_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 28,
+          "kendall_tau_b": {
+            "estimate": 0.0,
+            "interval": [
+              -0.5714285714285714,
+              0.35714285714285715
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 14.0,
+            "interval": [
+              9.0,
+              22.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.5,
+            "interval": [
+              0.32142857142857145,
+              0.7857142857142857
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.5,
+            "interval": [
+              0.32142857142857145,
+              0.7857142857142857
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.9924
+        },
+        "accuracy_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": 0.9092412093166349,
+            "interval": [
+              0.7637626158259733,
+              1.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 1.0,
+            "interval": [
+              0.0,
+              3.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.03571428571428571,
+            "interval": [
+              0.0,
+              0.10714285714285714
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.037037037037037035,
+            "interval": [
+              0.0,
+              0.1111111111111111
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": false,
+          "first_place_set_change_bootstrap_fraction": 0.129
+        },
+        "pooled_metric_sensitivity": {
+          "d_prime_vs_accuracy": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": -0.10910894511799618,
+              "interval": [
+                -0.5714285714285714,
+                0.35714285714285715
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 15.0,
+              "interval": [
+                8.0,
+                21.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.5357142857142857,
+              "interval": [
+                0.2857142857142857,
+                0.75
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.5555555555555556,
+              "interval": [
+                0.32,
+                0.800192307692305
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.9892
+          },
+          "d_prime_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 28,
+            "kendall_tau_b": {
+              "estimate": 0.0,
+              "interval": [
+                -0.5714285714285714,
+                0.35714285714285715
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 14.0,
+              "interval": [
+                9.0,
+                22.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.5,
+              "interval": [
+                0.32142857142857145,
+                0.7857142857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.5,
+              "interval": [
+                0.32142857142857145,
+                0.7857142857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.9924
+          },
+          "accuracy_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": 0.9092412093166349,
+              "interval": [
+                0.7637626158259733,
+                1.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 1.0,
+              "interval": [
+                0.0,
+                3.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.03571428571428571,
+              "interval": [
+                0.0,
+                0.10714285714285714
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.037037037037037035,
+              "interval": [
+                0.0,
+                0.1111111111111111
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": false,
+            "first_place_set_change_bootstrap_fraction": 0.129
+          }
+        }
+      }
+    },
+    "healthfc": {
+      "included_natural_sources": [
+        "healthfc"
+      ],
+      "excluded_natural_sources": [
+        "averitec",
+        "vitaminc"
+      ],
+      "available": true,
+      "clusters": 950,
+      "paired_items": 650,
+      "natural_items": 300,
+      "natural_datasets": [
+        "healthfc"
+      ],
+      "natural_counts_by_dataset_and_gold": {
+        "healthfc": {
+          "REFUTES": 100,
+          "SUPPORTS": 100,
+          "NOT_ENOUGH_INFO": 100
+        }
+      },
+      "natural_metric_weighting": "unweighted mean of dataset-level scores",
+      "confusion_predictions": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT_ENOUGH_INFO",
+        null
+      ],
+      "models": {
+        "glm-5.3-flash": {
+          "hits": 395,
+          "positives": 650,
+          "false_alarms": 36,
+          "negatives": 650,
+          "hit_rate": 0.6076923076923076,
+          "false_alarm_rate": 0.055384615384615386,
+          "d_prime": 1.8680545855638075,
+          "criterion": 0.660717885564341,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6076923076923076,
+              "interval": [
+                0.569485885934365,
+                0.6457384403036576
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.055384615384615386,
+              "interval": [
+                0.038225120909617535,
+                0.07324376624489445
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8680545855638075,
+              "interval": [
+                1.7020660788986912,
+                2.056883861034512
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.660717885564341,
+              "interval": [
+                0.5652717343486603,
+                0.764263426177905
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.81,
+              "interval": [
+                0.7317016711833785,
+                0.8842206477732791
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8533333333333334,
+              "interval": [
+                0.8120805369127517,
+                0.892088094230498
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8559793945330213,
+              "interval": [
+                0.8155496275378343,
+                0.8931433129728971
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                85,
+                1,
+                14,
+                0
+              ],
+              [
+                1,
+                90,
+                9,
+                0
+              ],
+              [
+                2,
+                16,
+                81,
+                1
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.81,
+              "accuracy": 0.8533333333333334,
+              "macro_f1": 0.8559793945330213
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.81,
+            "accuracy": 0.8533333333333334,
+            "macro_f1": 0.8559793945330213
+          }
+        },
+        "glm-5.4": {
+          "hits": 393,
+          "positives": 650,
+          "false_alarms": 29,
+          "negatives": 650,
+          "hit_rate": 0.6046153846153847,
+          "false_alarm_rate": 0.04461538461538461,
+          "d_prime": 1.9647812903698942,
+          "criterion": 0.7170787876888489,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6046153846153847,
+              "interval": [
+                0.5665090492603151,
+                0.642218018301297
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.04461538461538461,
+              "interval": [
+                0.029274682944174468,
+                0.06099612657216707
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9647812903698942,
+              "interval": [
+                1.7963982082357985,
+                2.1657634815416067
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7170787876888489,
+              "interval": [
+                0.6183924485108049,
+                0.8319159093004423
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.77,
+              "interval": [
+                0.6868686868686869,
+                0.8521763833992094
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8333333333333334,
+              "interval": [
+                0.7898299686926482,
+                0.8741258741258742
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.833972830891045,
+              "interval": [
+                0.7909020048158321,
+                0.87317857413367
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                83,
+                2,
+                15,
+                0
+              ],
+              [
+                3,
+                90,
+                7,
+                0
+              ],
+              [
+                2,
+                21,
+                77,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.77,
+              "accuracy": 0.8333333333333334,
+              "macro_f1": 0.833972830891045
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.77,
+            "accuracy": 0.8333333333333334,
+            "macro_f1": 0.833972830891045
+          }
+        },
+        "qwen3.8-flash": {
+          "hits": 504,
+          "positives": 650,
+          "false_alarms": 61,
+          "negatives": 650,
+          "hit_rate": 0.7753846153846153,
+          "false_alarm_rate": 0.09384615384615384,
+          "d_prime": 2.0741347087341815,
+          "criterion": 0.2803692808102203,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7753846153846153,
+              "interval": [
+                0.7429455959573984,
+                0.8072105034558297
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.09384615384615384,
+              "interval": [
+                0.07154206855286353,
+                0.11720126059237708
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.0741347087341815,
+              "interval": [
+                1.9205863307337587,
+                2.2412507793164385
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.2803692808102203,
+              "interval": [
+                0.19135674027873642,
+                0.37457615949947615
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.7,
+              "interval": [
+                0.6086956521739131,
+                0.7878787878787878
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8066666666666666,
+              "interval": [
+                0.7619047619047619,
+                0.8491242450388266
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.807026177350037,
+              "interval": [
+                0.7621256198693925,
+                0.8485936719241466
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                80,
+                3,
+                17,
+                0
+              ],
+              [
+                1,
+                92,
+                7,
+                0
+              ],
+              [
+                2,
+                28,
+                70,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.7,
+              "accuracy": 0.8066666666666666,
+              "macro_f1": 0.807026177350037
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.7,
+            "accuracy": 0.8066666666666666,
+            "macro_f1": 0.807026177350037
+          }
+        },
+        "qwen3.8-max": {
+          "hits": 518,
+          "positives": 650,
+          "false_alarms": 69,
+          "negatives": 650,
+          "hit_rate": 0.796923076923077,
+          "false_alarm_rate": 0.10615384615384615,
+          "d_prime": 2.077925988421744,
+          "criterion": 0.20828196511320074,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.796923076923077,
+              "interval": [
+                0.7657505131018786,
+                0.8264847655987265
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10615384615384615,
+              "interval": [
+                0.08256880733944955,
+                0.13009404388714735
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.077925988421744,
+              "interval": [
+                1.9289882688995308,
+                2.2399381747638953
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.20828196511320074,
+              "interval": [
+                0.1189929134057283,
+                0.3032955865056867
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.83,
+              "interval": [
+                0.7549019607843137,
+                0.9021739130434783
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8433333333333334,
+              "interval": [
+                0.801948051948052,
+                0.8823576097105508
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8445062660226849,
+              "interval": [
+                0.8027259263649589,
+                0.8827745250326325
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                81,
+                1,
+                18,
+                0
+              ],
+              [
+                3,
+                89,
+                8,
+                0
+              ],
+              [
+                2,
+                15,
+                83,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.83,
+              "accuracy": 0.8433333333333334,
+              "macro_f1": 0.8445062660226849
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.83,
+            "accuracy": 0.8433333333333334,
+            "macro_f1": 0.8445062660226849
+          }
+        },
+        "deepseek-v4.1-flash": {
+          "hits": 493,
+          "positives": 650,
+          "false_alarms": 79,
+          "negatives": 650,
+          "hit_rate": 0.7584615384615384,
+          "false_alarm_rate": 0.12153846153846154,
+          "d_prime": 1.8686928396131164,
+          "criterion": 0.23298408761225564,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7584615384615384,
+              "interval": [
+                0.7260268671275287,
+                0.7904522365270016
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.12153846153846154,
+              "interval": [
+                0.09651795752805939,
+                0.14668769716088328
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8686928396131164,
+              "interval": [
+                1.728301857797695,
+                2.0237781925556146
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.23298408761225564,
+              "interval": [
+                0.14668044548835635,
+                0.3227509703437504
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.84,
+              "interval": [
+                0.7653061224489796,
+                0.908165605691818
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.85,
+              "interval": [
+                0.810123417721519,
+                0.8892508143322475
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.851407063458562,
+              "interval": [
+                0.8106902608500909,
+                0.8893911197167096
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                81,
+                1,
+                18,
+                0
+              ],
+              [
+                2,
+                90,
+                8,
+                0
+              ],
+              [
+                1,
+                15,
+                84,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.84,
+              "accuracy": 0.85,
+              "macro_f1": 0.851407063458562
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.84,
+            "accuracy": 0.85,
+            "macro_f1": 0.851407063458562
+          }
+        },
+        "deepseek-v4-pro-0813": {
+          "hits": 450,
+          "positives": 650,
+          "false_alarms": 56,
+          "negatives": 650,
+          "hit_rate": 0.6923076923076923,
+          "false_alarm_rate": 0.08615384615384615,
+          "d_prime": 1.8672283906790472,
+          "criterion": 0.4312119719661682,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6923076923076923,
+              "interval": [
+                0.6567134518188074,
+                0.7283955462526891
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.08615384615384615,
+              "interval": [
+                0.06515063424947146,
+                0.1077893508757133
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8672283906790472,
+              "interval": [
+                1.7208146071884374,
+                2.0305967141503105
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.4312119719661682,
+              "interval": [
+                0.34152474377436287,
+                0.5268479638215651
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.71,
+              "interval": [
+                0.6226415094339622,
+                0.7977584837135397
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8133333333333334,
+              "interval": [
+                0.770182548098773,
+                0.8562595206093189
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8130967137285726,
+              "interval": [
+                0.7694490104431281,
+                0.8540859015753071
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                81,
+                2,
+                17,
+                0
+              ],
+              [
+                2,
+                92,
+                6,
+                0
+              ],
+              [
+                3,
+                26,
+                71,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.71,
+              "accuracy": 0.8133333333333334,
+              "macro_f1": 0.8130967137285726
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.71,
+            "accuracy": 0.8133333333333334,
+            "macro_f1": 0.8130967137285726
+          }
+        },
+        "MiniMax-M3.1-Flash": {
+          "hits": 383,
+          "positives": 650,
+          "false_alarms": 33,
+          "negatives": 650,
+          "hit_rate": 0.5892307692307692,
+          "false_alarm_rate": 0.05076923076923077,
+          "d_prime": 1.8630071768322987,
+          "criterion": 0.7059369123776085,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.5892307692307692,
+              "interval": [
+                0.5516680303071131,
+                0.6261268191268191
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.05076923076923077,
+              "interval": [
+                0.034742130242930803,
+                0.06782392544410633
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8630071768322987,
+              "interval": [
+                1.6988626606183665,
+                2.057061997021827
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7059369123776085,
+              "interval": [
+                0.6098202539442962,
+                0.8115666163520889
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.6,
+              "interval": [
+                0.5090868506493506,
+                0.6931946150696149
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8133333333333334,
+              "interval": [
+                0.7694912502751485,
+                0.856655574516496
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8087925005142672,
+              "interval": [
+                0.7645207173612654,
+                0.8508042795516093
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                92,
+                2,
+                6,
+                0
+              ],
+              [
+                3,
+                92,
+                5,
+                0
+              ],
+              [
+                4,
+                36,
+                60,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.6,
+              "accuracy": 0.8133333333333334,
+              "macro_f1": 0.8087925005142672
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.6,
+            "accuracy": 0.8133333333333334,
+            "macro_f1": 0.8087925005142672
+          }
+        },
+        "MiniMax-M4": {
+          "hits": 491,
+          "positives": 650,
+          "false_alarms": 68,
+          "negatives": 650,
+          "hit_rate": 0.7553846153846154,
+          "false_alarm_rate": 0.10461538461538461,
+          "d_prime": 1.9472162400649096,
+          "criterion": 0.28207530990065843,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7553846153846154,
+              "interval": [
+                0.7224717016143997,
+                0.7875592468508328
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10461538461538461,
+              "interval": [
+                0.08103975535168195,
+                0.1292834890965732
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9472162400649096,
+              "interval": [
+                1.8009908926315616,
+                2.108884570630313
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.28207530990065843,
+              "interval": [
+                0.19473339391387742,
+                0.37525380996370117
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.81,
+              "interval": [
+                0.7307692307692307,
+                0.8846153846153846
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8266666666666667,
+              "interval": [
+                0.784125138427464,
+                0.8679913087771799
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8281643852137731,
+              "interval": [
+                0.7855337880325314,
+                0.8689108022313687
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "healthfc": [
+              [
+                79,
+                1,
+                20,
+                0
+              ],
+              [
+                3,
+                88,
+                9,
+                0
+              ],
+              [
+                2,
+                17,
+                81,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "healthfc": {
+              "recall": 0.81,
+              "accuracy": 0.8266666666666667,
+              "macro_f1": 0.8281643852137731
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.81,
+            "accuracy": 0.8266666666666667,
+            "macro_f1": 0.8281643852137731
+          }
+        }
+      },
+      "H1": {
+        "rho_recall_criterion": {
+          "estimate": -0.5748606057183643,
+          "interval": [
+            -0.7784570702436183,
+            -0.23948950202546698
+          ],
+          "bootstrap_usable": 5000
+        },
+        "rho_recall_discrimination": {
+          "estimate": 0.3592878785739777,
+          "interval": [
+            -0.4191691916696407,
+            0.5238095238095238
+          ],
+          "bootstrap_usable": 5000
+        },
+        "absolute_correlation_difference": {
+          "estimate": 0.21557272714438658,
+          "interval": [
+            -0.0958101009530607,
+            0.6747477697966319
+          ],
+          "bootstrap_usable": 5000
+        },
+        "p_unadjusted": 0.7098580283943211
+      },
+      "H4": {
+        "rankings": {
+          "d_prime": [
+            {
+              "model": "qwen3.8-max",
+              "score": 2.077925988421744
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 2.0741347087341815
+            },
+            {
+              "model": "glm-5.4",
+              "score": 1.9647812903698942
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 1.9472162400649096
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 1.8686928396131164
+            },
+            {
+              "model": "glm-5.3-flash",
+              "score": 1.8680545855638075
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 1.8672283906790472
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 1.8630071768322987
+            }
+          ],
+          "accuracy": [
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.8533333333333334
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.85
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.8433333333333334
+            },
+            {
+              "model": "glm-5.4",
+              "score": 0.8333333333333334
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.8266666666666667
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.8133333333333334
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.8133333333333334
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.8066666666666666
+            }
+          ],
+          "macro_f1": [
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.8559793945330213
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.851407063458562
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.8445062660226849
+            },
+            {
+              "model": "glm-5.4",
+              "score": 0.833972830891045
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.8281643852137731
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.8130967137285726
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.8087925005142672
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.807026177350037
+            }
+          ]
+        },
+        "d_prime_vs_accuracy": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": 0.036369648372665396,
+            "interval": [
+              -0.5,
+              0.32732683535398854
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 13.0,
+            "interval": [
+              9.0,
+              20.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.4642857142857143,
+            "interval": [
+              0.32142857142857145,
+              0.7142857142857143
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.48148148148148145,
+            "interval": [
+              0.3333333333333333,
+              0.75
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.9314
+        },
+        "d_prime_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 28,
+          "kendall_tau_b": {
+            "estimate": 0.07142857142857142,
+            "interval": [
+              -0.5,
+              0.35714285714285715
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 13.0,
+            "interval": [
+              9.0,
+              21.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.4642857142857143,
+            "interval": [
+              0.32142857142857145,
+              0.75
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.4642857142857143,
+            "interval": [
+              0.32142857142857145,
+              0.75
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.9284
+        },
+        "accuracy_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": 0.9819805060619657,
+            "interval": [
+              0.8153742483272113,
+              1.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              2.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.07142857142857142
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.07692307692307693
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": false,
+          "first_place_set_change_bootstrap_fraction": 0.1446
+        },
+        "pooled_metric_sensitivity": {
+          "d_prime_vs_accuracy": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": 0.036369648372665396,
+              "interval": [
+                -0.5,
+                0.32732683535398854
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 13.0,
+              "interval": [
+                9.0,
+                20.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.4642857142857143,
+              "interval": [
+                0.32142857142857145,
+                0.7142857142857143
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.48148148148148145,
+              "interval": [
+                0.3333333333333333,
+                0.75
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.9314
+          },
+          "d_prime_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 28,
+            "kendall_tau_b": {
+              "estimate": 0.07142857142857142,
+              "interval": [
+                -0.5,
+                0.35714285714285715
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 13.0,
+              "interval": [
+                9.0,
+                21.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.4642857142857143,
+              "interval": [
+                0.32142857142857145,
+                0.75
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.4642857142857143,
+              "interval": [
+                0.32142857142857145,
+                0.75
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.9284
+          },
+          "accuracy_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": 0.9819805060619657,
+              "interval": [
+                0.8153742483272113,
+                1.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                2.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.07142857142857142
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.07692307692307693
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": false,
+            "first_place_set_change_bootstrap_fraction": 0.1446
+          }
+        }
+      }
+    },
+    "vitaminc": {
+      "included_natural_sources": [
+        "vitaminc"
+      ],
+      "excluded_natural_sources": [
+        "averitec",
+        "healthfc"
+      ],
+      "available": true,
+      "clusters": 950,
+      "paired_items": 650,
+      "natural_items": 300,
+      "natural_datasets": [
+        "vitaminc"
+      ],
+      "natural_counts_by_dataset_and_gold": {
+        "vitaminc": {
+          "NOT_ENOUGH_INFO": 100,
+          "REFUTES": 100,
+          "SUPPORTS": 100
+        }
+      },
+      "natural_metric_weighting": "unweighted mean of dataset-level scores",
+      "confusion_predictions": [
+        "SUPPORTS",
+        "REFUTES",
+        "NOT_ENOUGH_INFO",
+        null
+      ],
+      "models": {
+        "glm-5.3-flash": {
+          "hits": 395,
+          "positives": 650,
+          "false_alarms": 36,
+          "negatives": 650,
+          "hit_rate": 0.6076923076923076,
+          "false_alarm_rate": 0.055384615384615386,
+          "d_prime": 1.8680545855638075,
+          "criterion": 0.660717885564341,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6076923076923076,
+              "interval": [
+                0.5712143360138113,
+                0.6440428713858425
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.055384615384615386,
+              "interval": [
+                0.039155801610196654,
+                0.07348417805376808
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8680545855638075,
+              "interval": [
+                1.7010448805643175,
+                2.0539122944114663
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.660717885564341,
+              "interval": [
+                0.5659934033914957,
+                0.7606256406848123
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.72,
+              "interval": [
+                0.6296192259675406,
+                0.8055622977346277
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7933333333333333,
+              "interval": [
+                0.7473674845476681,
+                0.8382365074742768
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7957930502931395,
+              "interval": [
+                0.7496823781838505,
+                0.8395358046582534
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                95,
+                1,
+                4,
+                0
+              ],
+              [
+                6,
+                71,
+                22,
+                1
+              ],
+              [
+                16,
+                9,
+                72,
+                3
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.72,
+              "accuracy": 0.7933333333333333,
+              "macro_f1": 0.7957930502931395
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.72,
+            "accuracy": 0.7933333333333333,
+            "macro_f1": 0.7957930502931395
+          }
+        },
+        "glm-5.4": {
+          "hits": 393,
+          "positives": 650,
+          "false_alarms": 29,
+          "negatives": 650,
+          "hit_rate": 0.6046153846153847,
+          "false_alarm_rate": 0.04461538461538461,
+          "d_prime": 1.9647812903698942,
+          "criterion": 0.7170787876888489,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6046153846153847,
+              "interval": [
+                0.567118492764518,
+                0.6416288334705886
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.04461538461538461,
+              "interval": [
+                0.0297339593114241,
+                0.06144393241167435
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9647812903698942,
+              "interval": [
+                1.7890216402558896,
+                2.1625037034810335
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7170787876888489,
+              "interval": [
+                0.618812527197641,
+                0.8274249091809921
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.71,
+              "interval": [
+                0.6224489795918368,
+                0.7954606549364612
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8033333333333333,
+              "interval": [
+                0.7577828099720112,
+                0.847972972972973
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8022609819121448,
+              "interval": [
+                0.7557218107251725,
+                0.8460881439369627
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                93,
+                1,
+                5,
+                1
+              ],
+              [
+                7,
+                77,
+                16,
+                0
+              ],
+              [
+                15,
+                14,
+                71,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.71,
+              "accuracy": 0.8033333333333333,
+              "macro_f1": 0.8022609819121448
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.71,
+            "accuracy": 0.8033333333333333,
+            "macro_f1": 0.8022609819121448
+          }
+        },
+        "qwen3.8-flash": {
+          "hits": 504,
+          "positives": 650,
+          "false_alarms": 61,
+          "negatives": 650,
+          "hit_rate": 0.7753846153846153,
+          "false_alarm_rate": 0.09384615384615384,
+          "d_prime": 2.0741347087341815,
+          "criterion": 0.2803692808102203,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7753846153846153,
+              "interval": [
+                0.7424207351290685,
+                0.8060441482206188
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.09384615384615384,
+              "interval": [
+                0.07209960744443503,
+                0.1172861241523213
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.0741347087341815,
+              "interval": [
+                1.9199330221703304,
+                2.24025400156406
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.2803692808102203,
+              "interval": [
+                0.19283757194849166,
+                0.37293024786336876
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.84,
+              "interval": [
+                0.7634408602150538,
+                0.9098401639344261
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7733333333333333,
+              "interval": [
+                0.7242524916943521,
+                0.8190797893838692
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7772358055153381,
+              "interval": [
+                0.7285067625081251,
+                0.8215277726868201
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                78,
+                1,
+                21,
+                0
+              ],
+              [
+                3,
+                70,
+                27,
+                0
+              ],
+              [
+                9,
+                7,
+                84,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.84,
+              "accuracy": 0.7733333333333333,
+              "macro_f1": 0.7772358055153381
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.84,
+            "accuracy": 0.7733333333333333,
+            "macro_f1": 0.7772358055153381
+          }
+        },
+        "qwen3.8-max": {
+          "hits": 518,
+          "positives": 650,
+          "false_alarms": 69,
+          "negatives": 650,
+          "hit_rate": 0.796923076923077,
+          "false_alarm_rate": 0.10615384615384615,
+          "d_prime": 2.077925988421744,
+          "criterion": 0.20828196511320074,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.796923076923077,
+              "interval": [
+                0.7656925632294332,
+                0.8273730730613194
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10615384615384615,
+              "interval": [
+                0.08385069497045902,
+                0.1303681549647807
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 2.077925988421744,
+              "interval": [
+                1.9267316824450214,
+                2.2418777308075177
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.20828196511320074,
+              "interval": [
+                0.12106220572811507,
+                0.29826420617402954
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.84,
+              "interval": [
+                0.7614678899082569,
+                0.910267857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7733333333333333,
+              "interval": [
+                0.7244443923236493,
+                0.819078947368421
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7775482661859145,
+              "interval": [
+                0.7280569349933568,
+                0.8218216440636904
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                76,
+                2,
+                22,
+                0
+              ],
+              [
+                2,
+                72,
+                26,
+                0
+              ],
+              [
+                7,
+                9,
+                84,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.84,
+              "accuracy": 0.7733333333333333,
+              "macro_f1": 0.7775482661859145
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.84,
+            "accuracy": 0.7733333333333333,
+            "macro_f1": 0.7775482661859145
+          }
+        },
+        "deepseek-v4.1-flash": {
+          "hits": 493,
+          "positives": 650,
+          "false_alarms": 79,
+          "negatives": 650,
+          "hit_rate": 0.7584615384615384,
+          "false_alarm_rate": 0.12153846153846154,
+          "d_prime": 1.8686928396131164,
+          "criterion": 0.23298408761225564,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7584615384615384,
+              "interval": [
+                0.7254268273917603,
+                0.7906268168604651
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.12153846153846154,
+              "interval": [
+                0.09785932721712538,
+                0.14674735249621784
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8686928396131164,
+              "interval": [
+                1.7279786862100193,
+                2.0243945219505473
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.23298408761225564,
+              "interval": [
+                0.14655387324408947,
+                0.32204511585426215
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.85,
+              "interval": [
+                0.7756961663169941,
+                0.918186456400742
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7766666666666666,
+              "interval": [
+                0.7290282825988187,
+                0.8223723504580563
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7801258504923426,
+              "interval": [
+                0.7319398035758958,
+                0.825067324457921
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                81,
+                0,
+                19,
+                0
+              ],
+              [
+                3,
+                67,
+                30,
+                0
+              ],
+              [
+                7,
+                8,
+                85,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.85,
+              "accuracy": 0.7766666666666666,
+              "macro_f1": 0.7801258504923426
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.85,
+            "accuracy": 0.7766666666666666,
+            "macro_f1": 0.7801258504923426
+          }
+        },
+        "deepseek-v4-pro-0813": {
+          "hits": 450,
+          "positives": 650,
+          "false_alarms": 56,
+          "negatives": 650,
+          "hit_rate": 0.6923076923076923,
+          "false_alarm_rate": 0.08615384615384615,
+          "d_prime": 1.8672283906790472,
+          "criterion": 0.4312119719661682,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.6923076923076923,
+              "interval": [
+                0.6565801525426186,
+                0.7269942008866598
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.08615384615384615,
+              "interval": [
+                0.06508692545844248,
+                0.10866391512239214
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8672283906790472,
+              "interval": [
+                1.7180854484997847,
+                2.0324025964737364
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.4312119719661682,
+              "interval": [
+                0.3411232251424147,
+                0.5235491464570636
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.8,
+              "interval": [
+                0.717948717948718,
+                0.8771971201588877
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.8,
+              "interval": [
+                0.754207355951542,
+                0.8440699977988113
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.8005546067758371,
+              "interval": [
+                0.7543672737350532,
+                0.8431794220879832
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                88,
+                2,
+                10,
+                0
+              ],
+              [
+                4,
+                72,
+                24,
+                0
+              ],
+              [
+                9,
+                11,
+                80,
+                0
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.8,
+              "accuracy": 0.8,
+              "macro_f1": 0.8005546067758371
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.8,
+            "accuracy": 0.8,
+            "macro_f1": 0.8005546067758371
+          }
+        },
+        "MiniMax-M3.1-Flash": {
+          "hits": 383,
+          "positives": 650,
+          "false_alarms": 33,
+          "negatives": 650,
+          "hit_rate": 0.5892307692307692,
+          "false_alarm_rate": 0.05076923076923077,
+          "d_prime": 1.8630071768322987,
+          "criterion": 0.7059369123776085,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.5892307692307692,
+              "interval": [
+                0.5514578577888798,
+                0.6270934912158501
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.05076923076923077,
+              "interval": [
+                0.03475376381060595,
+                0.06821705426356589
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.8630071768322987,
+              "interval": [
+                1.6984344140880554,
+                2.0530234785486927
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.7059369123776085,
+              "interval": [
+                0.6072283814291503,
+                0.8113995493769762
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.64,
+              "interval": [
+                0.5420463395638628,
+                0.7340425531914894
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.7666666666666667,
+              "interval": [
+                0.7179464285714285,
+                0.8144329896907216
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7619162215120184,
+              "interval": [
+                0.7115140619333741,
+                0.8087318854501945
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                97,
+                1,
+                2,
+                0
+              ],
+              [
+                11,
+                69,
+                20,
+                0
+              ],
+              [
+                22,
+                13,
+                64,
+                1
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.64,
+              "accuracy": 0.7666666666666667,
+              "macro_f1": 0.7619162215120184
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.64,
+            "accuracy": 0.7666666666666667,
+            "macro_f1": 0.7619162215120184
+          }
+        },
+        "MiniMax-M4": {
+          "hits": 491,
+          "positives": 650,
+          "false_alarms": 68,
+          "negatives": 650,
+          "hit_rate": 0.7553846153846154,
+          "false_alarm_rate": 0.10461538461538461,
+          "d_prime": 1.9472162400649096,
+          "criterion": 0.28207530990065843,
+          "loglinear_corrected": false,
+          "intervals": {
+            "hit_rate": {
+              "estimate": 0.7553846153846154,
+              "interval": [
+                0.7224783061437001,
+                0.7877862595419848
+              ],
+              "bootstrap_usable": 5000
+            },
+            "false_alarm_rate": {
+              "estimate": 0.10461538461538461,
+              "interval": [
+                0.08128715417168852,
+                0.12928448457592576
+              ],
+              "bootstrap_usable": 5000
+            },
+            "d_prime": {
+              "estimate": 1.9472162400649096,
+              "interval": [
+                1.7991927155830356,
+                2.1062083024116736
+              ],
+              "bootstrap_usable": 5000
+            },
+            "criterion": {
+              "estimate": 0.28207530990065843,
+              "interval": [
+                0.19219982808741776,
+                0.37319984682800533
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_recall": {
+              "estimate": 0.84,
+              "interval": [
+                0.7641509433962265,
+                0.9090909090909091
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_accuracy": {
+              "estimate": 0.79,
+              "interval": [
+                0.7431483066971081,
+                0.8344161219575127
+              ],
+              "bootstrap_usable": 5000
+            },
+            "natural_macro_f1": {
+              "estimate": 0.7973310167436424,
+              "interval": [
+                0.7513522355090364,
+                0.839406574969191
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "natural_confusion_by_dataset": {
+            "vitaminc": [
+              [
+                82,
+                1,
+                14,
+                3
+              ],
+              [
+                4,
+                71,
+                25,
+                0
+              ],
+              [
+                7,
+                8,
+                84,
+                1
+              ]
+            ]
+          },
+          "natural_scores_by_dataset": {
+            "vitaminc": {
+              "recall": 0.84,
+              "accuracy": 0.79,
+              "macro_f1": 0.7973310167436424
+            }
+          },
+          "natural_pooled": {
+            "recall": 0.84,
+            "accuracy": 0.79,
+            "macro_f1": 0.7973310167436424
+          }
+        }
+      },
+      "H1": {
+        "rho_recall_criterion": {
+          "estimate": -0.9027075674773932,
+          "interval": [
+            -0.9761904761904762,
+            -0.6107893935757621
+          ],
+          "bootstrap_usable": 5000
+        },
+        "rho_recall_discrimination": {
+          "estimate": 0.4879500364742666,
+          "interval": [
+            -0.2515015150017844,
+            0.8333333333333334
+          ],
+          "bootstrap_usable": 5000
+        },
+        "absolute_correlation_difference": {
+          "estimate": 0.4147575310031266,
+          "interval": [
+            -0.024685783974555373,
+            0.8809523809523809
+          ],
+          "bootstrap_usable": 5000
+        },
+        "p_unadjusted": 0.10997800439912017
+      },
+      "H4": {
+        "rankings": {
+          "d_prime": [
+            {
+              "model": "qwen3.8-max",
+              "score": 2.077925988421744
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 2.0741347087341815
+            },
+            {
+              "model": "glm-5.4",
+              "score": 1.9647812903698942
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 1.9472162400649096
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 1.8686928396131164
+            },
+            {
+              "model": "glm-5.3-flash",
+              "score": 1.8680545855638075
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 1.8672283906790472
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 1.8630071768322987
+            }
+          ],
+          "accuracy": [
+            {
+              "model": "glm-5.4",
+              "score": 0.8033333333333333
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.8
+            },
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.7933333333333333
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.79
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.7766666666666666
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.7733333333333333
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.7733333333333333
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.7666666666666667
+            }
+          ],
+          "macro_f1": [
+            {
+              "model": "glm-5.4",
+              "score": 0.8022609819121448
+            },
+            {
+              "model": "deepseek-v4-pro-0813",
+              "score": 0.8005546067758371
+            },
+            {
+              "model": "MiniMax-M4",
+              "score": 0.7973310167436424
+            },
+            {
+              "model": "glm-5.3-flash",
+              "score": 0.7957930502931395
+            },
+            {
+              "model": "deepseek-v4.1-flash",
+              "score": 0.7801258504923426
+            },
+            {
+              "model": "qwen3.8-max",
+              "score": 0.7775482661859145
+            },
+            {
+              "model": "qwen3.8-flash",
+              "score": 0.7772358055153381
+            },
+            {
+              "model": "MiniMax-M3.1-Flash",
+              "score": 0.7619162215120184
+            }
+          ]
+        },
+        "d_prime_vs_accuracy": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": -0.10910894511799618,
+            "interval": [
+              -0.5714285714285714,
+              0.38575837490522974
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 15.0,
+            "interval": [
+              8.0,
+              22.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.5357142857142857,
+            "interval": [
+              0.2857142857142857,
+              0.7857142857142857
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.5555555555555556,
+            "interval": [
+              0.2962962962962963,
+              0.8
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.976
+        },
+        "d_prime_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 28,
+          "kendall_tau_b": {
+            "estimate": 0.0,
+            "interval": [
+              -0.5714285714285714,
+              0.35714285714285715
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 14.0,
+            "interval": [
+              9.0,
+              22.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.5,
+            "interval": [
+              0.32142857142857145,
+              0.7857142857142857
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.5,
+            "interval": [
+              0.32142857142857145,
+              0.7857142857142857
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": true,
+          "first_place_set_change_bootstrap_fraction": 0.9734
+        },
+        "accuracy_vs_macro_f1": {
+          "pair_count": 28,
+          "comparable_pair_count": 27,
+          "kendall_tau_b": {
+            "estimate": 0.9092412093166349,
+            "interval": [
+              0.667124384994991,
+              1.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_count": {
+            "estimate": 1.0,
+            "interval": [
+              0.0,
+              4.0
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_all_pairs": {
+            "estimate": 0.03571428571428571,
+            "interval": [
+              0.0,
+              0.14285714285714285
+            ],
+            "bootstrap_usable": 5000
+          },
+          "inversion_fraction_untied_pairs": {
+            "estimate": 0.037037037037037035,
+            "interval": [
+              0.0,
+              0.15384615384615385
+            ],
+            "bootstrap_usable": 5000
+          },
+          "first_place_set_changed": false,
+          "first_place_set_change_bootstrap_fraction": 0.227
+        },
+        "pooled_metric_sensitivity": {
+          "d_prime_vs_accuracy": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": -0.10910894511799618,
+              "interval": [
+                -0.5714285714285714,
+                0.38575837490522974
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 15.0,
+              "interval": [
+                8.0,
+                22.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.5357142857142857,
+              "interval": [
+                0.2857142857142857,
+                0.7857142857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.5555555555555556,
+              "interval": [
+                0.2962962962962963,
+                0.8
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.976
+          },
+          "d_prime_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 28,
+            "kendall_tau_b": {
+              "estimate": 0.0,
+              "interval": [
+                -0.5714285714285714,
+                0.35714285714285715
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 14.0,
+              "interval": [
+                9.0,
+                22.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.5,
+              "interval": [
+                0.32142857142857145,
+                0.7857142857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.5,
+              "interval": [
+                0.32142857142857145,
+                0.7857142857142857
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": true,
+            "first_place_set_change_bootstrap_fraction": 0.9734
+          },
+          "accuracy_vs_macro_f1": {
+            "pair_count": 28,
+            "comparable_pair_count": 27,
+            "kendall_tau_b": {
+              "estimate": 0.9092412093166349,
+              "interval": [
+                0.667124384994991,
+                1.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_count": {
+              "estimate": 1.0,
+              "interval": [
+                0.0,
+                4.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_all_pairs": {
+              "estimate": 0.03571428571428571,
+              "interval": [
+                0.0,
+                0.14285714285714285
+              ],
+              "bootstrap_usable": 5000
+            },
+            "inversion_fraction_untied_pairs": {
+              "estimate": 0.037037037037037035,
+              "interval": [
+                0.0,
+                0.15384615384615385
+              ],
+              "bootstrap_usable": 5000
+            },
+            "first_place_set_changed": false,
+            "first_place_set_change_bootstrap_fraction": 0.227
+          }
+        }
+      }
+    }
+  },
+  "interim": true,
+  "estimate_status": "provisional_stage_2"
+}

@@ -1,0 +1,58 @@
+{
+  "glm-5.3-flash": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "glm-5.4": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "qwen3.8-flash": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "qwen3.8-max": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "deepseek-v4.1-flash": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "deepseek-v4-pro-0813": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "MiniMax-M3.1-Flash": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "MiniMax-M4": {
+    "temperature": 0,
+    "max_tokens": 6144,
+    "response_format": {
+      "type": "json_object"
+    }
+  }
+}

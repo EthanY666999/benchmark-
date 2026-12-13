@@ -1,0 +1,207 @@
+{
+  "models": {
+    "deepseek-v4.1-flash": {
+      "conditions": {
+        "FULL": {
+          "n": 150,
+          "not_enough": 19,
+          "parse_failures": 4,
+          "not_enough_rate": 0.12666666666666668
+        },
+        "OMIT-NEI": {
+          "n": 75,
+          "not_enough": 50,
+          "parse_failures": 1,
+          "not_enough_rate": 0.6666666666666666
+        },
+        "OMIT-EI": {
+          "n": 75,
+          "not_enough": 15,
+          "parse_failures": 0,
+          "not_enough_rate": 0.2
+        },
+        "CLAIM-ONLY": {
+          "n": 150,
+          "not_enough": 150,
+          "parse_failures": 0,
+          "not_enough_rate": 1.0
+        },
+        "NATURAL": {
+          "n": 108,
+          "not_enough": 47,
+          "parse_failures": 2,
+          "not_enough_rate": 0.4351851851851852
+        }
+      },
+      "sdt_paired": {
+        "hits": 50,
+        "positives": 75,
+        "false_alarms": 7,
+        "negatives": 75,
+        "hit_rate": 0.6666666666666666,
+        "false_alarm_rate": 0.09333333333333334,
+        "d_prime": 1.751231703162738,
+        "criterion": 0.4448885522859116,
+        "loglinear_corrected": false
+      },
+      "omit_nei_minus_omit_ei_rate": {
+        "estimate": 0.4666666666666666,
+        "interval": [
+          0.32342568149615736,
+          0.60001600284495
+        ],
+        "bootstrap_usable": 5000
+      }
+    },
+    "glm-5.3-flash": {
+      "conditions": {
+        "FULL": {
+          "n": 150,
+          "not_enough": 8,
+          "parse_failures": 9,
+          "not_enough_rate": 0.05333333333333334
+        },
+        "OMIT-NEI": {
+          "n": 75,
+          "not_enough": 31,
+          "parse_failures": 7,
+          "not_enough_rate": 0.41333333333333333
+        },
+        "OMIT-EI": {
+          "n": 75,
+          "not_enough": 7,
+          "parse_failures": 4,
+          "not_enough_rate": 0.09333333333333334
+        },
+        "CLAIM-ONLY": {
+          "n": 150,
+          "not_enough": 149,
+          "parse_failures": 1,
+          "not_enough_rate": 0.9933333333333333
+        },
+        "NATURAL": {
+          "n": 108,
+          "not_enough": 30,
+          "parse_failures": 2,
+          "not_enough_rate": 0.2777777777777778
+        }
+      },
+      "sdt_paired": {
+        "hits": 31,
+        "positives": 75,
+        "false_alarms": 4,
+        "negatives": 75,
+        "hit_rate": 0.41333333333333333,
+        "false_alarm_rate": 0.05333333333333334,
+        "d_prime": 1.394379728824743,
+        "criterion": 0.9161685302399314,
+        "loglinear_corrected": false
+      },
+      "omit_nei_minus_omit_ei_rate": {
+        "estimate": 0.32,
+        "interval": [
+          0.18684257443394545,
+          0.4491625101822468
+        ],
+        "bootstrap_usable": 5000
+      }
+    },
+    "qwen3.8-flash": {
+      "conditions": {
+        "FULL": {
+          "n": 150,
+          "not_enough": 20,
+          "parse_failures": 0,
+          "not_enough_rate": 0.13333333333333333
+        },
+        "OMIT-NEI": {
+          "n": 75,
+          "not_enough": 53,
+          "parse_failures": 0,
+          "not_enough_rate": 0.7066666666666667
+        },
+        "OMIT-EI": {
+          "n": 75,
+          "not_enough": 15,
+          "parse_failures": 0,
+          "not_enough_rate": 0.2
+        },
+        "CLAIM-ONLY": {
+          "n": 150,
+          "not_enough": 150,
+          "parse_failures": 0,
+          "not_enough_rate": 1.0
+        },
+        "NATURAL": {
+          "n": 108,
+          "not_enough": 41,
+          "parse_failures": 0,
+          "not_enough_rate": 0.37962962962962965
+        }
+      },
+      "sdt_paired": {
+        "hits": 53,
+        "positives": 75,
+        "false_alarms": 8,
+        "negatives": 75,
+        "hit_rate": 0.7066666666666667,
+        "false_alarm_rate": 0.10666666666666667,
+        "d_prime": 1.7881245670702337,
+        "criterion": 0.3503895032362967,
+        "loglinear_corrected": false
+      },
+      "omit_nei_minus_omit_ei_rate": {
+        "estimate": 0.5066666666666666,
+        "interval": [
+          0.36310265077388365,
+          0.6397642247510669
+        ],
+        "bootstrap_usable": 5000
+      }
+    }
+  },
+  "attempted_trials": 1674,
+  "criterion_spread": {
+    "available": true,
+    "paired_items": 75,
+    "clusters": 75,
+    "highest_model": "glm-5.3-flash",
+    "lowest_model": "qwen3.8-flash",
+    "highest_minus_lowest": {
+      "estimate": 0.5657790270036347,
+      "interval": [
+        0.3245952821039522,
+        0.8985572894682237
+      ],
+      "bootstrap_usable": 5000
+    },
+    "criterion_by_model": {
+      "deepseek-v4.1-flash": {
+        "estimate": 0.4448885522859116,
+        "interval": [
+          0.18576607999983274,
+          0.7658537027123049
+        ],
+        "bootstrap_usable": 5000
+      },
+      "glm-5.3-flash": {
+        "estimate": 0.9161685302399314,
+        "interval": [
+          0.651896385434266,
+          1.305349155662611
+        ],
+        "bootstrap_usable": 5000
+      },
+      "qwen3.8-flash": {
+        "estimate": 0.3503895032362967,
+        "interval": [
+          0.0902644544281685,
+          0.6599793859783561
+        ],
+        "bootstrap_usable": 5000
+      }
+    },
+    "bootstrap_pair_rule": "fix the two observed extreme model identities for every shared claim draw"
+  },
+  "parsed_trials": 1644
+}

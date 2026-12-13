@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "tool_free_request_attempts": 51351,
+    "full_http_response_bodies": 51191
+  },
+  "requested_to_returned_models": [
+    {
+      "requested": "MiniMax-M3.1-Flash",
+      "returned": "MiniMax-M3.1-Flash",
+      "count": 9348
+    },
+    {
+      "requested": "MiniMax-M4",
+      "returned": "MiniMax-M4",
+      "count": 3450
+    },
+    {
+      "requested": "deepseek-v4-pro-0813",
+      "returned": "deepseek-v4-pro-0813",
+      "count": 3450
+    },
+    {
+      "requested": "deepseek-v4.1-flash",
+      "returned": "deepseek-v4.1-flash",
+      "count": 9348
+    },
+    {
+      "requested": "glm-5.3-flash",
+      "returned": "glm-5.3-flash",
+      "count": 9348
+    },
+    {
+      "requested": "glm-5.4",
+      "returned": "moderate/glm-5.4",
+      "count": 3450
+    },
+    {
+      "requested": "qwen3.8-flash",
+      "returned": "qwen3.8-flash",
+      "count": 9348
+    },
+    {
+      "requested": "qwen3.8-max",
+      "returned": "qwen3.8-max",
+      "count": 3449
+    }
+  ]
+}
