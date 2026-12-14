@@ -1,0 +1,22 @@
+{
+  "name": "batches/oubvyndjh6t07nopewibldr2gf8rxab4wzo3",
+  "metadata": {
+    "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+    "model": "models/gemini-3.8-flash",
+    "displayName": "m1c-gemini-3.8-flash-00203-10-411b4b57c5d3",
+    "createTime": "2026-12-13T22:10:29.855258768Z",
+    "endTime": "2026-12-13T22:11:41.931661Z",
+    "updateTime": "2026-12-13T22:11:41.931661Z",
+    "batchStats": {
+      "requestCount": "22",
+      "failedRequestCount": "22"
+    },
+    "state": "BATCH_STATE_CANCELLED",
+    "name": "batches/oubvyndjh6t07nopewibldr2gf8rxab4wzo3"
+  },
+  "done": true,
+  "error": {
+    "code": 13,
+    "message": "Batch oubvyndjh6t07nopewibldr2gf8rxab4wzo3 failed without error."
+  }
+}
