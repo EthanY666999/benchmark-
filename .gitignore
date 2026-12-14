@@ -9,3 +9,11 @@ __pycache__/
 /M1/plans/main.jsonl
 /M1/runs/main.a.journal.jsonl
 /M1/runs/main.b.journal.jsonl
+
+# Restored copies of files tracked in compressed parts.
+/M1/reproduced/h3.scored.jsonl
+/M1/reproduced/main.scored.jsonl
+/M1/runs/h3.a.journal.jsonl
+/M1/runs/h3.b.journal.jsonl
+/M1/runs/repeat.journal.jsonl
+/M1/stage3_2026_12/GPT_PLAN_CANDIDATES/full.jsonl
