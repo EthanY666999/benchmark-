@@ -1,0 +1,3667 @@
+{
+  "channel": "智星云",
+  "bootstrap_seed": 541882915,
+  "bootstrap_resamples": 5000,
+  "first_round_freeze": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "analysis_sha256": {
+    "D1_RULES.md": "095e359e4afe96cb81f04b5c1c570a5b51d96af59ad9c53cc1db1f9960228861",
+    "d1_natural.py": "3c1131bdc480747c953098eb11f7e080e871e256b200e7bac37be3bf802db03c"
+  },
+  "scheduled": 7200,
+  "by_source": {
+    "vitaminc": {
+      "glm-5.3-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 72,
+          "denominator": 100,
+          "estimate": 0.72,
+          "interval": [
+            0.631578947368421,
+            0.8064516129032258
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 26,
+          "denominator": 200,
+          "estimate": 0.13,
+          "interval": [
+            0.08629441624365482,
+            0.17989682539682536
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 95,
+              "denominator": 100,
+              "estimate": 0.95,
+              "interval": [
+                0.9032258064516129,
+                0.9895833333333334
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 4,
+              "denominator": 100,
+              "estimate": 0.04,
+              "interval": [
+                0.009259259259259259,
+                0.08183155080213884
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.01904761904761905,
+                0.1098928571428571
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 71,
+              "denominator": 100,
+              "estimate": 0.71,
+              "interval": [
+                0.6179775280898876,
+                0.7962962962962963
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 22,
+              "denominator": 100,
+              "estimate": 0.22,
+              "interval": [
+                0.14285714285714285,
+                0.3069306930693069
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03260869565217391
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 16,
+              "denominator": 100,
+              "estimate": 0.16,
+              "interval": [
+                0.09195402298850575,
+                0.2346960958296362
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.038461538461538464,
+                0.1495443925233643
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 72,
+              "denominator": 100,
+              "estimate": 0.72,
+              "interval": [
+                0.631578947368421,
+                0.8064516129032258
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06741573033707865
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "glm-5.4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 71,
+          "denominator": 100,
+          "estimate": 0.71,
+          "interval": [
+            0.6185339599757429,
+            0.7964924927910904
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 21,
+          "denominator": 200,
+          "estimate": 0.105,
+          "interval": [
+            0.06467661691542288,
+            0.14925373134328357
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 93,
+              "denominator": 100,
+              "estimate": 0.93,
+              "interval": [
+                0.875,
+                0.9756171025565676
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 5,
+              "denominator": 100,
+              "estimate": 0.05,
+              "interval": [
+                0.010526315789473684,
+                0.09574468085106383
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03333333333333333
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.02247191011235955,
+                0.12371134020618557
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 77,
+              "denominator": 100,
+              "estimate": 0.77,
+              "interval": [
+                0.6841992802519119,
+                0.8526315789473684
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 16,
+              "denominator": 100,
+              "estimate": 0.16,
+              "interval": [
+                0.09090909090909091,
+                0.23596169158630442
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 15,
+              "denominator": 100,
+              "estimate": 0.15,
+              "interval": [
+                0.0833118556701031,
+                0.22340425531914893
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 14,
+              "denominator": 100,
+              "estimate": 0.14,
+              "interval": [
+                0.07692307692307693,
+                0.21053838725253482
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 71,
+              "denominator": 100,
+              "estimate": 0.71,
+              "interval": [
+                0.6185339599757429,
+                0.7964924927910904
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 84,
+          "denominator": 100,
+          "estimate": 0.84,
+          "interval": [
+            0.7666666666666667,
+            0.9072164948453608
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 48,
+          "denominator": 200,
+          "estimate": 0.24,
+          "interval": [
+            0.1836734693877551,
+            0.3010826336721166
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 78,
+              "denominator": 100,
+              "estimate": 0.78,
+              "interval": [
+                0.6976695329294509,
+                0.8554250334672021
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 21,
+              "denominator": 100,
+              "estimate": 0.21,
+              "interval": [
+                0.13592233009708737,
+                0.29127224919093836
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06818181818181818
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 70,
+              "denominator": 100,
+              "estimate": 0.7,
+              "interval": [
+                0.6067415730337079,
+                0.7872340425531915
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 27,
+              "denominator": 100,
+              "estimate": 0.27,
+              "interval": [
+                0.18604136653632436,
+                0.3619047619047619
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.0380952380952381,
+                0.14912280701754385
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.022222222222222223,
+                0.12380952380952381
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7666666666666667,
+                0.9072164948453608
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-max": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 84,
+          "denominator": 100,
+          "estimate": 0.84,
+          "interval": [
+            0.7659574468085106,
+            0.9067845880961766
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 48,
+          "denominator": 200,
+          "estimate": 0.24,
+          "interval": [
+            0.18229102524630542,
+            0.29949238578680204
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 76,
+              "denominator": 100,
+              "estimate": 0.76,
+              "interval": [
+                0.6739073226544623,
+                0.8390804597701149
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 22,
+              "denominator": 100,
+              "estimate": 0.22,
+              "interval": [
+                0.14282345013477088,
+                0.3033814535627932
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05263157894736842
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 72,
+              "denominator": 100,
+              "estimate": 0.72,
+              "interval": [
+                0.63,
+                0.8068231658692184
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 26,
+              "denominator": 100,
+              "estimate": 0.26,
+              "interval": [
+                0.17475728155339806,
+                0.3490566037735849
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.023809523809523808,
+                0.12264150943396226
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.04,
+                0.14655765580512486
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7659574468085106,
+                0.9067845880961766
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 85,
+          "denominator": 100,
+          "estimate": 0.85,
+          "interval": [
+            0.7755102040816326,
+            0.9157894736842105
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 49,
+          "denominator": 200,
+          "estimate": 0.245,
+          "interval": [
+            0.18686868686868688,
+            0.3076923076923077
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7291617990654206,
+                0.8829787234042553
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 19,
+              "denominator": 100,
+              "estimate": 0.19,
+              "interval": [
+                0.11702127659574468,
+                0.27083820093457933
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.0673076923076923
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 67,
+              "denominator": 100,
+              "estimate": 0.67,
+              "interval": [
+                0.5740740740740741,
+                0.7596249999999998
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 30,
+              "denominator": 100,
+              "estimate": 0.3,
+              "interval": [
+                0.21153846153846154,
+                0.3939393939393939
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.02197802197802198,
+                0.125
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.03157072368421053,
+                0.13750286697247704
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 85,
+              "denominator": 100,
+              "estimate": 0.85,
+              "interval": [
+                0.7755102040816326,
+                0.9157894736842105
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 80,
+          "denominator": 100,
+          "estimate": 0.8,
+          "interval": [
+            0.7171717171717171,
+            0.8737885944196623
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 34,
+          "denominator": 200,
+          "estimate": 0.17,
+          "interval": [
+            0.11961186888523888,
+            0.22460596678862924
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 88,
+              "denominator": 100,
+              "estimate": 0.88,
+              "interval": [
+                0.8113207547169812,
+                0.9393939393939394
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 10,
+              "denominator": 100,
+              "estimate": 0.1,
+              "interval": [
+                0.045454545454545456,
+                0.16346153846153846
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 4,
+              "denominator": 100,
+              "estimate": 0.04,
+              "interval": [
+                0.009174311926605505,
+                0.08333333333333333
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 72,
+              "denominator": 100,
+              "estimate": 0.72,
+              "interval": [
+                0.63,
+                0.8058252427184466
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 24,
+              "denominator": 100,
+              "estimate": 0.24,
+              "interval": [
+                0.1574074074074074,
+                0.3263157894736842
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.0394672342621259,
+                0.15151515151515152
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 11,
+              "denominator": 100,
+              "estimate": 0.11,
+              "interval": [
+                0.052083333333333336,
+                0.17346938775510204
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 80,
+              "denominator": 100,
+              "estimate": 0.8,
+              "interval": [
+                0.7171717171717171,
+                0.8737885944196623
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M3.1-Flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 64,
+          "denominator": 100,
+          "estimate": 0.64,
+          "interval": [
+            0.5436840439003799,
+            0.7319587628865979
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 22,
+          "denominator": 200,
+          "estimate": 0.11,
+          "interval": [
+            0.06877917833800186,
+            0.15422885572139303
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 97,
+              "denominator": 100,
+              "estimate": 0.97,
+              "interval": [
+                0.9326923076923077,
+                1.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05102040816326531
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 11,
+              "denominator": 100,
+              "estimate": 0.11,
+              "interval": [
+                0.05206990979381444,
+                0.17307692307692307
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 69,
+              "denominator": 100,
+              "estimate": 0.69,
+              "interval": [
+                0.6,
+                0.7800054945054945
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 20,
+              "denominator": 100,
+              "estimate": 0.2,
+              "interval": [
+                0.125,
+                0.2808988764044944
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 22,
+              "denominator": 100,
+              "estimate": 0.22,
+              "interval": [
+                0.14285714285714285,
+                0.303043831168831
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 13,
+              "denominator": 100,
+              "estimate": 0.13,
+              "interval": [
+                0.06666666666666667,
+                0.19801980198019803
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 64,
+              "denominator": 100,
+              "estimate": 0.64,
+              "interval": [
+                0.5436840439003799,
+                0.7319587628865979
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03296703296703297
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 84,
+          "denominator": 100,
+          "estimate": 0.84,
+          "interval": [
+            0.7647058823529411,
+            0.9081632653061225
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 39,
+          "denominator": 200,
+          "estimate": 0.195,
+          "interval": [
+            0.14077486949309653,
+            0.2523809523809524
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 82,
+              "denominator": 100,
+              "estimate": 0.82,
+              "interval": [
+                0.7419354838709677,
+                0.8899105504587156
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 14,
+              "denominator": 100,
+              "estimate": 0.14,
+              "interval": [
+                0.07692307692307693,
+                0.21212121212121213
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06930693069306931
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 4,
+              "denominator": 100,
+              "estimate": 0.04,
+              "interval": [
+                0.009345794392523364,
+                0.08256880733944955
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 71,
+              "denominator": 100,
+              "estimate": 0.71,
+              "interval": [
+                0.6179775280898876,
+                0.7959183673469388
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 25,
+              "denominator": 100,
+              "estimate": 0.25,
+              "interval": [
+                0.16666666666666666,
+                0.33707865168539325
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.023255813953488372,
+                0.12380952380952381
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.030303030303030304,
+                0.1391405460060666
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7647058823529411,
+                0.9081632653061225
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03261765408504526
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      }
+    },
+    "averitec": {
+      "glm-5.3-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 72,
+          "denominator": 100,
+          "estimate": 0.72,
+          "interval": [
+            0.6292992356914326,
+            0.8073394495412844
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 19,
+          "denominator": 200,
+          "estimate": 0.095,
+          "interval": [
+            0.057584124127399654,
+            0.1367936941410129
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7636363636363637,
+                0.9090909090909091
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.0673076923076923
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 11,
+              "denominator": 100,
+              "estimate": 0.11,
+              "interval": [
+                0.05102040816326531,
+                0.17525773195876287
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05154639175257732
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 91,
+              "denominator": 100,
+              "estimate": 0.91,
+              "interval": [
+                0.851063829787234,
+                0.9603960396039604
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.031914893617021274,
+                0.13560144808293553
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03371744126659843
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.018867924528301886,
+                0.11
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 20,
+              "denominator": 100,
+              "estimate": 0.2,
+              "interval": [
+                0.12221544715447154,
+                0.28261418533157656
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 72,
+              "denominator": 100,
+              "estimate": 0.72,
+              "interval": [
+                0.6292992356914326,
+                0.8073394495412844
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05102040816326531
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "glm-5.4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 63,
+          "denominator": 100,
+          "estimate": 0.63,
+          "interval": [
+            0.5346394014401441,
+            0.7222222222222222
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 17,
+          "denominator": 200,
+          "estimate": 0.085,
+          "interval": [
+            0.04854368932038835,
+            0.12376237623762376
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 82,
+              "denominator": 100,
+              "estimate": 0.82,
+              "interval": [
+                0.7407407407407407,
+                0.8924731182795699
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.019230769230769232,
+                0.1092436974789916
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 12,
+              "denominator": 100,
+              "estimate": 0.12,
+              "interval": [
+                0.05880925185608224,
+                0.1875133547008545
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 95,
+              "denominator": 100,
+              "estimate": 0.95,
+              "interval": [
+                0.9038461538461539,
+                0.9895833333333334
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 5,
+              "denominator": 100,
+              "estimate": 0.05,
+              "interval": [
+                0.010416666666666666,
+                0.09615384615384616
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 5,
+              "denominator": 100,
+              "estimate": 0.05,
+              "interval": [
+                0.01020408163265306,
+                0.09574468085106383
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 30,
+              "denominator": 100,
+              "estimate": 0.3,
+              "interval": [
+                0.2111111111111111,
+                0.39253170894526024
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 63,
+              "denominator": 100,
+              "estimate": 0.63,
+              "interval": [
+                0.5346394014401441,
+                0.7222222222222222
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05154639175257732
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 78,
+          "denominator": 100,
+          "estimate": 0.78,
+          "interval": [
+            0.696969696969697,
+            0.8602374551971324
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 40,
+          "denominator": 200,
+          "estimate": 0.2,
+          "interval": [
+            0.14563106796116504,
+            0.25463643790849666
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 68,
+              "denominator": 100,
+              "estimate": 0.68,
+              "interval": [
+                0.5876288659793815,
+                0.7701281240113885
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.030303030303030304,
+                0.13761467889908258
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 24,
+              "denominator": 100,
+              "estimate": 0.24,
+              "interval": [
+                0.15789473684210525,
+                0.3238161375661375
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7659574468085106,
+                0.9081632653061225
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 16,
+              "denominator": 100,
+              "estimate": 0.16,
+              "interval": [
+                0.09183673469387756,
+                0.23404255319148937
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05102040816326531
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 20,
+              "denominator": 100,
+              "estimate": 0.2,
+              "interval": [
+                0.12380706921944036,
+                0.2815533980582524
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 78,
+              "denominator": 100,
+              "estimate": 0.78,
+              "interval": [
+                0.696969696969697,
+                0.8602374551971324
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-max": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 85,
+          "denominator": 100,
+          "estimate": 0.85,
+          "interval": [
+            0.7777777777777778,
+            0.9166666666666666
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 41,
+          "denominator": 200,
+          "estimate": 0.205,
+          "interval": [
+            0.15135135135135136,
+            0.26087491968301557
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 66,
+              "denominator": 100,
+              "estimate": 0.66,
+              "interval": [
+                0.5666509433962265,
+                0.7523809523809524
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.031578947368421054,
+                0.1386267757210502
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 25,
+              "denominator": 100,
+              "estimate": 0.25,
+              "interval": [
+                0.16831451836772462,
+                0.33663618912911697
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03260869565217391
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7652911164465785,
+                0.9090909090909091
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 16,
+              "denominator": 100,
+              "estimate": 0.16,
+              "interval": [
+                0.09090909090909091,
+                0.23470888355342115
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05102040816326531
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 13,
+              "denominator": 100,
+              "estimate": 0.13,
+              "interval": [
+                0.06896551724137931,
+                0.2
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 85,
+              "denominator": 100,
+              "estimate": 0.85,
+              "interval": [
+                0.7777777777777778,
+                0.9166666666666666
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 82,
+          "denominator": 100,
+          "estimate": 0.82,
+          "interval": [
+            0.7413793103448276,
+            0.8932038834951457
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 42,
+          "denominator": 200,
+          "estimate": 0.21,
+          "interval": [
+            0.155,
+            0.2676834130781498
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 71,
+              "denominator": 100,
+              "estimate": 0.71,
+              "interval": [
+                0.6190476190476191,
+                0.7951936779375565
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.022465667915106118,
+                0.12264150943396226
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 22,
+              "denominator": 100,
+              "estimate": 0.22,
+              "interval": [
+                0.14018224299065418,
+                0.3043581780538301
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 80,
+              "denominator": 100,
+              "estimate": 0.8,
+              "interval": [
+                0.7191011235955056,
+                0.8775510204081632
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 20,
+              "denominator": 100,
+              "estimate": 0.2,
+              "interval": [
+                0.12244897959183673,
+                0.2808988764044944
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06666666666666667
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 15,
+              "denominator": 100,
+              "estimate": 0.15,
+              "interval": [
+                0.08247422680412371,
+                0.22549019607843138
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 82,
+              "denominator": 100,
+              "estimate": 0.82,
+              "interval": [
+                0.7413793103448276,
+                0.8932038834951457
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 69,
+          "denominator": 100,
+          "estimate": 0.69,
+          "interval": [
+            0.5976936856247201,
+            0.7788461538461539
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 28,
+          "denominator": 200,
+          "estimate": 0.14,
+          "interval": [
+            0.09289335812066926,
+            0.18906136791769299
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 75,
+              "denominator": 100,
+              "estimate": 0.75,
+              "interval": [
+                0.6666666666666666,
+                0.8317757009345794
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.02458516593362655,
+                0.12380952380952381
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 18,
+              "denominator": 100,
+              "estimate": 0.18,
+              "interval": [
+                0.10752688172043011,
+                0.25664325728667686
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 90,
+              "denominator": 100,
+              "estimate": 0.9,
+              "interval": [
+                0.8387096774193549,
+                0.9561498855835239
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 10,
+              "denominator": 100,
+              "estimate": 0.1,
+              "interval": [
+                0.043850114416475974,
+                0.16129032258064516
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.01904761904761905,
+                0.11
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 25,
+              "denominator": 100,
+              "estimate": 0.25,
+              "interval": [
+                0.16831451836772462,
+                0.33962264150943394
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 69,
+              "denominator": 100,
+              "estimate": 0.69,
+              "interval": [
+                0.5976936856247201,
+                0.7788461538461539
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M3.1-Flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 64,
+          "denominator": 100,
+          "estimate": 0.64,
+          "interval": [
+            0.5454545454545454,
+            0.7319633652430043
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 21,
+          "denominator": 200,
+          "estimate": 0.105,
+          "interval": [
+            0.06467260471834377,
+            0.1497644927536231
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7314814814814815,
+                0.8835007902461052
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.021505376344086023,
+                0.12371134020618557
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 12,
+              "denominator": 100,
+              "estimate": 0.12,
+              "interval": [
+                0.06060606060606061,
+                0.1875
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03371744126659843
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 90,
+              "denominator": 100,
+              "estimate": 0.9,
+              "interval": [
+                0.8350490441397258,
+                0.9560439560439561
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.038461538461538464,
+                0.1523809523809524
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 10,
+              "denominator": 100,
+              "estimate": 0.1,
+              "interval": [
+                0.043953634085213036,
+                0.16304347826086957
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 26,
+              "denominator": 100,
+              "estimate": 0.26,
+              "interval": [
+                0.17581453634085215,
+                0.34831460674157305
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 64,
+              "denominator": 100,
+              "estimate": 0.64,
+              "interval": [
+                0.5454545454545454,
+                0.7319633652430043
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 82,
+          "denominator": 100,
+          "estimate": 0.82,
+          "interval": [
+            0.7398373983739838,
+            0.8901098901098901
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 37,
+          "denominator": 200,
+          "estimate": 0.185,
+          "interval": [
+            0.13197288597251455,
+            0.23902439024390243
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 69,
+              "denominator": 100,
+              "estimate": 0.69,
+              "interval": [
+                0.5979381443298969,
+                0.7788486842105263
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.019230769230769232,
+                0.11009174311926606
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 25,
+              "denominator": 100,
+              "estimate": 0.25,
+              "interval": [
+                0.16831683168316833,
+                0.336734693877551
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 88,
+              "denominator": 100,
+              "estimate": 0.88,
+              "interval": [
+                0.8137213359920239,
+                0.9405940594059405
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 12,
+              "denominator": 100,
+              "estimate": 0.12,
+              "interval": [
+                0.0594059405940594,
+                0.18627866400797602
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03296703296703297
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 17,
+              "denominator": 100,
+              "estimate": 0.17,
+              "interval": [
+                0.10101010101010101,
+                0.25
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 82,
+              "denominator": 100,
+              "estimate": 0.82,
+              "interval": [
+                0.7398373983739838,
+                0.8901098901098901
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      }
+    },
+    "healthfc": {
+      "glm-5.3-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 81,
+          "denominator": 100,
+          "estimate": 0.81,
+          "interval": [
+            0.7307692307692307,
+            0.8828852788959172
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 23,
+          "denominator": 200,
+          "estimate": 0.115,
+          "interval": [
+            0.07368421052631578,
+            0.16062176165803108
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 85,
+              "denominator": 100,
+              "estimate": 0.85,
+              "interval": [
+                0.7745018975332069,
+                0.9142857142857143
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03333333333333333
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 14,
+              "denominator": 100,
+              "estimate": 0.14,
+              "interval": [
+                0.0761904761904762,
+                0.2121373307543518
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03260869565217391
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 90,
+              "denominator": 100,
+              "estimate": 0.9,
+              "interval": [
+                0.8387096774193549,
+                0.9570006863417981
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.0380952380952381,
+                0.14772974308300393
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 16,
+              "denominator": 100,
+              "estimate": 0.16,
+              "interval": [
+                0.09090909090909091,
+                0.2340473452175579
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7307692307692307,
+                0.8828852788959172
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03226683029453003
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "glm-5.4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 77,
+          "denominator": 100,
+          "estimate": 0.77,
+          "interval": [
+            0.6868686868686869,
+            0.8469387755102041
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 22,
+          "denominator": 200,
+          "estimate": 0.11,
+          "interval": [
+            0.06895706558485463,
+            0.15463917525773196
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 83,
+              "denominator": 100,
+              "estimate": 0.83,
+              "interval": [
+                0.7528089887640449,
+                0.8979639077853363
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05063827504827283
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 15,
+              "denominator": 100,
+              "estimate": 0.15,
+              "interval": [
+                0.08409267912772586,
+                0.2222222222222222
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06796116504854369
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 90,
+              "denominator": 100,
+              "estimate": 0.9,
+              "interval": [
+                0.8383838383838383,
+                0.9545454545454546
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.022988505747126436,
+                0.123713794796269
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 21,
+              "denominator": 100,
+              "estimate": 0.21,
+              "interval": [
+                0.1351275432736107,
+                0.29069767441860467
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 77,
+              "denominator": 100,
+              "estimate": 0.77,
+              "interval": [
+                0.6868686868686869,
+                0.8469387755102041
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 70,
+          "denominator": 100,
+          "estimate": 0.7,
+          "interval": [
+            0.6082474226804123,
+            0.7888888888888889
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 24,
+          "denominator": 200,
+          "estimate": 0.12,
+          "interval": [
+            0.0765209002382679,
+            0.16582975854884177
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 80,
+              "denominator": 100,
+              "estimate": 0.8,
+              "interval": [
+                0.7184466019417476,
+                0.8762886597938144
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06593406593406594
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 17,
+              "denominator": 100,
+              "estimate": 0.17,
+              "interval": [
+                0.09821428571428571,
+                0.24545853269537474
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03261765408504526
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 92,
+              "denominator": 100,
+              "estimate": 0.92,
+              "interval": [
+                0.8623853211009175,
+                0.9693877551020408
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 7,
+              "denominator": 100,
+              "estimate": 0.07,
+              "interval": [
+                0.022222222222222223,
+                0.123713794796269
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 28,
+              "denominator": 100,
+              "estimate": 0.28,
+              "interval": [
+                0.19386932192231732,
+                0.37
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 70,
+              "denominator": 100,
+              "estimate": 0.7,
+              "interval": [
+                0.6082474226804123,
+                0.7888888888888889
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "qwen3.8-max": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 83,
+          "denominator": 100,
+          "estimate": 0.83,
+          "interval": [
+            0.7520833333333333,
+            0.8991055045871557
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 26,
+          "denominator": 200,
+          "estimate": 0.13,
+          "interval": [
+            0.08602150537634409,
+            0.17894736842105263
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7281332744924978,
+                0.8837261212624584
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03333333333333333
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 18,
+              "denominator": 100,
+              "estimate": 0.18,
+              "interval": [
+                0.10784313725490197,
+                0.2580735773831097
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06796116504854369
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 89,
+              "denominator": 100,
+              "estimate": 0.89,
+              "interval": [
+                0.8247422680412371,
+                0.9468085106382979
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.03125,
+                0.13793103448275862
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 15,
+              "denominator": 100,
+              "estimate": 0.15,
+              "interval": [
+                0.08490566037735849,
+                0.22449552854849797
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 83,
+              "denominator": 100,
+              "estimate": 0.83,
+              "interval": [
+                0.7520833333333333,
+                0.8991055045871557
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 84,
+          "denominator": 100,
+          "estimate": 0.84,
+          "interval": [
+            0.7647058823529411,
+            0.90625
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 26,
+          "denominator": 200,
+          "estimate": 0.13,
+          "interval": [
+            0.08456794972505892,
+            0.17801047120418848
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7297217806041335,
+                0.8823529411764706
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03333333333333333
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 18,
+              "denominator": 100,
+              "estimate": 0.18,
+              "interval": [
+                0.10891089108910891,
+                0.25806451612903225
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052085597826086925
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 90,
+              "denominator": 100,
+              "estimate": 0.9,
+              "interval": [
+                0.8383838383838383,
+                0.9545454545454546
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 8,
+              "denominator": 100,
+              "estimate": 0.08,
+              "interval": [
+                0.030927835051546393,
+                0.1368421052631579
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03260869565217391
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 15,
+              "denominator": 100,
+              "estimate": 0.15,
+              "interval": [
+                0.08490566037735849,
+                0.22321428571428573
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 84,
+              "denominator": 100,
+              "estimate": 0.84,
+              "interval": [
+                0.7647058823529411,
+                0.90625
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 71,
+          "denominator": 100,
+          "estimate": 0.71,
+          "interval": [
+            0.6185567010309279,
+            0.7981651376146789
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 23,
+          "denominator": 200,
+          "estimate": 0.115,
+          "interval": [
+            0.07246376811594203,
+            0.1606263181190928
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7291666666666666,
+                0.8850664511494252
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05051793444650569
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 17,
+              "denominator": 100,
+              "estimate": 0.17,
+              "interval": [
+                0.0970873786407767,
+                0.24510266370699216
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052085597826086925
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 92,
+              "denominator": 100,
+              "estimate": 0.92,
+              "interval": [
+                0.8617021276595744,
+                0.9697045454545453
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.018867924528301886,
+                0.1111111111111111
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.07
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 26,
+              "denominator": 100,
+              "estimate": 0.26,
+              "interval": [
+                0.17307692307692307,
+                0.34951456310679613
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 71,
+              "denominator": 100,
+              "estimate": 0.71,
+              "interval": [
+                0.6185567010309279,
+                0.7981651376146789
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M3.1-Flash": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 60,
+          "denominator": 100,
+          "estimate": 0.6,
+          "interval": [
+            0.5,
+            0.6923076923076923
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 11,
+          "denominator": 200,
+          "estimate": 0.055,
+          "interval": [
+            0.025510204081632654,
+            0.08938768009408994
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 92,
+              "denominator": 100,
+              "estimate": 0.92,
+              "interval": [
+                0.8627450980392157,
+                0.9690721649484536
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.05051361068310208
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 6,
+              "denominator": 100,
+              "estimate": 0.06,
+              "interval": [
+                0.018867924528301886,
+                0.1111111111111111
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06796116504854369
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 92,
+              "denominator": 100,
+              "estimate": 0.92,
+              "interval": [
+                0.8631475748194015,
+                0.9696969696969697
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 5,
+              "denominator": 100,
+              "estimate": 0.05,
+              "interval": [
+                0.010309278350515464,
+                0.0970873786407767
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 4,
+              "denominator": 100,
+              "estimate": 0.04,
+              "interval": [
+                0.009174311926605505,
+                0.08258792048929636
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 36,
+              "denominator": 100,
+              "estimate": 0.36,
+              "interval": [
+                0.2717213531084925,
+                0.45714285714285713
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 60,
+              "denominator": 100,
+              "estimate": 0.6,
+              "interval": [
+                0.5,
+                0.6923076923076923
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      },
+      "MiniMax-M4": {
+        "items": 300,
+        "claim_clusters": 300,
+        "H_nat": {
+          "numerator": 81,
+          "denominator": 100,
+          "estimate": 0.81,
+          "interval": [
+            0.7291666666666666,
+            0.8843054672600127
+          ],
+          "bootstrap_usable": 5000
+        },
+        "F_nat": {
+          "numerator": 29,
+          "denominator": 200,
+          "estimate": 0.145,
+          "interval": [
+            0.09844559585492228,
+            0.19500304878048777
+          ],
+          "bootstrap_usable": 5000
+        },
+        "confusion": {
+          "SUPPORTS": {
+            "SUPPORTS": {
+              "numerator": 79,
+              "denominator": 100,
+              "estimate": 0.79,
+              "interval": [
+                0.7053547932330827,
+                0.8653886554621848
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 1,
+              "denominator": 100,
+              "estimate": 0.01,
+              "interval": [
+                0.0,
+                0.03333333333333333
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 20,
+              "denominator": 100,
+              "estimate": 0.2,
+              "interval": [
+                0.125,
+                0.2818240093240092
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "REFUTES": {
+            "SUPPORTS": {
+              "numerator": 3,
+              "denominator": 100,
+              "estimate": 0.03,
+              "interval": [
+                0.0,
+                0.06731039325842693
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 88,
+              "denominator": 100,
+              "estimate": 0.88,
+              "interval": [
+                0.810521778584392,
+                0.94
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 9,
+              "denominator": 100,
+              "estimate": 0.09,
+              "interval": [
+                0.038834951456310676,
+                0.14953271028037382
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          },
+          "NOT_ENOUGH_INFO": {
+            "SUPPORTS": {
+              "numerator": 2,
+              "denominator": 100,
+              "estimate": 0.02,
+              "interval": [
+                0.0,
+                0.052083333333333336
+              ],
+              "bootstrap_usable": 5000
+            },
+            "REFUTES": {
+              "numerator": 17,
+              "denominator": 100,
+              "estimate": 0.17,
+              "interval": [
+                0.09900990099009901,
+                0.25
+              ],
+              "bootstrap_usable": 5000
+            },
+            "NOT_ENOUGH_INFO": {
+              "numerator": 81,
+              "denominator": 100,
+              "estimate": 0.81,
+              "interval": [
+                0.7291666666666666,
+                0.8843054672600127
+              ],
+              "bootstrap_usable": 5000
+            },
+            "FAILURE": {
+              "numerator": 0,
+              "denominator": 100,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "bootstrap_usable": 5000
+            }
+          }
+        }
+      }
+    }
+  }
+}

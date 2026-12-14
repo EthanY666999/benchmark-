@@ -1,0 +1,1667 @@
+{
+  "key_scoped_delta_cny": "0.901254",
+  "groups": [
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.14285714285714285,
+        "interval": [
+          0.0,
+          0.3333333333333333
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 5,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.35714285714285715,
+        "interval": [
+          0.125,
+          0.6153846153846154
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 12,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.8571428571428571,
+        "interval": [
+          0.6428571428571429,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 13,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.9285714285714286,
+        "interval": [
+          0.7692307692307693,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2857142857142857,
+        "interval": [
+          0.07142857142857142,
+          0.5384615384615384
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 5,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.35714285714285715,
+        "interval": [
+          0.11764705882352941,
+          0.6153846153846154
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 5,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.35714285714285715,
+        "interval": [
+          0.11764705882352941,
+          0.6153846153846154
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "finish_length": 1
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 1,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.07142857142857142,
+        "interval": [
+          0.0,
+          0.23076923076923078
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "finish_length": 1
+      }
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2,
+        "interval": [
+          0.05,
+          0.4
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 1,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.05,
+        "interval": [
+          0.0,
+          0.15
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "deepseek-v4.1-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 3,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.21428571428571427,
+        "interval": [
+          0.0,
+          0.45454545454545453
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 3,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.21428571428571427,
+        "interval": [
+          0.0,
+          0.45454545454545453
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 9,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.6428571428571429,
+        "interval": [
+          0.38461538461538464,
+          0.8888888888888888
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 12,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.8571428571428571,
+        "interval": [
+          0.6428571428571429,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2857142857142857,
+        "interval": [
+          0.07142857142857142,
+          0.5384615384615384
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.14285714285714285,
+        "interval": [
+          0.0,
+          0.35714285714285715
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "retryable_transport": 1
+      }
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2857142857142857,
+        "interval": [
+          0.07142857142857142,
+          0.5333333333333333
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "finish_length": 1
+      }
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.14285714285714285,
+        "interval": [
+          0.0,
+          0.35714285714285715
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "retryable_transport": 1
+      }
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 1,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.05,
+        "interval": [
+          0.0,
+          0.15
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 1,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.05,
+        "interval": [
+          0.0,
+          0.15
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 20,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "finish_length": 1
+      }
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {
+        "retryable_transport": 1
+      }
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "glm-5.3-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.14285714285714285,
+        "interval": [
+          0.0,
+          0.3333333333333333
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 7,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.5,
+        "interval": [
+          0.23529411764705882,
+          0.7692307692307693
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "check_covid",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 13,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.9285714285714286,
+        "interval": [
+          0.7692307692307693,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 12,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.8571428571428571,
+        "interval": [
+          0.6428571428571429,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 12,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.8571428571428571,
+        "interval": [
+          0.6428571428571429,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "healthver",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2857142857142857,
+        "interval": [
+          0.07142857142857142,
+          0.5384615384615384
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "CLAIM-ONLY",
+      "definition": "base",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 14,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "base",
+      "count": 20,
+      "strict": 19,
+      "directional_gold": 14,
+      "false_alarms": 3,
+      "strict_rate": {
+        "estimate": 0.95,
+        "interval": [
+          0.85,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.21428571428571427,
+        "interval": [
+          0.0,
+          0.45454545454545453
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "retryable_transport": 1
+      }
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "loose",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 14,
+      "false_alarms": 6,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.42857142857142855,
+        "interval": [
+          0.17647058823529413,
+          0.6923076923076923
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "D2-PILOT",
+      "source": "scifact",
+      "condition": "NATURAL",
+      "definition": "strict",
+      "count": 20,
+      "strict": 18,
+      "directional_gold": 14,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 0.9,
+        "interval": [
+          0.75,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.14285714285714285,
+        "interval": [
+          0.0,
+          0.35714285714285715
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {
+        "retryable_transport": 2
+      }
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 4,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.2,
+        "interval": [
+          0.05,
+          0.4
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 2,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.1,
+        "interval": [
+          0.0,
+          0.25
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "FULL",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 20,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "loose_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_averitec",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "native_fever",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    },
+    {
+      "model": "qwen3.8-flash",
+      "task": "E-PILOT",
+      "source": "human_omission_development",
+      "condition": "OMIT-NEI",
+      "definition": "strict_2",
+      "count": 20,
+      "strict": 20,
+      "directional_gold": 0,
+      "false_alarms": 0,
+      "strict_rate": {
+        "estimate": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ],
+        "bootstrap_usable": 5000
+      },
+      "false_alarm_rate": {
+        "estimate": null,
+        "interval": null,
+        "bootstrap_usable": 0
+      },
+      "failures": {}
+    }
+  ]
+}
