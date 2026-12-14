@@ -1,0 +1,43 @@
+{
+  "currency": "CNY",
+  "pricing_version": "a42d372ccf0b5dd13ecf71203521f9d2",
+  "tariff_observed_utc": "2026-12-13T12:29:17.873657+00:00",
+  "attempt_count": 84640,
+  "attempt_status_counts": {
+    "estimated": 84431,
+    "missing_usage": 209
+  },
+  "estimated_cost_cny": "170.2503905308",
+  "attempts_missing_cache_read_count": 1,
+  "estimate_basis": "Observed public rates; use attempt start for time tiers, subtract reported cache from prompt, treat unreported cache as zero, and count reasoning inside completion.",
+  "provider_comparison": {
+    "status": "compared",
+    "first_checkpoint": "before_first_smoke",
+    "last_checkpoint": "all_zhixingyun_confirmatory_blocks_complete",
+    "window_start_utc": "2026-12-13T12:22:52.631155+00:00",
+    "window_end_utc": "2026-12-13T15:34:10.344000+00:00",
+    "provider_key_cost_basis": "exact_key_aggregate",
+    "provider_key_cumulative_delta_cny": "179.207514",
+    "attempts_contained_in_window": 84640,
+    "unfinished_untimed_or_boundary_attempts": 0,
+    "attempts_in_window_without_estimate": 209,
+    "tariff_estimate_in_window_cny": "170.2503905308",
+    "provider_minus_tariff_cny": "8.9571234692",
+    "provider_quota_per_cny": 500000
+  },
+  "source_journals": [
+    "runs/calibration.journal.jsonl",
+    "runs/dev.journal.jsonl",
+    "runs/effort.journal.jsonl",
+    "runs/effort_dev.journal.jsonl",
+    "runs/format_dev.journal.jsonl",
+    "runs/h3.a.journal.jsonl",
+    "runs/h3.b.journal.jsonl",
+    "runs/main.a.journal.jsonl",
+    "runs/main.b.journal.jsonl",
+    "runs/repeat.journal.jsonl",
+    "runs/smoke.journal.jsonl"
+  ],
+  "ledger_path": "BUDGET_LEDGER.json",
+  "ledger_sha256": "fb617c56d813c9c94bceba301f87a4c46ad7d891e510ffa0a1a5cb6b0bfd8250"
+}

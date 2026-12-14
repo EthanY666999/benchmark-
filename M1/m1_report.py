@@ -39,7 +39,7 @@ def read(path):
     return json.loads(path.read_text(encoding='utf-8')) if path.is_file() else {}
 
 
-def report(results, ledger, secondary, output, status_note=None, cost_file=None):
+def report(results, ledger, secondary, output, status_note=None, cost_file=None, completion_note=None):
     stats = read(results / 'confirm.stats.json')
     if not stats or not stats['primary']['available']:
         raise ValueError('完整的确认性统计不可用')
@@ -52,7 +52,7 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
     rephrased = h3['paraphrase_a_minus_b'].get('equal_model_mean', {})
     verdicts = [stats['H1_conclusion'], stats['H2']['primary_conclusion'], h3['conclusion'], outcome_h4(h4)]
     ready = verdicts[0] == '成立' and '成立' in (verdicts[2], verdicts[3])
-    conclusion = '主矩阵结果达到预设的论文实验基础标准。' if ready else '现有证据不足以支撑这篇论文。'
+    conclusion = '主矩阵结果达到 M1 预设的论文实验基础标准。' if ready else '按预注册标准，现有证据不足以支撑 M1 的核心主张。'
     conclusion += f'自然 NEI 召回与判据、辨别力的绝对相关差为 {effect(h1["absolute_correlation_difference"])}。'
     retention = h2.get('original_label_retention_among_directional_errors', {}).get('estimate')
     if retention is not None:
@@ -63,6 +63,8 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
     sections = ['# M1 实验报告' + (' · 阶段性' if status_note else ''), '## 结论\n\n' + conclusion]
     if status_note:
         sections += ['## 完成状态\n\n' + status_note.rstrip()]
+    if completion_note:
+        sections += ['## 完成状态\n\n' + completion_note.rstrip()]
     sections += ['## H1–H4\n\n' + markdown_table(('假设', '预设指标与 95% 区间', '结论'), (
         ('H1 · 判据与辨别力', f'ρ(R,c) {effect(h1["rho_recall_criterion"])}，ρ(R,d′) {effect(h1["rho_recall_discrimination"])}，绝对相关差 {effect(h1["absolute_correlation_difference"])}，Holm p={number(tests["H1_delta"]["holm_adjusted"],4)}，与准确率严格逆序比例 {effect(h4["d_prime_vs_accuracy"]["inversion_fraction_all_pairs"])}', verdicts[0]),
         ('H2 · 错误方向', f'支持减反驳的方向错误占比差 {effect(h2["asymmetry_support_minus_refute"])}，双侧 p={number(h2["p_two_sided"],4)}。原标签保持比例 {effect(h2.get("original_label_retention_among_directional_errors"))}', verdicts[1]),
@@ -74,6 +76,9 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
         (name, effect(h4[key]['inversion_count']), effect(h4[key]['inversion_fraction_all_pairs']), '是' if h4[key]['first_place_set_changed'] else '否')
         for key, name in name_map.items()
     ))]
+    winners = {metric: ranked[0]['model'] for metric, ranked in h4['rankings'].items() if ranked}
+    if len(winners) == 3:
+        sections += [f'd′ 的点估计第一是 `{winners["d_prime"]}`，准确率第一是 `{winners["accuracy"]}`，macro-F1 第一是 `{winners["macro_f1"]}`。第一名比较按点估计进行，前两名差距的显著性未由该比较检验。']
     sections += ['### 模型估计\n\n' + markdown_table(('模型', '命中 H', '虚报 F', 'd′', 'c', '自然召回 R', '准确率', 'macro-F1'), (
         (model, f'{row["hits"]}/{row["positives"]}', f'{row["false_alarms"]}/{row["negatives"]}',
          *(effect(row['intervals'][key]) for key in ('d_prime','criterion','natural_recall','natural_accuracy','natural_macro_f1')))
@@ -85,13 +90,16 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
         data = h2_strata.get('OMIT-NEI', {}).get(label, {}).get('pooled')
         if data:
             errors.append((f'删减后不足／原标签 {label}', data['support_errors'], data['refute_errors'],
-                           data['parse_failures'], effect(data.get('original_label_retention_among_directional_errors'))))
+                           data['parse_failures'], effect(data.get('original_label_retention_among_directional_errors')),
+                           effect(data.get('original_label_retention_among_all_trials'))))
     natural_errors = h2_strata.get('NATURAL', {}).get('ALL', {}).get('pooled')
     if natural_errors:
         errors.append(('自然 NEI', natural_errors['support_errors'], natural_errors['refute_errors'],
-                       natural_errors['parse_failures'], '无原方向标签'))
+                       natural_errors['parse_failures'], '无原方向标签', '无原方向标签'))
     if errors:
-        sections += ['### 证据不足题的错误方向\n\n' + markdown_table(('分层', '误答支持', '误答反驳', '解析失败', '方向性错答中保持原标签'), errors)]
+        sections += ['### 证据不足题的错误方向\n\n' + markdown_table(('分层', '误答支持', '误答反驳', '解析失败', '方向性错答中保持原标签', '全部请求中保持原标签'), errors)]
+    if natural_errors:
+        sections += [f'自然 NEI 中，支持减反驳的错答占比差为 {effect(natural_errors["asymmetry_support_minus_refute"])}。人工删减面板和自然题的方向相反。']
     chart_names = [('a_sdt.png', '辨别力与判据'), ('b_recall.png', '自然召回与两项信号检测指标'),
                    ('c_prompt_intervention.png', '定义与改写干预'), ('d_rankings.png', '三种评分的跨模型排名')]
     if (results / 'figures').is_dir():
@@ -104,13 +112,14 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
         '、'.join(f'H{i + 1}（{status}）' for i,status in enumerate(verdicts) if status != '成立') + '未达到预设支持标准。'
         if any(status != '成立' for status in verdicts) else '四项假设均达到预设支持标准。',
         markdown_table(('H3 联合检验', '未校正 p', 'Holm p'), h3_rows),
+        h3_interval_text(h3, stats['equivalence_margin']),
         'H1 的百分位 95% 区间和检验 p 值来自冻结评分器的两种自助法计算。面板仅有八个模型、名次效应离散且自助分布可偏斜，区间与检验可以给出不同判断。报告保留两者并按预设规则综合判定。',
         robustness_text(stats, results, output),
     ])]
     sections += ['## 效度威胁\n\n' + '\n\n'.join([
         '单点 d′ 和 c 依赖等方差信号检测的参数化。二者在证据状态模型下描述观察到的判断行为。当前证据无法从判据推导模型的意愿、知识或内部认知。自然召回与配对辨别力跨数据来源估计，来源构成和训练材料曝光仍是替代解释。',
         'HoVer 的删减前标签均为支持。HealthFC 多数是英文是非问句。AVeriTeC 的证据以公开问答呈现。VitaminC 使用现实维基修订。同一配置在不同来源的解释应结合数据集分表。跨模型推断限于所冻结的八个模型配置。',
-        '旧项目的人写金标未经独立核验，且不同模型通道不同。归档复算仅呈现动机。主矩阵使用智星云同一端点，仍无法观察厂商内部模型路由和默认推理配置的全部实现细节。',
+        '主矩阵使用智星云同一端点。厂商内部的模型路由和默认推理配置的实现细节仅部分可见。',
     ])]
     cost_file = cost_file or results / 'confirm.costs.json'
     sections += ['## 花费\n\n' + payment_text(ledger, read(cost_file), cost_file, output)]
@@ -128,7 +137,7 @@ def report(results, ledger, secondary, output, status_note=None, cost_file=None)
         '- FlipAct 给二元工具决策分解敏感度与判据，并比较外部排名，对照操纵发生在动作证据或模型权重上。M1 使用人工核查的证据状态，干预给定的 NEI 定义，比较支持、反驳和不足核查的常规排名。 [FlipAct 原文](https://arxiv.org/html/2610.15415v1)',
     ])]
     option = ' --main-only' if status_note else ''
-    sections += [f'## 复算资料\n\n[预注册与冻结协议](PREREG.md) · [统计明细]({folder(results, output)}/confirm.stats.json) · [数据清单](DATA_MANIFEST.json) · [旧项目动机](MOTIVATION.md) · [相关工作](RELATED_WORK.md) · [实扣台账](BUDGET_LEDGER.json)\n\n在 M1 目录运行 `.venv/bin/python m1_reproduce.py{option} --with-costs --output-dir 再复算`。命令会校验冻结哈希，从保存的请求和回应重新生成评分与统计，无需模型服务。']
+    sections += [f'## 复算资料\n\n[M1 冻结清单](FREEZE_MANIFEST.json) · [统计明细]({folder(results, output)}/confirm.stats.json) · [数据清单](DATA_MANIFEST.json) · [相关工作](RELATED_WORK.md) · [实扣台账](BUDGET_LEDGER.json)\n\n在 M1 目录运行 `.venv/bin/python m1_reproduce.py{option} --with-costs --output-dir 再复算`。命令会校验冻结哈希，从保存的请求和回应重新生成评分与统计，无需模型服务。']
     return '\n\n'.join(sections) + '\n'
 
 
@@ -136,15 +145,31 @@ def folder(path, output):
     return Path(os.path.relpath(path, output.parent)).as_posix()
 
 
+def h3_interval_text(h3, margin):
+    strict = h3['strict_minus_loose']
+    if not strict.get('available'):
+        return '定义干预的确认性数据尚未完整。'
+    outside = []
+    for model, row in strict['models'].items():
+        interval = row['d_prime']['equivalence_interval_unadjusted']
+        if interval and (interval[1] < -margin or interval[0] > margin):
+            outside.append(f'`{model}` [{number(interval[0])}, {number(interval[1])}]')
+    text = '图 C 和主结果表展示 95% 区间。等价性检验使用预注册的 90% TOST 区间及 Holm 校正。'
+    if outside:
+        text += '严格减宽松的 d′ 中，' + '、'.join(outside) + f' 的 90% 区间完全离开 ±{margin:g} 的预设等价范围。'
+    return text
+
+
 def robustness_text(stats, results, output):
     quality = stats['parse_quality_by_block'].get('main', {})
     rows = [(m, r['valid_trials'], r['attempted_trials'], number(r.get('success_rate')))
             for m,r in quality.items() if isinstance(r,dict)]
     indicators = '统计文件包含按页面聚类、解析失败敏感性、CLAIM-ONLY 两组、分来源和假处理。'
-    can_repeat = any(row.get('replication',{}).get('matched_trials') for row in stats['robustness_point_estimates'].values())
+    model_checks = stats['robustness_point_estimates']
+    can_repeat = any(row.get('replication', {}).get('matched_trials') for row in model_checks.values())
     indicators += '已记录逐题复测一致率。' if can_repeat else '复测未运行。'
-    indicators += ('已报告两种低推理强度的匹配对照。'
-                   if stats['sensitivity'].get('alternative_reasoning_effort_minus_baseline') else '推理强度对照未运行。')
+    effort = stats['sensitivity'].get('alternative_reasoning_effort_minus_baseline')
+    indicators += '已报告两种低推理强度的匹配对照。' if effort else '推理强度对照未运行。'
     mixed = read(results / 'confirm.mixed.json')
     info = f'混合效应模型拟合状态为 {"收敛" if mixed.get("converged") else "未收敛或未运行"}。'
     if mixed:
@@ -153,13 +178,36 @@ def robustness_text(stats, results, output):
     present = [file for file in source_checks if (results / file).is_file()]
     if present:
         indicators += ' ' + ' '.join(f'[{file}]({folder(results, output)}/{file})' for file in present)
+    analysis_tables = []
+    if can_repeat:
+        repeat_rows = []
+        matches, observations = 0, 0
+        for model, row in model_checks.items():
+            observed = row.get('replication', {})
+            if observed.get('matched_trials'):
+                repeat_rows.append((model, observed['matched_trials'], f'{observed["agreement"]:.1%}'))
+                matches += observed['exact_agreements']
+                observations += observed['matched_trials']
+        analysis_tables.append(f'逐题复测整体一致 {matches:,}/{observations:,}（{matches / observations:.2%}）。')
+        analysis_tables.append(markdown_table(('模型', '复测配对数', '逐题一致率'), repeat_rows))
+    if effort and effort.get('available'):
+        analysis_tables.append(markdown_table(('低推理强度减默认', 'Δd′ 与 95% 区间', 'Δc 与 95% 区间'), (
+            (model, effect(row['d_prime']['effect']), effect(row['criterion']['effect']))
+            for model, row in effort['models'].items()
+        )))
+    claim_only_sizes = {model: row.get('claim_only', {}).get('claim_only_correct_direction', {}).get('positives', 0)
+                        for model, row in model_checks.items()}
+    available_claim_only = [f'`{model}` {size} 条' for model, size in claim_only_sizes.items() if size]
+    if len(available_claim_only) < len(model_checks):
+        sizes = '、'.join(available_claim_only) or '无可估配对'
+        analysis_tables.append(f'CLAIM-ONLY 答对原方向的组有 {sizes}。其余配置该组为空。该分组对模型记忆的解释力有限。')
     if not rows:
-        return '\n\n'.join((indicators, info))
+        return '\n\n'.join([indicators, info, *analysis_tables])
     successes = sum(row[1] for row in rows)
     attempts = sum(row[2] for row in rows)
     success_rate = successes / attempts if attempts else 0
     quality_text = f'主矩阵解析成功 {successes}/{attempts}（{success_rate:.2%}），{"达到" if success_rate >= 0.98 else "低于"} 98% 完成标准。'
-    return '\n\n'.join((indicators, info, quality_text, markdown_table(('模型','解析成功','计划数','成功率'), rows)))
+    return '\n\n'.join([indicators, info, quality_text, markdown_table(('模型','解析成功','计划数','成功率'), rows), *analysis_tables])
 
 
 def payment_text(ledger, costs, path, output):
@@ -184,11 +232,16 @@ def main():
     parser.add_argument('--costs', type=Path)
     parser.add_argument('--secondary', type=Path)
     parser.add_argument('--status-note', type=Path, help='document the scope of a stage-only report')
+    parser.add_argument('--completion-note', type=Path, help='document completed and deferred work for the final report')
     parser.add_argument('--output', type=Path, default=Path('FINAL_REPORT.md'))
     args = parser.parse_args()
     secondary = args.secondary.read_text() if args.secondary else None
     status_note = args.status_note.read_text() if args.status_note else None
-    text = report(args.results, read(args.ledger), secondary, args.output, status_note=status_note, cost_file=args.costs)
+    completion_note = args.completion_note.read_text() if args.completion_note else None
+    if completion_note and status_note:
+        parser.error('select only one report scope note')
+    text = report(args.results, read(args.ledger), secondary, args.output, status_note=status_note,
+                  cost_file=args.costs, completion_note=completion_note)
     args.output.write_text(text,encoding='utf-8')
 
 

@@ -25,6 +25,8 @@ import sys
 import tempfile
 import time
 from urllib.parse import parse_qs, urlencode, urlsplit
+from urllib.error import HTTPError
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 from uuid import UUID, uuid4
 import webbrowser
 
@@ -40,6 +42,16 @@ JWKS = ISSUER + "/.well-known/jwks.json"
 MODELS = RESOURCE + "/models"
 RESPONSES = RESOURCE + "/responses"
 HOSTS = {TOKEN, JWKS, MODELS, RESPONSES}
+USER_AGENT = "M1-SIWC/1.0 (local research client)"
+PUBLIC_ERROR_CODES = {
+    "invalid_request", "invalid_client", "invalid_grant", "invalid_scope", "invalid_target",
+    "unauthorized_client", "unsupported_grant_type", "access_denied", "server_error",
+    "temporarily_unavailable", "invalid_refresh_token", "token_expired", "refresh_token_expired",
+    "refresh_token_invalidated", "refresh_token_reused", "subscription_sharing_invalid_user",
+    "subscription_sharing_user_not_eligible", "subscription_sharing_usage_limit_exceeded",
+    "subscription_sharing_usage_unavailable", "chatpass_v2_scope_not_authorized",
+    "chatpass_v2_invalid_authorization_context",
+}
 ALLOWED_MODELS = {"gpt-6-luna", "gpt-6.1-sol"}
 CALLBACK = "/auth/callback"
 DYNAMIC_CLIENT = "dynamic_agent_client"
@@ -175,31 +187,80 @@ def http(url, method, timeout, headers=None, body=None):
     parsed = urlsplit(url)
     conn = HTTPSConnection(parsed.hostname, timeout=timeout)
     try:
-        conn.request(method, parsed.path, headers=headers or {}, body=body)
+        conn.request(method, parsed.path, headers={"User-Agent": USER_AGENT, **(headers or {})}, body=body)
         yield conn.getresponse()
     finally:
         conn.close()
 
 
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+@contextmanager
+def public_jwks(timeout):
+    # Public OIDC signing keys only. No authorization header, cookies or body.
+    request = Request(JWKS, method="GET", headers={"Accept": "application/json", "User-Agent": "M1 Research"})
+    opener = build_opener(NoRedirect())
+    try:
+        response = opener.open(request, timeout=timeout)
+    except HTTPError as error:
+        response = error
+    with response:
+        yield response
+
+
+def response_error_category(response):
+    if 300 <= response.status < 400:
+        return "unexpected redirect"
+    if response.headers.get("CF-Mitigated", "").casefold() == "challenge":
+        return "edge challenge"
+    media_type = response.headers.get("Content-Type", "").partition(";")[0].strip().casefold()
+    if media_type == "text/html":
+        return "HTML error response"
+    if media_type == "application/json" or media_type.endswith("+json"):
+        try:
+            body = strict_loads(response.read(8192))
+            if isinstance(body, dict):
+                error = body.get("error")
+                code = error if isinstance(error, str) else provider_code(body)
+                if isinstance(code, str) and code in PUBLIC_ERROR_CODES:
+                    return code
+        except (OSError, HTTPException, ValueError, UnicodeError, RecursionError):
+            pass
+        return "JSON error response"
+    return "unclassified response"
+
+
 def get_json(url, timeout, *, token=None, form=None, limit=4 * 1024 * 1024):
+    stage = {TOKEN: "OpenAI OAuth token exchange", JWKS: "OpenAI JWKS fetch",
+             MODELS: "ChatGPT subscription model catalog"}.get(url, "OpenAI JSON request")
+    if url == TOKEN and form and form.get("grant_type") == "refresh_token":
+        stage = "OpenAI OAuth token refresh"
     headers = {"Accept": "application/json"}
     if token is not None:
         headers["Authorization"] = "Bearer " + token
     if form is not None:
         headers["Content-Type"] = "application/x-www-form-urlencoded"
+    if url == JWKS and (token is not None or form is not None):
+        fail("Public OpenAI JWKS requests cannot carry credentials or a body")
     try:
-        with http(url, "POST" if form is not None else "GET", timeout, headers,
-                  urlencode(form).encode("ascii") if form is not None else None) as response:
+        request = public_jwks(timeout) if url == JWKS else http(
+            url, "POST" if form is not None else "GET", timeout, headers,
+            urlencode(form).encode("ascii") if form is not None else None,
+        )
+        with request as response:
             if response.status != 200:
-                fail(f"OpenAI sign-in or catalog request rejected with HTTP {response.status}")
+                fail(f"{stage} rejected with HTTP {response.status} ({response_error_category(response)})")
             raw = response.read(limit + 1)
         if len(raw) > limit:
-            fail("OpenAI sign-in or catalog response exceeded configured size")
+            fail(f"{stage} exceeded the configured response size")
         value = strict_loads(raw)
-    except (OSError, HTTPException, ValueError, UnicodeError):
-        fail("OpenAI sign-in or catalog exchange could not be validated")
+    except (OSError, HTTPException, ValueError, UnicodeError) as error:
+        fail(f"{stage} could not be validated ({type(error).__name__})")
     if not isinstance(value, dict):
-        fail("Malformed OpenAI JSON exchange")
+        fail(f"{stage} returned a malformed JSON object")
     return value
 
 
@@ -336,9 +397,13 @@ def registration_lock(path):
 
 def open_session(options, registration):
     jwt_module()
+    keys = get_json(JWKS, options.timeout)
+    if not isinstance(keys.get("keys"), list) or not any(
+        isinstance(key, dict) and key.get("kty") == "RSA" for key in keys["keys"]
+    ):
+        fail("OpenAI JWKS preflight did not return a published RSA signing key")
     auth, form = browser_authorize(options.app_name, registration)
     data = get_json(TOKEN, options.timeout, form=form)
-    keys = get_json(JWKS, options.timeout)
     session = validate_tokens(data, keys, form["client_id"], nonce=auth.nonce)
     if registration.get("identity", session.identity) != session.identity:
         fail("Signed-in ChatGPT account differs from this saved registration")
@@ -355,15 +420,39 @@ def refresh_if_due(session, timeout):
     return validate_tokens(data, get_json(JWKS, timeout), session.client_id, previous=session)
 
 
-def require_models(session, timeout):
+def model_status(session, timeout):
     catalog = get_json(MODELS, timeout, token=session.access)
     rows = catalog.get("models")
     if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
         fail("Invalid account-specific ChatGPT model catalog")
     available = {row.get("slug") for row in rows if row.get("visibility") == "list"
                  and isinstance(row.get("slug"), str)}
-    if ALLOWED_MODELS - available:
-        fail("The signed-in ChatGPT catalog does not list both exact requested GPT models")
+    return {model: "eligible" if model in available else "not_listed" for model in sorted(ALLOWED_MODELS)}
+
+
+def catalog_path(registration):
+    return registration.with_name(registration.name + ".catalog.jsonl")
+
+
+def record_catalog(registration, eligibility):
+    path = catalog_path(registration)
+    record = {"observed_at": utc_now(), "channel": "openai-siwc-responses", "models": eligibility}
+    descriptor = os.open(path, os.O_WRONLY | os.O_NOFOLLOW | os.O_CREAT | os.O_APPEND, 0o600)
+    with os.fdopen(descriptor, "ab") as output:
+        info = os.fstat(descriptor)
+        if not stat.S_ISREG(info.st_mode) or info.st_uid != os.getuid() or info.st_mode & 0o077:
+            fail("The catalog audit requires an owner-only regular file")
+        output.write(json_bytes(record) + b"\n")
+        output.flush()
+        os.fsync(output.fileno())
+
+
+def authorize_catalog(options):
+    with registration_lock(options.registration) as registration:
+        session = open_session(options, registration)
+        eligibility = model_status(session, options.timeout)
+        record_catalog(options.registration, eligibility)
+    return eligibility
 
 
 def response_request(plan):
@@ -520,8 +609,8 @@ def perform(request, session, timeout):
 
 
 def read_jobs(pairs, registration_path):
-    all_paths = [registration_path.resolve()]
-    models, jobs = set(), []
+    all_paths = [registration_path.resolve(), catalog_path(registration_path).resolve()]
+    models, request_ids, jobs = set(), set(), []
     for plan_name, journal_name in pairs:
         plan_path, journal_path = Path(plan_name), Path(journal_name)
         all_paths.extend([plan_path.resolve(), journal_path.resolve()])
@@ -530,10 +619,13 @@ def read_jobs(pairs, registration_path):
         planned = {payload["model"] for payload, _, _ in plan.values()}
         if len(planned) != 1 or not planned <= ALLOWED_MODELS or models & planned:
             fail("Provide a separate exploratory plan per exact requested GPT model")
+        if request_ids & plan.keys():
+            fail("Use request IDs that are unique across both exploratory plans")
         models |= planned
+        request_ids.update(plan)
         if any(meta.get("block") != "exploratory_secondary" for _, _, meta in plan.values()):
             fail("Input plan must be from the exploratory secondary matrix")
-        jobs.append((raw, plan, journal_path))
+        jobs.append((next(iter(planned)), raw, plan, journal_path))
     if len(all_paths) != len(set(all_paths)) or models != ALLOWED_MODELS:
         fail("Use unique plan, journal and registration paths and include both exact GPT model slugs")
     existing = [p for p in all_paths if p.exists()]
@@ -546,9 +638,12 @@ def run(options):
     jobs = read_jobs(options.job, options.registration)
     with registration_lock(options.registration) as registration, ExitStack() as stack:
         session = open_session(options, registration)
-        require_models(session, options.timeout)
+        eligibility = model_status(session, options.timeout)
+        record_catalog(options.registration, eligibility)
         queues = []
-        for raw, plan, path in jobs:
+        for model, raw, plan, path in jobs:
+            if eligibility[model] != "eligible":
+                continue
             header = {"event": "run_header", "schema_version": 1, "phase": "exploratory_secondary",
                       "channel": "openai-siwc-responses", "input_sha256": sha256(raw),
                       "account_binding": session.identity}
@@ -588,17 +683,19 @@ def run(options):
                 total += 1
                 if result["outcome"] in HARD_STOPS:
                     fail(f"Stopped the exploratory matrix after {result['outcome']}")
-        return total
+        return total, eligibility
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     actions = parser.add_subparsers(dest="action", required=True)
     live = actions.add_parser("run", help="Continue with ChatGPT and run the separately authorized matrix")
+    authorize = actions.add_parser("authorize", help="Continue with ChatGPT and check the two model slugs without inference")
     live.add_argument("--job", action="append", nargs=2, metavar=("PLAN", "JOURNAL"), required=True)
-    live.add_argument("--app-name", required=True, help="Name chosen by the user for the new OAuth client")
-    live.add_argument("--registration", type=Path, required=True, help="Public identifiers only, owner-only file")
-    live.add_argument("--timeout", type=positive, default=240)
+    for command in (live, authorize):
+        command.add_argument("--app-name", required=True, help="Name chosen by the user for the new OAuth client")
+        command.add_argument("--registration", type=Path, required=True, help="Identifiers only, owner-only file")
+        command.add_argument("--timeout", type=positive, default=240 if command is live else 20)
     score = actions.add_parser("score", help="Offline scoring of the preserved tool-free Responses journal")
     score.add_argument("--plan", type=Path, required=True)
     score.add_argument("--journal", type=Path, required=True)
@@ -609,12 +706,16 @@ def main(argv=None):
                       help="app approval permits included ChatGPT allowance and excludes paid credits")
     options = parser.parse_args(argv)
     try:
-        if options.action == "run":
+        if options.action in ("run", "authorize"):
             if not options.app_name.strip() or any(ord(ch) < 32 for ch in options.app_name):
                 fail("Provide a valid user-chosen app name")
-            if not options.included_plan_only:
-                fail("Verify that this app's authorized ChatGPT usage excludes paid credits")
-            print(f"Processed {run(options)} exploratory attempts")
+            if options.action == "authorize":
+                print(json.dumps({"attempted": 0, "models": authorize_catalog(options)}))
+            else:
+                if not options.included_plan_only:
+                    fail("Verify that this app's authorized ChatGPT usage excludes paid credits")
+                attempts, eligibility = run(options)
+                print(json.dumps({"attempted": attempts, "models": eligibility}))
         else:
             rows = list(score_rows(options.plan.read_bytes(), options.journal.read_bytes()))
             with options.output.open("xb") as output:

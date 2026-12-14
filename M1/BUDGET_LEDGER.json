@@ -2,135 +2,170 @@
   "currency": "CNY",
   "authorized_budget_upper_cny": 5000,
   "basis": "Actual key-wide provider quota delta divided by quota_per_cny. Shared use of the same key may contribute. Individual charges are only asserted if separately reconciled.",
-  "provider_key_cumulative_delta_cny": "105.79972",
+  "provider_key_cumulative_delta_cny": "179.207514",
+  "provider_balance_cny": "253.592206",
   "checkpoints": [
     {
       "read_at_utc": "2026-12-13T12:22:52.631155+00:00",
       "checkpoint": "before_first_smoke",
       "quota_per_cny": 500000,
-      "used_quota": 0
+      "used_quota": 3584247,
+      "available_quota": 51415831,
+      "balance_cny": "102.831662"
     },
     {
       "read_at_utc": "2026-12-13T12:29:54.790Z",
       "checkpoint": "after_smoke",
       "quota_per_cny": 500000,
-      "used_quota": 976
+      "used_quota": 3585223,
+      "available_quota": 51414855,
+      "balance_cny": "102.82971"
     },
     {
       "read_at_utc": "2026-12-13T12:42:20.806Z",
       "checkpoint": "after_development",
       "quota_per_cny": 500000,
-      "used_quota": 475443
+      "used_quota": 4059690,
+      "available_quota": 50940388,
+      "balance_cny": "101.880776"
     },
     {
       "read_at_utc": "2026-12-13T12:47:13.564Z",
       "checkpoint": "after_calibration",
       "quota_per_cny": 500000,
-      "used_quota": 616728
+      "used_quota": 4200975,
+      "available_quota": 50799103,
+      "balance_cny": "101.598206"
     },
     {
       "read_at_utc": "2026-12-13T13:04:58.227Z",
       "checkpoint": "before_confirmation",
       "quota_per_cny": 500000,
-      "used_quota": 653623
+      "used_quota": 4237870,
+      "available_quota": 50762208,
+      "balance_cny": "101.524416"
     },
     {
       "read_at_utc": "2026-12-13T14:11:43.657Z",
       "checkpoint": "after_main_before_h3",
       "quota_per_cny": 500000,
-      "used_quota": 45153151
+      "used_quota": 48737398,
+      "available_quota": 6262680,
+      "balance_cny": "12.52536"
     },
     {
       "read_at_utc": "2026-12-13T14:23:52.215Z",
       "checkpoint": "h3_quota_stop",
       "quota_per_cny": 500000,
-      "used_quota": 52771243
+      "used_quota": 56355490,
+      "available_quota": -1355412,
+      "balance_cny": "-2.710824"
     },
     {
       "read_at_utc": "2026-12-13T14:32:00.633Z",
       "checkpoint": "payment_block_verified",
       "quota_per_cny": 500000,
-      "used_quota": 52899860
+      "used_quota": 56484107,
+      "available_quota": -1484029,
+      "balance_cny": "-2.968058"
     },
     {
       "read_at_utc": "2026-12-13T14:45:28.961Z",
       "checkpoint": "before_h3_resume_after_recharge",
       "quota_per_cny": 500000,
-      "used_quota": 52899860
+      "used_quota": 56484107,
+      "available_quota": 163500000,
+      "balance_cny": "327"
+    },
+    {
+      "read_at_utc": "2026-12-13T15:13:53.367Z",
+      "checkpoint": "after_h3_before_robustness",
+      "quota_per_cny": 500000,
+      "used_quota": 89069865,
+      "available_quota": 130914242,
+      "balance_cny": "261.828484"
+    },
+    {
+      "read_at_utc": "2026-12-13T15:34:10.344Z",
+      "checkpoint": "all_zhixingyun_confirmatory_blocks_complete",
+      "quota_per_cny": 500000,
+      "used_quota": 93188004,
+      "available_quota": 126796103,
+      "balance_cny": "253.592206"
     }
   ],
   "local_attempt_usage_per_model": {
     "MiniMax-M3.1-Flash": {
-      "attempts": 9963,
-      "terminal": 9961,
-      "reported_usage": 9961,
+      "attempts": 13490,
+      "terminal": 13488,
+      "reported_usage": 13488,
       "unreported_usage": 2,
-      "prompt_tokens": 4313388,
-      "completion_tokens": 1925905,
-      "reasoning_tokens": 1816753,
-      "reported_reasoning_tokens": 9961,
-      "cached_prompt_tokens": 2662896,
-      "reported_cached_tokens": 9961
+      "prompt_tokens": 5866610,
+      "completion_tokens": 2628012,
+      "reasoning_tokens": 2480948,
+      "reported_reasoning_tokens": 13488,
+      "cached_prompt_tokens": 3566160,
+      "reported_cached_tokens": 13488
     },
     "MiniMax-M4": {
-      "attempts": 4061,
-      "terminal": 4061,
-      "reported_usage": 4061,
+      "attempts": 6983,
+      "terminal": 6983,
+      "reported_usage": 6983,
       "unreported_usage": 0,
-      "prompt_tokens": 1725083,
-      "completion_tokens": 768227,
-      "reasoning_tokens": 731419,
-      "reported_reasoning_tokens": 4032,
-      "cached_prompt_tokens": 1102540,
-      "reported_cached_tokens": 4061
+      "prompt_tokens": 2999882,
+      "completion_tokens": 1437891,
+      "reasoning_tokens": 1375185,
+      "reported_reasoning_tokens": 6909,
+      "cached_prompt_tokens": 1888156,
+      "reported_cached_tokens": 6982
     },
     "deepseek-v4-pro-0813": {
-      "attempts": 4046,
-      "terminal": 4038,
-      "reported_usage": 4038,
-      "unreported_usage": 8,
-      "prompt_tokens": 1757394,
-      "completion_tokens": 1491158,
-      "reasoning_tokens": 1448466,
-      "reported_reasoning_tokens": 4038,
+      "attempts": 7007,
+      "terminal": 6990,
+      "reported_usage": 6990,
+      "unreported_usage": 17,
+      "prompt_tokens": 3084662,
+      "completion_tokens": 2907170,
+      "reasoning_tokens": 2833513,
+      "reported_reasoning_tokens": 6990,
       "cached_prompt_tokens": 0,
-      "reported_cached_tokens": 4038
+      "reported_cached_tokens": 6990
     },
     "deepseek-v4.1-flash": {
-      "attempts": 10514,
-      "terminal": 10514,
-      "reported_usage": 10514,
+      "attempts": 14457,
+      "terminal": 14457,
+      "reported_usage": 14457,
       "unreported_usage": 0,
-      "prompt_tokens": 3063244,
-      "completion_tokens": 2199250,
-      "reasoning_tokens": 2094627,
-      "reported_reasoning_tokens": 10514,
-      "cached_prompt_tokens": 1323520,
-      "reported_cached_tokens": 10514
+      "prompt_tokens": 4242773,
+      "completion_tokens": 3208119,
+      "reasoning_tokens": 3065506,
+      "reported_reasoning_tokens": 14457,
+      "cached_prompt_tokens": 1786880,
+      "reported_cached_tokens": 14457
     },
     "glm-5.3-flash": {
-      "attempts": 10681,
-      "terminal": 10555,
-      "reported_usage": 10555,
-      "unreported_usage": 126,
-      "prompt_tokens": 2645770,
-      "completion_tokens": 4493425,
-      "reasoning_tokens": 4403544,
-      "reported_reasoning_tokens": 10555,
-      "cached_prompt_tokens": 99200,
-      "reported_cached_tokens": 10555
+      "attempts": 14609,
+      "terminal": 14480,
+      "reported_usage": 14480,
+      "unreported_usage": 129,
+      "prompt_tokens": 3656372,
+      "completion_tokens": 6027012,
+      "reasoning_tokens": 5904223,
+      "reported_reasoning_tokens": 14480,
+      "cached_prompt_tokens": 104832,
+      "reported_cached_tokens": 14480
     },
     "glm-5.4": {
-      "attempts": 4063,
-      "terminal": 4063,
-      "reported_usage": 4063,
+      "attempts": 6990,
+      "terminal": 6990,
+      "reported_usage": 6990,
       "unreported_usage": 0,
-      "prompt_tokens": 1470535,
-      "completion_tokens": 944432,
-      "reasoning_tokens": 907260,
-      "reported_reasoning_tokens": 4063,
-      "cached_prompt_tokens": 983680,
-      "reported_cached_tokens": 4063
+      "prompt_tokens": 2566948,
+      "completion_tokens": 1781161,
+      "reasoning_tokens": 1717626,
+      "reported_reasoning_tokens": 6990,
+      "cached_prompt_tokens": 1597760,
+      "reported_cached_tokens": 6990
     },
     "minimax-m3": {
       "attempts": 10,
@@ -145,29 +180,28 @@
       "reported_cached_tokens": 10
     },
     "qwen3.8-flash": {
-      "attempts": 10557,
-      "terminal": 10552,
-      "reported_usage": 10552,
+      "attempts": 14052,
+      "terminal": 14047,
+      "reported_usage": 14047,
       "unreported_usage": 5,
-      "prompt_tokens": 3224803,
-      "completion_tokens": 3530632,
-      "reasoning_tokens": 3400068,
-      "reported_reasoning_tokens": 10552,
+      "prompt_tokens": 4320034,
+      "completion_tokens": 4796358,
+      "reasoning_tokens": 4623775,
+      "reported_reasoning_tokens": 14047,
       "cached_prompt_tokens": 0,
-      "reported_cached_tokens": 10552
+      "reported_cached_tokens": 14047
     },
     "qwen3.8-max": {
-      "attempts": 4086,
-      "terminal": 4052,
-      "reported_usage": 4051,
-      "unreported_usage": 35,
-      "prompt_tokens": 1221978,
-      "completion_tokens": 1350056,
-      "reasoning_tokens": 1304289,
-      "reported_reasoning_tokens": 4051,
-      "cached_prompt_tokens": 4352,
-      "reported_cached_tokens": 4051
+      "attempts": 7042,
+      "terminal": 6990,
+      "reported_usage": 6986,
+      "unreported_usage": 56,
+      "prompt_tokens": 2145414,
+      "completion_tokens": 2373490,
+      "reasoning_tokens": 2294899,
+      "reported_reasoning_tokens": 6986,
+      "cached_prompt_tokens": 16640,
+      "reported_cached_tokens": 6986
     }
-  },
-  "public_used_quota_basis": "Change from first recorded checkpoint. Absolute account balances are omitted."
+  }
 }
