@@ -1,0 +1,16 @@
+{
+  "name": "batches/lxo24xb6zpep0f11kfqfulsti8jtsh53xeoa",
+  "metadata": {
+    "@type": "type.googleapis.com/google.ai.generativelanguage.v1main.GenerateContentBatch",
+    "model": "models/gemini-4-neon",
+    "displayName": "m1c2-gemini-4-neon-00213-14-411b4b57c5d3",
+    "createTime": "2026-12-14T08:04:12.887936863Z",
+    "updateTime": "2026-12-14T08:04:12.887936863Z",
+    "batchStats": {
+      "requestCount": "16",
+      "pendingRequestCount": "16"
+    },
+    "state": "BATCH_STATE_PENDING",
+    "name": "batches/lxo24xb6zpep0f11kfqfulsti8jtsh53xeoa"
+  }
+}
