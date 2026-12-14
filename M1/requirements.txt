@@ -1,3 +1,5 @@
 matplotlib==3.11.2
 numpy==2.5.5
 scipy==1.18.1
+PyJWT[crypto]==2.15.1
+cryptography==51.0.1

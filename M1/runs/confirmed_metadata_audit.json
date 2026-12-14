@@ -1,0 +1,266 @@
+{
+  "main.a": {
+    "metadata": {
+      "tool_free_request_attempts": 25682,
+      "terminal_requests": 25596,
+      "full_http_response_bodies": 25596
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "MiniMax-M3.1-Flash",
+        "returned": "MiniMax-M3.1-Flash",
+        "count": 4626
+      },
+      {
+        "requested": "MiniMax-M4",
+        "returned": "MiniMax-M4",
+        "count": 1753
+      },
+      {
+        "requested": "deepseek-v4-pro-0813",
+        "returned": "deepseek-v4-pro-0813",
+        "count": 1734
+      },
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 4673
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 4640
+      },
+      {
+        "requested": "glm-5.4",
+        "returned": "moderate/glm-5.4",
+        "count": 1718
+      },
+      {
+        "requested": "qwen3.8-flash",
+        "returned": "qwen3.8-flash",
+        "count": 4676
+      },
+      {
+        "requested": "qwen3.8-max",
+        "returned": "qwen3.8-max",
+        "count": 1776
+      }
+    ]
+  },
+  "main.b": {
+    "metadata": {
+      "tool_free_request_attempts": 25669,
+      "terminal_requests": 25596,
+      "full_http_response_bodies": 25595
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "MiniMax-M3.1-Flash",
+        "returned": "MiniMax-M3.1-Flash",
+        "count": 4722
+      },
+      {
+        "requested": "MiniMax-M4",
+        "returned": "MiniMax-M4",
+        "count": 1697
+      },
+      {
+        "requested": "deepseek-v4-pro-0813",
+        "returned": "deepseek-v4-pro-0813",
+        "count": 1716
+      },
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 4675
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 4708
+      },
+      {
+        "requested": "glm-5.4",
+        "returned": "moderate/glm-5.4",
+        "count": 1732
+      },
+      {
+        "requested": "qwen3.8-flash",
+        "returned": "qwen3.8-flash",
+        "count": 4672
+      },
+      {
+        "requested": "qwen3.8-max",
+        "returned": "qwen3.8-max",
+        "count": 1673
+      }
+    ]
+  },
+  "h3.a": {
+    "metadata": {
+      "tool_free_request_attempts": 12826,
+      "terminal_requests": 12800,
+      "full_http_response_bodies": 12798
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "MiniMax-M3.1-Flash",
+        "returned": "MiniMax-M3.1-Flash",
+        "count": 1588
+      },
+      {
+        "requested": "MiniMax-M4",
+        "returned": "MiniMax-M4",
+        "count": 1590
+      },
+      {
+        "requested": "deepseek-v4-pro-0813",
+        "returned": "deepseek-v4-pro-0813",
+        "count": 1617
+      },
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 1615
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 1615
+      },
+      {
+        "requested": "glm-5.4",
+        "returned": "moderate/glm-5.4",
+        "count": 1549
+      },
+      {
+        "requested": "qwen3.8-flash",
+        "returned": "qwen3.8-flash",
+        "count": 1621
+      },
+      {
+        "requested": "qwen3.8-max",
+        "returned": "qwen3.8-max",
+        "count": 1603
+      }
+    ]
+  },
+  "h3.b": {
+    "metadata": {
+      "tool_free_request_attempts": 12817,
+      "terminal_requests": 12800,
+      "full_http_response_bodies": 12799
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "MiniMax-M3.1-Flash",
+        "returned": "MiniMax-M3.1-Flash",
+        "count": 1612
+      },
+      {
+        "requested": "MiniMax-M4",
+        "returned": "MiniMax-M4",
+        "count": 1610
+      },
+      {
+        "requested": "deepseek-v4-pro-0813",
+        "returned": "deepseek-v4-pro-0813",
+        "count": 1583
+      },
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 1585
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 1585
+      },
+      {
+        "requested": "glm-5.4",
+        "returned": "moderate/glm-5.4",
+        "count": 1651
+      },
+      {
+        "requested": "qwen3.8-flash",
+        "returned": "qwen3.8-flash",
+        "count": 1579
+      },
+      {
+        "requested": "qwen3.8-max",
+        "returned": "qwen3.8-max",
+        "count": 1594
+      }
+    ]
+  },
+  "repeat": {
+    "metadata": {
+      "tool_free_request_attempts": 5019,
+      "terminal_requests": 5016,
+      "full_http_response_bodies": 5016
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "MiniMax-M3.1-Flash",
+        "returned": "MiniMax-M3.1-Flash",
+        "count": 927
+      },
+      {
+        "requested": "MiniMax-M4",
+        "returned": "MiniMax-M4",
+        "count": 327
+      },
+      {
+        "requested": "deepseek-v4-pro-0813",
+        "returned": "deepseek-v4-pro-0813",
+        "count": 327
+      },
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 927
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 927
+      },
+      {
+        "requested": "glm-5.4",
+        "returned": "moderate/glm-5.4",
+        "count": 327
+      },
+      {
+        "requested": "qwen3.8-flash",
+        "returned": "qwen3.8-flash",
+        "count": 927
+      },
+      {
+        "requested": "qwen3.8-max",
+        "returned": "qwen3.8-max",
+        "count": 327
+      }
+    ]
+  },
+  "effort": {
+    "metadata": {
+      "tool_free_request_attempts": 800,
+      "terminal_requests": 800,
+      "full_http_response_bodies": 800
+    },
+    "requested_to_returned_models": [
+      {
+        "requested": "deepseek-v4.1-flash",
+        "returned": "deepseek-v4.1-flash",
+        "count": 400
+      },
+      {
+        "requested": "glm-5.3-flash",
+        "returned": "glm-5.3-flash",
+        "count": 400
+      }
+    ]
+  }
+}

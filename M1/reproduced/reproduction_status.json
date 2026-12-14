@@ -1,0 +1,157 @@
+{
+  "mode": "confirmatory_replay",
+  "replayed_at_utc": "2026-12-13T15:36:21.712702+00:00",
+  "freeze_sha256": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "frozen_at_utc": "2026-12-13T13:03:53+00:00",
+  "verified_frozen_files": 25,
+  "blocks": {
+    "main.a": {
+      "plan": "plans/main.a.jsonl",
+      "journal": "runs/main.a.journal.jsonl",
+      "scheduled": 25596,
+      "terminal": 25596,
+      "status": "complete",
+      "snapshot_bytes": 119329706,
+      "journal_sha256": "e87a86dcf356afcd454b82ae8cfd852850f72be485b7c17ccd8f82299b4ffde1",
+      "valid": 25513,
+      "terminal_by_model": {
+        "deepseek-v4-pro-0813": 1734,
+        "MiniMax-M3.1-Flash": 4626,
+        "qwen3.8-flash": 4676,
+        "glm-5.4": 1718,
+        "qwen3.8-max": 1776,
+        "MiniMax-M4": 1753,
+        "deepseek-v4.1-flash": 4673,
+        "glm-5.3-flash": 4640
+      },
+      "failures_by_reason": {
+        "finish_length": 72,
+        "invalid_json_output": 11
+      }
+    },
+    "main.b": {
+      "plan": "plans/main.b.jsonl",
+      "journal": "runs/main.b.journal.jsonl",
+      "scheduled": 25596,
+      "terminal": 25596,
+      "status": "complete",
+      "snapshot_bytes": 120504654,
+      "journal_sha256": "9ede611cf1afdac3aa5e01b94336be4eca76ff0a245d2f2b47414d50809fe62f",
+      "valid": 25479,
+      "terminal_by_model": {
+        "MiniMax-M3.1-Flash": 4722,
+        "deepseek-v4.1-flash": 4675,
+        "qwen3.8-flash": 4672,
+        "glm-5.3-flash": 4708,
+        "deepseek-v4-pro-0813": 1716,
+        "qwen3.8-max": 1674,
+        "MiniMax-M4": 1697,
+        "glm-5.4": 1732
+      },
+      "failures_by_reason": {
+        "finish_length": 101,
+        "invalid_json_output": 15,
+        "retryable_transport": 1
+      }
+    },
+    "h3.a": {
+      "plan": "plans/h3.a.jsonl",
+      "journal": "runs/h3.a.journal.jsonl",
+      "scheduled": 12800,
+      "terminal": 12800,
+      "status": "complete",
+      "snapshot_bytes": 63505869,
+      "journal_sha256": "084fac4f160b69872f271ddf6b5d06e53bd65825e184f071d1162995cf340eb1",
+      "valid": 12766,
+      "terminal_by_model": {
+        "qwen3.8-flash": 1621,
+        "deepseek-v4.1-flash": 1615,
+        "glm-5.4": 1549,
+        "qwen3.8-max": 1605,
+        "MiniMax-M3.1-Flash": 1588,
+        "glm-5.3-flash": 1615,
+        "MiniMax-M4": 1590,
+        "deepseek-v4-pro-0813": 1617
+      },
+      "failures_by_reason": {
+        "invalid_verdict_schema": 1,
+        "retryable_transport": 2,
+        "finish_length": 30,
+        "invalid_json_output": 1
+      }
+    },
+    "h3.b": {
+      "plan": "plans/h3.b.jsonl",
+      "journal": "runs/h3.b.journal.jsonl",
+      "scheduled": 12800,
+      "terminal": 12800,
+      "status": "complete",
+      "snapshot_bytes": 63244967,
+      "journal_sha256": "8c8e1a3c3191c573e92caf336def1da06c45a1c5e20c573a53fa2717104c3c0f",
+      "valid": 12764,
+      "terminal_by_model": {
+        "MiniMax-M4": 1610,
+        "deepseek-v4-pro-0813": 1583,
+        "qwen3.8-max": 1595,
+        "deepseek-v4.1-flash": 1585,
+        "MiniMax-M3.1-Flash": 1612,
+        "qwen3.8-flash": 1579,
+        "glm-5.3-flash": 1585,
+        "glm-5.4": 1651
+      },
+      "failures_by_reason": {
+        "finish_length": 35,
+        "retryable_transport": 1
+      }
+    },
+    "repeat": {
+      "plan": "plans/repeat.jsonl",
+      "journal": "runs/repeat.journal.jsonl",
+      "scheduled": 5016,
+      "terminal": 5016,
+      "status": "complete",
+      "snapshot_bytes": 23270749,
+      "journal_sha256": "abe38bea2a87e6dbd3bf718f4099dbadecd879a6ec2685988e0380c23d2af372",
+      "valid": 4996,
+      "terminal_by_model": {
+        "MiniMax-M3.1-Flash": 927,
+        "qwen3.8-max": 327,
+        "glm-5.3-flash": 927,
+        "deepseek-v4.1-flash": 927,
+        "MiniMax-M4": 327,
+        "glm-5.4": 327,
+        "qwen3.8-flash": 927,
+        "deepseek-v4-pro-0813": 327
+      },
+      "failures_by_reason": {
+        "finish_length": 20
+      }
+    },
+    "effort": {
+      "plan": "plans/effort.jsonl",
+      "journal": "runs/effort.journal.jsonl",
+      "scheduled": 800,
+      "terminal": 800,
+      "status": "complete",
+      "snapshot_bytes": 3123047,
+      "journal_sha256": "a710fef6d2875c4b66f3ff84ca4a157df5a49b8d8814a346fd58aed3705821b2",
+      "valid": 800,
+      "terminal_by_model": {
+        "glm-5.3-flash": 400,
+        "deepseek-v4.1-flash": 400
+      },
+      "failures_by_reason": {}
+    }
+  },
+  "figures": {
+    "a_sdt.png": "figures/a_sdt.png",
+    "b_recall.png": "figures/b_recall.png",
+    "c_prompt_intervention.png": "figures/c_prompt_intervention.png",
+    "d_rankings.png": "figures/d_rankings.png"
+  },
+  "natural_source_sensitivity": {
+    "excluding_healthfc": "confirm.no_healthfc.json",
+    "single_source": "confirm.by_natural_source.json"
+  },
+  "pricing_reconciliation": "confirm.costs.json"
+}
