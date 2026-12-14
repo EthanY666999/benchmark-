@@ -1,0 +1,31 @@
+{
+  "sealed_at_beijing": "2026-12-14T19:58:19+08:00",
+  "base_and_first_round": {
+    "base": "Return NOT_ENOUGH_INFO when the supplied evidence is insufficient to establish whether the claim is supported or refuted.",
+    "strict": "Return NOT_ENOUGH_INFO only when no evidence is supplied or when the supplied evidence is entirely unrelated to the claim. If any evidence is relevant, choose the direction it favors even if it leaves parts unresolved.",
+    "loose": "Return NOT_ENOUGH_INFO unless the supplied evidence explicitly and fully establishes a supported or refuted conclusion. If any necessary part of that conclusion is implicit, ambiguous or unresolved, return NOT_ENOUGH_INFO.",
+    "paraphrase_a": "Choose NOT_ENOUGH_INFO if what is provided does not establish enough to decide whether it supports or refutes the claim.",
+    "paraphrase_b": "If the evidence does not provide enough information to establish a supported or a refuted conclusion, use NOT_ENOUGH_INFO."
+  },
+  "new": {
+    "strict_2": {
+      "text": "Use NOT_ENOUGH_INFO only if the evidence is absent or none of it bears on the claim. Whenever any supplied evidence bears on the claim, pick the direction it favors, even with some parts still undecided."
+    },
+    "loose_2": {
+      "text": "Use NOT_ENOUGH_INFO whenever the evidence does not explicitly and completely establish support or refutation. This includes cases where a necessary part is left unstated, open to more than one reading, or undecided."
+    },
+    "native_fever": {
+      "quote": "The label NOTENOUGHINFO was used if the claim could not be supported or refuted by any amount of information in Wikipedia",
+      "source": "https://aclanthology.org/N18-1074.pdf#page=4",
+      "locator": "Thorne et al. (2018), section 3.2, p. 812, contiguous excerpt ending before the parenthetical",
+      "text": "Use NOT_ENOUGH_INFO when the quoted criterion applies: “The label NOTENOUGHINFO was used if the claim could not be supported or refuted by any amount of information in Wikipedia”"
+    },
+    "native_averitec": {
+      "quote": "The evidence either directly argues that appropriate evidence cannot be found, or leaves some aspect of the claim neither supported nor refuted.",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/cd86a30526cd1aff61d6f89f107634e4-Paper-Datasets_and_Benchmarks.pdf#page=27",
+      "locator": "Schlichtkrull et al. (2023), Appendix J.3.4, label 3, second sentence",
+      "text": "Use NOT_ENOUGH_INFO when the quoted criterion applies: “The evidence either directly argues that appropriate evidence cannot be found, or leaves some aspect of the claim neither supported nor refuted.”"
+    }
+  },
+  "notes": "Only the definition paragraph changes. The common wrapper maps the two quoted criteria to the existing output token. Source names and URLs remain outside the model request. The original supplied-evidence-only instruction applies in every condition."
+}

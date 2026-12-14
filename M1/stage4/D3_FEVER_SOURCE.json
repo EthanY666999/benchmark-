@@ -1,0 +1,57 @@
+{
+  "url": "https://fever.ai/download/fever/wiki-pages.zip",
+  "bytes": 1713485474,
+  "archive_directory_sha256": "30c4610b25b1d5427a870f18ab7a0cb6f9efbdb54e3d8e5acc61a8a94d59a73b",
+  "verified_scan_prefix": [
+    {
+      "member": "wiki-pages/wiki-001.jsonl",
+      "crc32": "bb43e7d4",
+      "sha256": "1f8812e6cdffef2af3fe97d5257442b6f844a273765d752cac63faa9c43984b0"
+    },
+    {
+      "member": "wiki-pages/wiki-002.jsonl",
+      "crc32": "a8848415",
+      "sha256": "c5a1f0e0b68c9eb194d48736d614769f31978c1d62f732f6e324e4335831ae18"
+    },
+    {
+      "member": "wiki-pages/wiki-003.jsonl",
+      "crc32": "3e683f08",
+      "sha256": "140f69436d720bb7cd76f0f97bf9706053a8709188792c16bc2c0739ffcf08d1"
+    },
+    {
+      "member": "wiki-pages/wiki-004.jsonl",
+      "crc32": "a6735328",
+      "sha256": "68b9d8483741f8e2791c1643c6ddb2bbf7de1be278f4c5c95383c94c34d8965a"
+    },
+    {
+      "member": "wiki-pages/wiki-005.jsonl",
+      "crc32": "af4bcf59",
+      "sha256": "c19f31935490e0121ae15d6ec2c691aadfb00e438cafb47e03c3120f33066f85"
+    },
+    {
+      "member": "wiki-pages/wiki-006.jsonl",
+      "crc32": "acb09525",
+      "sha256": "d519895c53f79a734785e48d8476b7476001bcda99fba7e5ecc5c1e1cb4e41de"
+    },
+    {
+      "member": "wiki-pages/wiki-007.jsonl",
+      "crc32": "b3fee947",
+      "sha256": "5ca3041301a0c047c7d4f54b4539bfd1eb12408933768e801de3869e6930b2b7"
+    },
+    {
+      "member": "wiki-pages/wiki-008.jsonl",
+      "crc32": "369a74d8",
+      "sha256": "363e54366214ba93c23552203caaf5241972b511996fb1b8b2e7e75e8a05555a"
+    },
+    {
+      "member": "wiki-pages/wiki-009.jsonl",
+      "crc32": "8b81af3c",
+      "sha256": "dedc8dcff41fdc166083750c1611105faf6a2b4363c93b8167c89966fc60f696"
+    },
+    {
+      "member": "wiki-pages/wiki-010.jsonl",
+      "crc32": "aca0b890",
+      "sha256": "e9a85539eca86d3ecec962e761339ea4bded63bdfab64392ff0dec4680a99cdb"
+    }
+  ]
+}

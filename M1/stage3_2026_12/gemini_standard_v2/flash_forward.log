@@ -1,0 +1,6 @@
+{"beijing": "2026-12-14T16:48:02+08:00", "staged": "m1c2-gemini-3.8-flash-00213-115-411b4b57c5d3", "count": 8, "reserve_usd": 9.90904325}
+{"beijing": "2026-12-14T16:48:02+08:00", "action": "wait", "reason": "Published the reservation and awaiting the already-running controller"}
+{"beijing": "2026-12-14T16:48:10+08:00", "action": "wait", "reason": "Waiting for the running controller to acknowledge this exact reservation"}
+{"beijing": "2026-12-14T16:49:02+08:00", "official_create_http": 200, "operation": "batches/skl0xhzx3up4i16i7rsveo1ebqn2tf9rjc6b", "name": "m1c2-gemini-3.8-flash-00213-115-411b4b57c5d3", "shared_booked_usd": 71.457738125}
+{"beijing": "2026-12-14T16:49:02+08:00", "action": "wait", "reason": "Create was acknowledged by Google; waiting for the active controller's independent verification"}
+{"beijing": "2026-12-14T16:49:10+08:00", "action": "wait", "reason": "A replacement write was already attempted; only official reconciliation is allowed"}

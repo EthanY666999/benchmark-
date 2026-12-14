@@ -1,0 +1,168 @@
+{
+  "inputs": {
+    "plans/models.json": "4c37439fba76d7b3d51ee1d103ca81f380c46433b6d542671477bd1e94e2e923",
+    "plans/main.jsonl": "30f5bc728c278f999155d2a79444f9f5201804595f0bcbe90deef373619a9490",
+    "plans/h3.jsonl": "ef8d6d67e402ee3f103f654b8adfb83f4512c35587f2a4c6d66d707c617ccc14",
+    "m1_design.py": "c1d142a710b7d3fd16f3841c51f4d04377de6aa40b9842d391ae12f552e1f1de",
+    "m1_run.py": "f661216631b2841baee779487c8e79acc0cdaf72cd25a8fd30a9c308496765de",
+    "m1_score.py": "e88797ebe0f765704984af29882fe6e556c85092961767e510b9bc534d77663b",
+    "data/materials/natural_confirm.jsonl": "f2af17c8ae5a3d936a8fed5feb2c349f0f7c1e80b887925c9377a77d35685ddc",
+    "data/materials/ablation_confirm.jsonl": "a4bc2294e295f1ad87a73ee4c3472c64d37771a3852465241eec98216cf137f3",
+    "stage4/DEFINITIONS.json": "15243b94eb6cd007c9102aa2129ba8efa13a58452ba45708e29e994ce36f1cfe",
+    "stage4/D2_NEW_ITEMS.jsonl": "1c9d2d178c4d0c76db34b56d1e9397adc8d838f4ea77518c19c45f92add81461",
+    "stage4/D2_NEW_DEVELOPMENT.jsonl": "5ae13b26a10e657f14982ea9271e6be4503d439b21921cb0bb5f2e789e284e94",
+    "stage4/D3_SCIFACT_ITEMS.jsonl": "ad484959ac78feffa669feccf51c4523dba5fb7a39d1dd1378516c43378bfdfc",
+    "stage4/D3_FEVER_ITEMS.jsonl": "6cbb593c9eb62a9338f546f4dbf2c9ce8f43b59712b9ad26dea78c31b11ef2e6",
+    "stage4/D3_FEVER_SOURCE.json": "ca5d03bd588ece61a36a5483f729ed04f83e236d01c290c830dbc19fa9a04790",
+    "stage4/formal_plan.py": "10e8b243b7c6923c19e7e62f7cb114c0cf9b2c71744e38538d239fc9ae0eb068",
+    "stage4/pilot_plan.py": "de4db8db92008ee31b864e89119b19964e19200c6a168c11742c43c2bba9d93c",
+    "stage4/select_items.py": "49176db3f67192e714a356074ae447d4fc38763c5f5aa1369991907324c2c896",
+    "stage4/fever_ablation.py": "37fed05fc87f99ea94c21241c8985523c24021dffe9690a83a928d7f8ac1beba",
+    "stage3_2026_12/GPT_PLAN_CANDIDATES/standard.jsonl": "411b4b57c5d376e69f1f5270b737da19f054bc3a28c9417b83f7740835901beb",
+    "stage3_2026_12/GEMINI_V2_PLAN_FREEZE.json": "5d1df210dc74f29e16f5bd203f3bdd035a34a62a3a2064687a2f4df02d3e00a4",
+    "stage3_2026_12/GEMINI_V2_DEPLOYMENT.json": "4a5b693de6b9168dede0975bd3bb9bc99b418193c1bac4b66a5d969cbb72c00c"
+  },
+  "models": {
+    "glm-5.3-flash": {
+      "new_calls": 11300,
+      "plan_sha256": "27c40dfc23e514342a1a063f91f1bd73d5f828bfc55f7aef4b9fe9ad775f4fe7",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "glm-5.4": {
+      "new_calls": 11300,
+      "plan_sha256": "8a783ea95eae48489cf83f39d7b963e26c93f892480c940f04daa30f6dd4578f",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "qwen3.8-flash": {
+      "new_calls": 11300,
+      "plan_sha256": "a76cfddce1a902217bf22f3fb01d3aa9f5b877177f08dfd411f7ea2df2932dd5",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "qwen3.8-max": {
+      "new_calls": 11300,
+      "plan_sha256": "33cfc9b4f581e80121520d42dc40e113241e45846716eb6dd271151750c118a4",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "deepseek-v4.1-flash": {
+      "new_calls": 11300,
+      "plan_sha256": "341e1433552088f8b72d78d61d91fca8b04b2815e6447b361c5acedefa46c4cc",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "deepseek-v4-pro-0813": {
+      "new_calls": 11300,
+      "plan_sha256": "956e57378443fcfd267de3489940246002f19f53643d151d74bc865b35b27ee3",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "MiniMax-M3.1-Flash": {
+      "new_calls": 11300,
+      "plan_sha256": "7676107268c31598883b84444912101503258f04b403e6963a691ed719781e68",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "MiniMax-M4": {
+      "new_calls": 11300,
+      "plan_sha256": "f66abdf3a8aa672ce23c5e9e6c9bece9830950c6d748b7db8a0507e5c6c238b9",
+      "calls_by_task": {
+        "D2": 6300,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 9459868,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "gemini-3.8-flash": {
+      "new_calls": 12200,
+      "plan_sha256": "1635932efdb3b16e27f52c1cd857d7844280194909124825f5d0755718768738",
+      "calls_by_task": {
+        "D2": 7200,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 10575265,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    },
+    "gemini-4-neon": {
+      "new_calls": 12200,
+      "plan_sha256": "705ac85fd9caba6d21e21c6be89c5c71a7f6b2f745af918a4bf08791283eec50",
+      "calls_by_task": {
+        "D2": 7200,
+        "D3": 1800,
+        "E": 3200
+      },
+      "message_bytes_by_task": {
+        "D2": 10575265,
+        "D3": 2593354,
+        "E": 3662364
+      }
+    }
+  },
+  "total_new_calls": 114800
+}

@@ -1,0 +1,787 @@
+{
+  "models": {
+    "glm-5.3-flash": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 240,
+            "measured": 238,
+            "sample_bytes": 402786,
+            "input_tokens": 90257,
+            "billable_output_tokens": 88300,
+            "listed_price_actual_tokens_cny": "0.175654952"
+          },
+          "price_basis": "stage4_pilot:base",
+          "input_rate_per_million": "0.44",
+          "output_rate_per_million": "1.54",
+          "estimated_input_tokens": "2119783.969840063954556513881",
+          "estimated_billable_output_tokens": "2337352.941176470588235294118",
+          "estimate": "4.53222847614139284588721905"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 8563,
+            "measured": 8448,
+            "sample_bytes": 8857930,
+            "input_tokens": 2086045,
+            "billable_output_tokens": 3621699,
+            "listed_price_actual_tokens_cny": "6.468430628"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "0.44",
+          "output_rate_per_million": "1.54",
+          "estimated_input_tokens": "610735.594538453114892531325",
+          "estimated_billable_output_tokens": "771668.8210227272727272727273",
+          "estimate": "1.457093645971919370552713783"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 160,
+            "measured": 159,
+            "sample_bytes": 184806,
+            "input_tokens": 42580,
+            "billable_output_tokens": 49927,
+            "listed_price_actual_tokens_cny": "0.09562278"
+          },
+          "price_basis": "stage4_pilot:base",
+          "input_rate_per_million": "0.44",
+          "output_rate_per_million": "1.54",
+          "estimated_input_tokens": "843822.4901788902957696178695",
+          "estimated_billable_output_tokens": "1004820.125786163522012578616",
+          "estimate": "1.918704889389403554038002932"
+        }
+      },
+      "estimate": "7.908027011502715770477935765",
+      "per_call": "0.0006998253992480279442900828111"
+    },
+    "glm-5.4": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 900,
+            "measured": 900,
+            "sample_bytes": 1115397,
+            "input_tokens": 356146,
+            "billable_output_tokens": 227748,
+            "listed_price_actual_tokens_cny": "3.1380992"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "3.2",
+          "output_rate_per_million": "11.2",
+          "estimated_input_tokens": "3020533.629486182946520386912",
+          "estimated_billable_output_tokens": "1594236",
+          "estimate": "27.52115081435578542886523812"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 2550,
+            "measured": 2550,
+            "sample_bytes": 2502015,
+            "input_tokens": 884250,
+            "billable_output_tokens": 556176,
+            "listed_price_actual_tokens_cny": "7.4932800"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "3.2",
+          "output_rate_per_million": "11.2",
+          "estimated_input_tokens": "916530.586147565062559576981",
+          "estimated_billable_output_tokens": "392594.8235294117647058823529",
+          "estimate": "7.329959899201619964896528691"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 3200,
+            "measured": 3200,
+            "sample_bytes": 3563964,
+            "input_tokens": 1206047,
+            "billable_output_tokens": 919737,
+            "listed_price_actual_tokens_cny": "12.6448336"
+          },
+          "price_basis": "first_round_h3:base",
+          "input_rate_per_million": "3.2",
+          "output_rate_per_million": "11.2",
+          "estimated_input_tokens": "1239345.603689599558244696074",
+          "estimated_billable_output_tokens": "919737",
+          "estimate": "14.26696033180671858638302744"
+        }
+      },
+      "estimate": "49.11807104536412398014479425",
+      "per_call": "0.004346731950917179113287149934"
+    },
+    "qwen3.8-flash": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 240,
+            "measured": 237,
+            "sample_bytes": 400318,
+            "input_tokens": 104596,
+            "billable_output_tokens": 85084,
+            "listed_price_actual_tokens_cny": "0.18804216"
+          },
+          "price_basis": "stage4_pilot:base",
+          "input_rate_per_million": "0.48",
+          "output_rate_per_million": "1.62",
+          "estimated_input_tokens": "2471695.885091352374861984722",
+          "estimated_billable_output_tokens": "2261726.582278481012658227848",
+          "estimate": "4.850411088134988380440081781"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 8451,
+            "measured": 8448,
+            "sample_bytes": 8857930,
+            "input_tokens": 2547513,
+            "billable_output_tokens": 2749919,
+            "listed_price_actual_tokens_cny": "5.67767502"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "0.48",
+          "output_rate_per_million": "1.62",
+          "estimated_input_tokens": "745840.5099839352986532971021",
+          "estimated_billable_output_tokens": "585920.2414772727272727272727",
+          "estimate": "1.307194235985470761535400791"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 160,
+            "measured": 160,
+            "sample_bytes": 185984,
+            "input_tokens": 51520,
+            "billable_output_tokens": 59562,
+            "listed_price_actual_tokens_cny": "0.12122004"
+          },
+          "price_basis": "stage4_pilot:base",
+          "input_rate_per_million": "0.48",
+          "output_rate_per_million": "1.62",
+          "estimated_input_tokens": "1014522.718513420509291121817",
+          "estimated_billable_output_tokens": "1191240",
+          "estimate": "2.416779704886441844459738472"
+        }
+      },
+      "estimate": "8.574385029006900986435221044",
+      "per_call": "0.0007587951353103452200385151366"
+    },
+    "qwen3.8-max": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 909,
+            "measured": 899,
+            "sample_bytes": 1113378,
+            "input_tokens": 303826,
+            "billable_output_tokens": 458646,
+            "listed_price_actual_tokens_cny": "9.0670968"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "5.4",
+          "output_rate_per_million": "16.2",
+          "estimated_input_tokens": "2581471.75080520721623743239",
+          "estimated_billable_output_tokens": "3214093.214682981090100111235",
+          "estimate": "66.00825753221241262730393692"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 2564,
+            "measured": 2550,
+            "sample_bytes": 2502015,
+            "input_tokens": 727010,
+            "billable_output_tokens": 690749,
+            "listed_price_actual_tokens_cny": "15.1075206"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "5.4",
+          "output_rate_per_million": "16.2",
+          "estimated_input_tokens": "753550.3550298459441689997862",
+          "estimated_billable_output_tokens": "487587.5294117647058823529412",
+          "estimate": "11.96808989363175633380671649"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 3228,
+            "measured": 3197,
+            "sample_bytes": 3558955,
+            "input_tokens": 1013176,
+            "billable_output_tokens": 1124139,
+            "listed_price_actual_tokens_cny": "23.6301894"
+          },
+          "price_basis": "first_round_h3:base",
+          "input_rate_per_million": "5.4",
+          "output_rate_per_million": "16.2",
+          "estimated_input_tokens": "1042614.842858086151693404384",
+          "estimated_billable_output_tokens": "1125193.86925242414763841101",
+          "estimate": "23.85826083332293641088664203"
+        }
+      },
+      "estimate": "101.8346082591671053719972954",
+      "per_call": "0.009011912235324522599291796053"
+    },
+    "deepseek-v4.1-flash": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 240,
+            "measured": 240,
+            "sample_bytes": 409129,
+            "input_tokens": 100124,
+            "billable_output_tokens": 72440,
+            "listed_price_actual_tokens_cny": "0.150333888"
+          },
+          "price_basis": "stage4_pilot:peak",
+          "input_rate_per_million": "0.8",
+          "output_rate_per_million": "3.2",
+          "estimated_input_tokens": "2315064.010695892982408971254",
+          "estimated_billable_output_tokens": "1901550",
+          "estimate": "7.937011208556714385927177003"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 8448,
+            "measured": 8448,
+            "sample_bytes": 8857930,
+            "input_tokens": 2440175,
+            "billable_output_tokens": 1697285,
+            "listed_price_actual_tokens_cny": "3.267839152"
+          },
+          "price_basis": "first_round_main:peak",
+          "input_rate_per_million": "0.8",
+          "output_rate_per_million": "3.2",
+          "estimated_input_tokens": "714414.947617558504074879797",
+          "estimated_billable_output_tokens": "361637.4289772727272727272727",
+          "estimate": "1.728771730821319530532631111"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 160,
+            "measured": 160,
+            "sample_bytes": 185984,
+            "input_tokens": 49836,
+            "billable_output_tokens": 41714,
+            "listed_price_actual_tokens_cny": "0.082662720"
+          },
+          "price_basis": "stage4_pilot:peak",
+          "input_rate_per_million": "0.8",
+          "output_rate_per_million": "3.2",
+          "estimated_input_tokens": "981361.6886613902271163110805",
+          "estimated_billable_output_tokens": "834280",
+          "estimate": "3.454785350929112181693048864"
+        }
+      },
+      "estimate": "13.12056829030714609815285698",
+      "per_call": "0.001161112238080278415765739556"
+    },
+    "deepseek-v4-pro-0813": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 903,
+            "measured": 900,
+            "sample_bytes": 1115397,
+            "input_tokens": 422033,
+            "billable_output_tokens": 384244,
+            "listed_price_actual_tokens_cny": "3.188899125"
+          },
+          "price_basis": "first_round_main:peak",
+          "input_rate_per_million": "4.05",
+          "output_rate_per_million": "12.15",
+          "estimated_input_tokens": "3579332.266129458838422552688",
+          "estimated_billable_output_tokens": "2689708",
+          "estimate": "47.17624787782430829561133839"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 2552,
+            "measured": 2550,
+            "sample_bytes": 2502015,
+            "input_tokens": 1072982,
+            "billable_output_tokens": 802173,
+            "listed_price_actual_tokens_cny": "7.045989525"
+          },
+          "price_basis": "first_round_main:peak",
+          "input_rate_per_million": "4.05",
+          "output_rate_per_million": "12.15",
+          "estimated_input_tokens": "1112152.469760572978179587253",
+          "estimated_billable_output_tokens": "566239.7647058823529411764706",
+          "estimate": "11.38403064370679114986262249"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 3211,
+            "measured": 3200,
+            "sample_bytes": 3563964,
+            "input_tokens": 1443888,
+            "billable_output_tokens": 1626716,
+            "listed_price_actual_tokens_cny": "12.806172900"
+          },
+          "price_basis": "first_round_h3:peak",
+          "input_rate_per_million": "4.05",
+          "output_rate_per_million": "12.15",
+          "estimated_input_tokens": "1483753.323892160526874008828",
+          "estimated_billable_output_tokens": "1626716",
+          "estimate": "25.77380036176325013383973575"
+        }
+      },
+      "estimate": "84.33407888329434957931369663",
+      "per_call": "0.007463192821530473414098557224"
+    },
+    "MiniMax-M3.1-Flash": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 900,
+            "measured": 900,
+            "sample_bytes": 1115397,
+            "input_tokens": 415377,
+            "billable_output_tokens": 166116,
+            "listed_price_actual_tokens_cny": "0.836416353"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "0.97",
+          "output_rate_per_million": "3.88",
+          "estimated_input_tokens": "3522881.619939806185600284024",
+          "estimated_billable_output_tokens": "1162812",
+          "estimate": "7.928905731341612000032275503"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 8450,
+            "measured": 8448,
+            "sample_bytes": 8857930,
+            "input_tokens": 3627014,
+            "billable_output_tokens": 1667182,
+            "listed_price_actual_tokens_cny": "8.005843299"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "0.97",
+          "output_rate_per_million": "3.88",
+          "estimated_input_tokens": "1061888.191141271154773180642",
+          "estimated_billable_output_tokens": "355223.4375",
+          "estimate": "2.408298482907033020129985223"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 3200,
+            "measured": 3200,
+            "sample_bytes": 3563964,
+            "input_tokens": 1418828,
+            "billable_output_tokens": 614908,
+            "listed_price_actual_tokens_cny": "3.051410868"
+          },
+          "price_basis": "first_round_h3:base",
+          "input_rate_per_million": "0.97",
+          "output_rate_per_million": "3.88",
+          "estimated_input_tokens": "1458001.42464738701064320515",
+          "estimated_billable_output_tokens": "614908",
+          "estimate": "3.800104421907965400323908996"
+        }
+      },
+      "estimate": "14.13730863615661042048616973",
+      "per_call": "0.001251089259836868178804085817"
+    },
+    "MiniMax-M4": {
+      "currency": "CNY",
+      "calls": 11300,
+      "by_task": {
+        "D2": {
+          "calls": 6300,
+          "formal_prompt_bytes": 9459868,
+          "billing_sample": {
+            "attempts": 900,
+            "measured": 900,
+            "sample_bytes": 1115397,
+            "input_tokens": 411436,
+            "billable_output_tokens": 194437,
+            "listed_price_actual_tokens_cny": "4.475490336"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "4.65",
+          "output_rate_per_million": "18.6",
+          "estimated_input_tokens": "3489457.341599448447503444962",
+          "estimated_billable_output_tokens": "1361059",
+          "estimate": "41.54167403843743528089101907"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 2550,
+            "measured": 2550,
+            "sample_bytes": 2502015,
+            "input_tokens": 1043752,
+            "billable_output_tokens": 418649,
+            "listed_price_actual_tokens_cny": "9.621285984"
+          },
+          "price_basis": "first_round_main:base",
+          "input_rate_per_million": "4.65",
+          "output_rate_per_million": "18.6",
+          "estimated_input_tokens": "1081855.394235446230338347292",
+          "estimated_billable_output_tokens": "295516.9411764705882352941176",
+          "estimate": "10.5272426890771779122497855"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 3200,
+            "measured": 3200,
+            "sample_bytes": 3563964,
+            "input_tokens": 1404792,
+            "billable_output_tokens": 766599,
+            "listed_price_actual_tokens_cny": "16.994443536"
+          },
+          "price_basis": "first_round_h3:base",
+          "input_rate_per_million": "4.65",
+          "output_rate_per_million": "18.6",
+          "estimated_input_tokens": "1443577.89480701825270962333",
+          "estimated_billable_output_tokens": "766599",
+          "estimate": "20.97137861085263487509974848"
+        }
+      },
+      "estimate": "73.04029533836724806824055305",
+      "per_call": "0.006463742950297986554711553367"
+    },
+    "gemini-3.8-flash": {
+      "currency": "USD",
+      "calls": 12200,
+      "by_task": {
+        "D2": {
+          "calls": 7200,
+          "formal_prompt_bytes": 10575265,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1030592,
+            "billable_output_tokens": 525848
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "0.375",
+          "output_rate_per_million": "1.875",
+          "estimated_input_tokens": "2497889.393231614341502343351",
+          "estimated_billable_output_tokens": "912314.6024096385542168674699",
+          "estimate": "2.647298401979927667220005263"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1030592,
+            "billable_output_tokens": 525848
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "0.375",
+          "output_rate_per_million": "1.875",
+          "estimated_input_tokens": "612553.1085504505068187386451",
+          "estimated_billable_output_tokens": "228078.6506024096385542168675",
+          "estimate": "0.6573548855859370123461836185"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1030592,
+            "billable_output_tokens": 525848
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "0.375",
+          "output_rate_per_million": "1.875",
+          "estimated_input_tokens": "865054.4633872823069872847822",
+          "estimated_billable_output_tokens": "405473.1566265060240963855422",
+          "estimate": "1.084657592444929660300954685"
+        }
+      },
+      "estimate": "4.389310880010794339867143567",
+      "per_call": "0.0003597795803287536344153396366",
+      "starting_2027": {
+        "by_task": {
+          "D2": {
+            "calls": 7200,
+            "formal_prompt_bytes": 10575265,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1030592,
+              "billable_output_tokens": 525848
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "0.75",
+            "output_rate_per_million": "3.75",
+            "estimated_input_tokens": "2497889.393231614341502343351",
+            "estimated_billable_output_tokens": "912314.6024096385542168674699",
+            "estimate": "5.294596803959855334440010525"
+          },
+          "D3": {
+            "calls": 1800,
+            "formal_prompt_bytes": 2593354,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1030592,
+              "billable_output_tokens": 525848
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "0.75",
+            "output_rate_per_million": "3.75",
+            "estimated_input_tokens": "612553.1085504505068187386451",
+            "estimated_billable_output_tokens": "228078.6506024096385542168675",
+            "estimate": "1.314709771171874024692367237"
+          },
+          "E": {
+            "calls": 3200,
+            "formal_prompt_bytes": 3662364,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1030592,
+              "billable_output_tokens": 525848
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "0.75",
+            "output_rate_per_million": "3.75",
+            "estimated_input_tokens": "865054.4633872823069872847822",
+            "estimated_billable_output_tokens": "405473.1566265060240963855422",
+            "estimate": "2.16931518488985932060190937"
+          }
+        },
+        "estimate": "8.778621760021588679734287132"
+      }
+    },
+    "gemini-4-neon": {
+      "currency": "USD",
+      "calls": 12200,
+      "by_task": {
+        "D2": {
+          "calls": 7200,
+          "formal_prompt_bytes": 10575265,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1463058,
+            "billable_output_tokens": 818367
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "1.5",
+          "output_rate_per_million": "7.5",
+          "estimated_input_tokens": "3546075.517646808062986841988",
+          "estimated_billable_output_tokens": "1419817.445783132530120481928",
+          "estimate": "15.96774411984370607038387744"
+        },
+        "D3": {
+          "calls": 1800,
+          "formal_prompt_bytes": 2593354,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1463058,
+            "billable_output_tokens": 818367
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "1.5",
+          "output_rate_per_million": "7.5",
+          "estimated_input_tokens": "869597.9843522994721531024155",
+          "estimated_billable_output_tokens": "354954.3614457831325301204819",
+          "estimate": "3.966554687371822702205557237"
+        },
+        "E": {
+          "calls": 3200,
+          "formal_prompt_bytes": 3662364,
+          "billing_sample": {
+            "attempts": 4150,
+            "measured": 4150,
+            "sample_bytes": 4363197,
+            "input_tokens": 1463058,
+            "billable_output_tokens": 818367
+          },
+          "price_basis": "task_c_v2_batch_2026",
+          "input_rate_per_million": "1.5",
+          "output_rate_per_million": "7.5",
+          "estimated_input_tokens": "1228056.159076016966458310271",
+          "estimated_billable_output_tokens": "631029.9759036144578313253012",
+          "estimate": "6.574809057891133883422405165"
+        }
+      },
+      "estimate": "26.50910786510666265601183984",
+      "per_call": "0.002172877693861201857050150807",
+      "starting_2027": {
+        "by_task": {
+          "D2": {
+            "calls": 7200,
+            "formal_prompt_bytes": 10575265,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1463058,
+              "billable_output_tokens": 818367
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "1.5",
+            "output_rate_per_million": "7.5",
+            "estimated_input_tokens": "3546075.517646808062986841988",
+            "estimated_billable_output_tokens": "1419817.445783132530120481928",
+            "estimate": "15.96774411984370607038387744"
+          },
+          "D3": {
+            "calls": 1800,
+            "formal_prompt_bytes": 2593354,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1463058,
+              "billable_output_tokens": 818367
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "1.5",
+            "output_rate_per_million": "7.5",
+            "estimated_input_tokens": "869597.9843522994721531024155",
+            "estimated_billable_output_tokens": "354954.3614457831325301204819",
+            "estimate": "3.966554687371822702205557237"
+          },
+          "E": {
+            "calls": 3200,
+            "formal_prompt_bytes": 3662364,
+            "billing_sample": {
+              "attempts": 4150,
+              "measured": 4150,
+              "sample_bytes": 4363197,
+              "input_tokens": 1463058,
+              "billable_output_tokens": 818367
+            },
+            "price_basis": "task_c_v2_batch_2027",
+            "input_rate_per_million": "1.5",
+            "output_rate_per_million": "7.5",
+            "estimated_input_tokens": "1228056.159076016966458310271",
+            "estimated_billable_output_tokens": "631029.9759036144578313253012",
+            "estimate": "6.574809057891133883422405165"
+          }
+        },
+        "estimate": "26.50910786510666265601183984"
+      }
+    }
+  },
+  "totals": {
+    "CNY": "352.0673424931662002752485228",
+    "USD_through_2026": "30.89841874511745699587898341",
+    "USD_starting_2027": "35.28772962512825133574612697"
+  },
+  "suggested_caps": {
+    "CNY": "530",
+    "USD": "55"
+  },
+  "batch_available_to_reserved_margin": "1.2",
+  "budget_scenario_headroom": "1.5",
+  "tariff_observation_version": "a42d372ccf0b5dd13ecf71203521f9d2",
+  "pilot_bill": {
+    "start": {
+      "read_at_utc": "2026-12-14T13:49:56.809Z",
+      "checkpoint": "stage4_pilot_start",
+      "quota_per_cny": 500000,
+      "used_quota": 93188004,
+      "available_quota": 176795000,
+      "balance_cny": "353.59"
+    },
+    "end": {
+      "read_at_utc": "2026-12-14T14:38:40.341Z",
+      "checkpoint": "stage4_pilot:pilot_plans/qwen3.8-flash-08.jsonl:after",
+      "quota_per_cny": 500000,
+      "used_quota": 93638631,
+      "available_quota": 176344373,
+      "balance_cny": "352.688746"
+    },
+    "cny_delta": "0.901254",
+    "cny_during_model_batches": {
+      "deepseek-v4.1-flash": "0.210034",
+      "glm-5.3-flash": "0.281318",
+      "qwen3.8-flash": "0.367754"
+    },
+    "cny_between_measured_batches": "0.042148",
+    "ledger_sha256": "1874f150371ccb45e7858e98e5702fb069d92328947e638bc40c7dd81e11431a"
+  },
+  "task_c_basis": {
+    "v2_metered_cost_usd": {
+      "gemini-3.8-flash": "1.372437",
+      "gemini-4-neon": "8.3323395"
+    },
+    "official_earlier_project_snapshot_usd": "0.83",
+    "checkpoint_sha256": "8eb99323c388f4147b757958dac5d37eb86539fb0e7b1a080878fee6aa0ff2ac",
+    "scores_sha256": "109c8fe89615c881749fa73260cbfa9c623119286726b63b8fa87f1c517ea43a"
+  },
+  "historical_journals_and_plans_sha256": {
+    "plans/main.a.jsonl": "1b05b6521f764d96bf7cf3a0cf56eb1c28acf42ea593c0da0c85f08fcea3b90f",
+    "runs/main.a.journal.jsonl": "e87a86dcf356afcd454b82ae8cfd852850f72be485b7c17ccd8f82299b4ffde1",
+    "plans/main.b.jsonl": "60e1312b2a743952c59cddf0253a8996e33ebe482585f19130a8581aa88db48a",
+    "runs/main.b.journal.jsonl": "9ede611cf1afdac3aa5e01b94336be4eca76ff0a245d2f2b47414d50809fe62f",
+    "plans/h3.a.jsonl": "a87ea96f43829815c762c115c80d9732bc19af1e8193e2345bec143a925d804c",
+    "runs/h3.a.journal.jsonl": "084fac4f160b69872f271ddf6b5d06e53bd65825e184f071d1162995cf340eb1",
+    "plans/h3.b.jsonl": "86bb0d68837e7327179f8591def6dbf19d588ec99679e60b7a2977d56a3fb3e8",
+    "runs/h3.b.journal.jsonl": "8c8e1a3c3191c573e92caf336def1da06c45a1c5e20c573a53fa2717104c3c0f"
+  }
+}
