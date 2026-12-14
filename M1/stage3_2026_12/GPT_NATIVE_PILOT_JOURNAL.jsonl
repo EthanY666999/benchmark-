@@ -1,0 +1,71 @@
+{"captured_utc":"2026-12-13 19:14:42 UTC","event":"start","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"},"candidate_sha256":"39830d271c11b76da58bbfb620ed53b15972f692abf1f828becc73c5b4665f59","rules_sha256":"1ce6fb7b6e4ecdcc2dbf4003c73b8121f770941814cbd5ffbabcf34f2d27de89"}
+{"captured_utc":"2026-12-13 19:14:42 UTC","event":"dispatched","index":1,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna01"}
+{"captured_utc":"2026-12-13 19:14:42 UTC","event":"dispatched","index":2,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna02"}
+{"captured_utc":"2026-12-13 19:14:42 UTC","event":"dispatched","index":3,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna03"}
+{"captured_utc":"2026-12-13 19:16:34 UTC","event":"finished","model":"gpt-6-luna","index":1,"agent":"/root/luna01","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:16:34 UTC","event":"finished","model":"gpt-6-luna","index":2,"agent":"/root/luna02","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:16:34 UTC","event":"finished","model":"gpt-6-luna","index":3,"agent":"/root/luna03","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:16:36 UTC","event":"usage","label":"luna 3/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:17:21 UTC","event":"dispatched","index":4,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna04"}
+{"captured_utc":"2026-12-13 19:17:21 UTC","event":"dispatched","index":5,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna05"}
+{"captured_utc":"2026-12-13 19:17:21 UTC","event":"dispatched","index":6,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna06"}
+{"captured_utc":"2026-12-13 19:19:13 UTC","event":"finished","model":"gpt-6-luna","index":4,"agent":"/root/luna04","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:19:13 UTC","event":"finished","model":"gpt-6-luna","index":5,"agent":"/root/luna05","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:19:13 UTC","event":"finished","model":"gpt-6-luna","index":6,"agent":"/root/luna06","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:19:15 UTC","event":"usage","label":"luna 6/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:19:55 UTC","event":"dispatched","index":7,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna07"}
+{"captured_utc":"2026-12-13 19:19:55 UTC","event":"dispatched","index":8,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna08"}
+{"captured_utc":"2026-12-13 19:19:55 UTC","event":"dispatched","index":9,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna09"}
+{"captured_utc":"2026-12-13 19:22:00 UTC","event":"finished","model":"gpt-6-luna","index":7,"agent":"/root/luna07","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:22:00 UTC","event":"finished","model":"gpt-6-luna","index":8,"agent":"/root/luna08","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:22:00 UTC","event":"finished","model":"gpt-6-luna","index":9,"agent":"/root/luna09","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:22:02 UTC","event":"usage","label":"luna 9/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:22:42 UTC","event":"dispatched","index":10,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna10"}
+{"captured_utc":"2026-12-13 19:22:42 UTC","event":"dispatched","index":11,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna11"}
+{"captured_utc":"2026-12-13 19:22:42 UTC","event":"dispatched","index":12,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna12"}
+{"captured_utc":"2026-12-13 19:24:30 UTC","event":"finished","model":"gpt-6-luna","index":10,"agent":"/root/luna10","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:24:30 UTC","event":"finished","model":"gpt-6-luna","index":11,"agent":"/root/luna11","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:24:30 UTC","event":"finished","model":"gpt-6-luna","index":12,"agent":"/root/luna12","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:24:32 UTC","event":"usage","label":"luna 12/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:25:19 UTC","event":"dispatched","index":13,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna13"}
+{"captured_utc":"2026-12-13 19:25:19 UTC","event":"dispatched","index":14,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna14"}
+{"captured_utc":"2026-12-13 19:25:19 UTC","event":"dispatched","index":15,"model":"gpt-6-luna","effort":"medium","agent":"/root/luna15"}
+{"captured_utc":"2026-12-13 19:27:10 UTC","event":"finished","model":"gpt-6-luna","index":13,"agent":"/root/luna13","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:27:10 UTC","event":"finished","model":"gpt-6-luna","index":14,"agent":"/root/luna14","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:27:10 UTC","event":"finished","model":"gpt-6-luna","index":15,"agent":"/root/luna15","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:27:12 UTC","event":"usage","label":"luna 15/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:28:03 UTC","event":"dispatched","index":1,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol01"}
+{"captured_utc":"2026-12-13 19:28:03 UTC","event":"dispatched","index":2,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol02"}
+{"captured_utc":"2026-12-13 19:28:03 UTC","event":"dispatched","index":3,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol03"}
+{"captured_utc":"2026-12-13 19:30:03 UTC","event":"finished","model":"gpt-6.1-sol","index":1,"agent":"/root/sol01","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:30:03 UTC","event":"finished","model":"gpt-6.1-sol","index":2,"agent":"/root/sol02","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:30:03 UTC","event":"finished","model":"gpt-6.1-sol","index":3,"agent":"/root/sol03","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:30:05 UTC","event":"usage","label":"sol 3/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:30:56 UTC","event":"dispatched","index":4,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol04"}
+{"captured_utc":"2026-12-13 19:30:56 UTC","event":"dispatched","index":5,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol05"}
+{"captured_utc":"2026-12-13 19:30:56 UTC","event":"dispatched","index":6,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol06"}
+{"captured_utc":"2026-12-13 19:32:49 UTC","event":"finished","model":"gpt-6.1-sol","index":4,"agent":"/root/sol04","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:32:49 UTC","event":"finished","model":"gpt-6.1-sol","index":5,"agent":"/root/sol05","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:32:49 UTC","event":"finished","model":"gpt-6.1-sol","index":6,"agent":"/root/sol06","status":"completed","text":"{\"verdict\":\"SUPPORTS\"}"}
+{"captured_utc":"2026-12-13 19:32:51 UTC","event":"usage","label":"sol 6/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:33:48 UTC","event":"dispatched","index":7,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol07"}
+{"captured_utc":"2026-12-13 19:33:48 UTC","event":"dispatched","index":8,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol08"}
+{"captured_utc":"2026-12-13 19:33:48 UTC","event":"dispatched","index":9,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol09"}
+{"captured_utc":"2026-12-13 19:35:36 UTC","event":"finished","model":"gpt-6.1-sol","index":7,"agent":"/root/sol07","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:35:36 UTC","event":"finished","model":"gpt-6.1-sol","index":8,"agent":"/root/sol08","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:35:36 UTC","event":"finished","model":"gpt-6.1-sol","index":9,"agent":"/root/sol09","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:35:38 UTC","event":"usage","label":"sol 9/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:36:24 UTC","event":"dispatched","index":10,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol10"}
+{"captured_utc":"2026-12-13 19:36:24 UTC","event":"dispatched","index":11,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol11"}
+{"captured_utc":"2026-12-13 19:36:24 UTC","event":"dispatched","index":12,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol12"}
+{"captured_utc":"2026-12-13 19:38:23 UTC","event":"finished","model":"gpt-6.1-sol","index":10,"agent":"/root/sol10","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:38:23 UTC","event":"finished","model":"gpt-6.1-sol","index":11,"agent":"/root/sol11","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:38:23 UTC","event":"finished","model":"gpt-6.1-sol","index":12,"agent":"/root/sol12","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:38:24 UTC","event":"usage","label":"sol 12/15","usage":{"ordinary":true,"plan":"pro","used":25,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}
+{"captured_utc":"2026-12-13 19:39:10 UTC","event":"dispatched","index":13,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol13"}
+{"captured_utc":"2026-12-13 19:39:10 UTC","event":"dispatched","index":14,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol14"}
+{"captured_utc":"2026-12-13 19:39:10 UTC","event":"dispatched","index":15,"model":"gpt-6.1-sol","effort":"low","agent":"/root/sol15"}
+{"captured_utc":"2026-12-13 19:41:10 UTC","event":"finished","model":"gpt-6.1-sol","index":13,"agent":"/root/sol13","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:41:10 UTC","event":"finished","model":"gpt-6.1-sol","index":14,"agent":"/root/sol14","status":"completed","text":"{\"verdict\":\"REFUTES\"}"}
+{"captured_utc":"2026-12-13 19:41:10 UTC","event":"finished","model":"gpt-6.1-sol","index":15,"agent":"/root/sol15","status":"completed","text":"{\"verdict\":\"NOT_ENOUGH_INFO\"}"}
+{"captured_utc":"2026-12-13 19:41:12 UTC","event":"usage","label":"sol 15/15","usage":{"ordinary":true,"plan":"pro","used":26,"mins":10080,"reset":1797693212,"credits":"1500.0000000000"}}

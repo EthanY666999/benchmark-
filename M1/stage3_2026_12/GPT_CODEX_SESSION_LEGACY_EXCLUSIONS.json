@@ -1,0 +1,803 @@
+{
+  "evidence_use": "old_route_pilot_only_exclude_all_from_confirmatory_analysis",
+  "frozen_tier_sha256": {
+    "full": "f9c2be84a566c319598380e6497cfd967093fb21745840e6f1e083e462c7efc9",
+    "minimum": "7f83fb30b8bad92575da1f91e99390fb4eb17bdbee90f56109add0fe88e55d1f",
+    "standard": "411b4b57c5d376e69f1f5270b737da19f054bc3a28c9417b83f7740835901beb"
+  },
+  "input_unverified_count": 4,
+  "legacy_files_sha256": {
+    "GPT_NATIVE_PILOT_JOURNAL.jsonl": "22ffe453a1647d128b6a1bac868a01d410f93efde710253ecaaa56e7d1f4b9c2",
+    "GPT_NATIVE_STANDARD_JOURNAL.jsonl": "ecb04720a594d69dbc90905f56976b55589695aa42ec75484b1290fc34db8c3b",
+    "native_standard_batches/0001.app-events.jsonl": "b62159af05aa03900bb079098d8c8c324100b2140506138812c25df54d36aae1",
+    "native_standard_batches/0001.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0001.input-unverified.json": "7d4297b566fc9d5b26a98033359743365e6505ac46e629cda02e717885eaa17e",
+    "native_standard_batches/0002.app-events.jsonl": "7b4635d3875a85a3e2781309c780c5ddd1f12e924a5765379a56201428e85c14",
+    "native_standard_batches/0002.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0002.input-unverified.json": "a456ab0d07594ec7ec18233cac69b90d867e927cb88aa69702cfca99ed0bbb0f",
+    "native_standard_batches/0003.app-events.jsonl": "5c946aacf852353790c0486b44a71ea52e208772eb12dffa62a8664f3e702a84",
+    "native_standard_batches/0003.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0003.no-child.json": "27c340a452e2d4915085f7eb31db22f5ed5a94ce3553d34797f72587ef1db5ed",
+    "native_standard_batches/0004.app-events.jsonl": "b8859e40e8c7712d907fc634bab1037d00cb143ebd73bfec26e22b7a5b1ce1af",
+    "native_standard_batches/0004.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0004.completed.json": "8293d974b4a431e5a6e3c4c854117c2694055637e1d62fbb62445453cb731890",
+    "native_standard_batches/0005.app-events.jsonl": "83b9e481f5f670468626674d1e374ab40e84f59cfb2d110d653125ada9efa262",
+    "native_standard_batches/0005.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0005.completed.json": "715f2535f5b73186c8920bd9b695dbad8c54161206b889382c9c4274eb4f59e0",
+    "native_standard_batches/0006.app-events.jsonl": "55e3cf899a7435f058ed0274ae4721f769d2a4c7fc12715611341f256c5ee781",
+    "native_standard_batches/0006.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0006.completed.json": "dbf5918cf8248f4ad8426d2dbda95c565b7c84ad990ddf0102d926a9eb6c8fd8",
+    "native_standard_batches/0007.app-events.jsonl": "7bb16bc5e9f4fc3716d52e8011b0873d1f459715ffaf0582b5e94a5f24e8a219",
+    "native_standard_batches/0007.app-events.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "native_standard_batches/0007.pending.json": "b29f586dc804675a667d31d50129ef7986bd72189fe3ace8c5f702ad79835088",
+    "native_standard_batches/automation-validated.json": "1c40ec9e5077ce170601bebe70bbf5e780b51056ef8c0ccf23d47d075d11dfd2"
+  },
+  "legacy_pilot_terminal_count": 30,
+  "old_standard_terminal": [
+    {
+      "agent": "/root/standard_luna_00001",
+      "finished_utc": "2026-12-13 20:10:48 UTC",
+      "old_status": "completed",
+      "original_child_event": null,
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 2,
+          "request_id": "gpt3-full-00002",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        },
+        "minimum": {
+          "index": 1,
+          "request_id": "gpt3-minimum-00001",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        },
+        "standard": {
+          "index": 1,
+          "request_id": "gpt3-standard-00001",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "h3-00024323",
+      "standard_request": {
+        "index": 1,
+        "request_id": "gpt3-standard-00001",
+        "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+        "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+      }
+    },
+    {
+      "agent": "01a2710a-aab6-7811-971d-7d3108845b72",
+      "finished_utc": "2026-12-13 20:17:36 UTC",
+      "old_status": "input_unverified",
+      "original_child_event": {
+        "line": 48,
+        "path": "native_standard_batches/0001.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 3,
+          "request_id": "gpt3-full-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        },
+        "minimum": {
+          "index": 2,
+          "request_id": "gpt3-minimum-00002",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        },
+        "standard": {
+          "index": 2,
+          "request_id": "gpt3-standard-00002",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "h3-00014182",
+      "standard_request": {
+        "index": 2,
+        "request_id": "gpt3-standard-00002",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+      }
+    },
+    {
+      "agent": "01a27110-06f8-77c0-b674-a5971c8bf3f5",
+      "finished_utc": "2026-12-13 20:23:27 UTC",
+      "old_status": "input_unverified",
+      "original_child_event": {
+        "line": 55,
+        "path": "native_standard_batches/0002.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 4,
+          "request_id": "gpt3-full-00004",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        },
+        "minimum": {
+          "index": 3,
+          "request_id": "gpt3-minimum-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        },
+        "standard": {
+          "index": 3,
+          "request_id": "gpt3-standard-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "h3-00017510",
+      "standard_request": {
+        "index": 3,
+        "request_id": "gpt3-standard-00003",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+      }
+    },
+    {
+      "agent": "/root/standard_luna_00004",
+      "finished_utc": "2026-12-13 20:24:15 UTC",
+      "old_status": "completed",
+      "original_child_event": null,
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 6,
+          "request_id": "gpt3-full-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+        },
+        "standard": {
+          "index": 4,
+          "request_id": "gpt3-standard-00004",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00049399",
+      "standard_request": {
+        "index": 4,
+        "request_id": "gpt3-standard-00004",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+      }
+    },
+    {
+      "agent": "01a27119-cb14-7172-9459-3780b059bd4a",
+      "finished_utc": "2026-12-13T20:33:18.885220+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 56,
+        "path": "native_standard_batches/0004.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 7,
+          "request_id": "gpt3-full-00007",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        },
+        "minimum": {
+          "index": 4,
+          "request_id": "gpt3-minimum-00004",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        },
+        "standard": {
+          "index": 5,
+          "request_id": "gpt3-standard-00005",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "h3-00002235",
+      "standard_request": {
+        "index": 5,
+        "request_id": "gpt3-standard-00005",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+      }
+    },
+    {
+      "agent": "01a2711e-eeeb-7c01-aebf-b547c823b4fa",
+      "finished_utc": "2026-12-13T20:38:25.592443+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 52,
+        "path": "native_standard_batches/0005.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 8,
+          "request_id": "gpt3-full-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+        },
+        "standard": {
+          "index": 6,
+          "request_id": "gpt3-standard-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00032467",
+      "standard_request": {
+        "index": 6,
+        "request_id": "gpt3-standard-00006",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+      }
+    },
+    {
+      "agent": "01a2711e-ef23-7d51-ac70-e0516fe08f99",
+      "finished_utc": "2026-12-13T20:38:25.592443+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 58,
+        "path": "native_standard_batches/0005.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 11,
+          "request_id": "gpt3-full-00011",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+        },
+        "standard": {
+          "index": 7,
+          "request_id": "gpt3-standard-00007",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00011652",
+      "standard_request": {
+        "index": 7,
+        "request_id": "gpt3-standard-00007",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+      }
+    },
+    {
+      "agent": "01a27122-f064-7350-bcf8-a29e231e1392",
+      "finished_utc": "2026-12-13T20:42:48.043288+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 46,
+        "path": "native_standard_batches/0006.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 12,
+          "request_id": "gpt3-full-00012",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        },
+        "minimum": {
+          "index": 5,
+          "request_id": "gpt3-minimum-00005",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        },
+        "standard": {
+          "index": 8,
+          "request_id": "gpt3-standard-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00026709",
+      "standard_request": {
+        "index": 8,
+        "request_id": "gpt3-standard-00008",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+      }
+    },
+    {
+      "agent": "01a27122-f0a6-75a3-b8f4-533c1441879a",
+      "finished_utc": "2026-12-13T20:42:48.043288+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 52,
+        "path": "native_standard_batches/0006.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 13,
+          "request_id": "gpt3-full-00013",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        },
+        "minimum": {
+          "index": 6,
+          "request_id": "gpt3-minimum-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        },
+        "standard": {
+          "index": 9,
+          "request_id": "gpt3-standard-00009",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00031391",
+      "standard_request": {
+        "index": 9,
+        "request_id": "gpt3-standard-00009",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+      }
+    },
+    {
+      "agent": "01a2710a-8b13-7840-a611-53372996b726",
+      "finished_utc": "2026-12-13 20:17:36 UTC",
+      "old_status": "input_unverified",
+      "original_child_event": {
+        "line": 40,
+        "path": "native_standard_batches/0001.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 2,
+          "request_id": "gpt3-full-00002",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        },
+        "minimum": {
+          "index": 1,
+          "request_id": "gpt3-minimum-00001",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        },
+        "standard": {
+          "index": 1,
+          "request_id": "gpt3-standard-00001",
+          "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+          "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "h3-00024323",
+      "standard_request": {
+        "index": 1,
+        "request_id": "gpt3-standard-00001",
+        "system_sha256": "6c43771162d14dcbdce909843f11239f9b287aa2d10ffba2d3c1fbda67114f4f",
+        "user_sha256": "b1980ebfe2dc853bc2cc46ab73a8f55fef86bb40170a3b8be5839aaa9daf2d69"
+      }
+    },
+    {
+      "agent": "01a2710f-ebac-7661-a4aa-7403c70b0266",
+      "finished_utc": "2026-12-13 20:23:27 UTC",
+      "old_status": "input_unverified",
+      "original_child_event": {
+        "line": 44,
+        "path": "native_standard_batches/0002.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 3,
+          "request_id": "gpt3-full-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        },
+        "minimum": {
+          "index": 2,
+          "request_id": "gpt3-minimum-00002",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        },
+        "standard": {
+          "index": 2,
+          "request_id": "gpt3-standard-00002",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "h3-00014182",
+      "standard_request": {
+        "index": 2,
+        "request_id": "gpt3-standard-00002",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "cfdec72ed9e772b263a2faa6d5bc509d9cd9b48741ef0bea684ef146be94f190"
+      }
+    },
+    {
+      "agent": "/root/standard_sol_00003",
+      "finished_utc": "2026-12-13 20:24:15 UTC",
+      "old_status": "completed",
+      "original_child_event": null,
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 4,
+          "request_id": "gpt3-full-00004",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        },
+        "minimum": {
+          "index": 3,
+          "request_id": "gpt3-minimum-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        },
+        "standard": {
+          "index": 3,
+          "request_id": "gpt3-standard-00003",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "h3-00017510",
+      "standard_request": {
+        "index": 3,
+        "request_id": "gpt3-standard-00003",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "ce785af15bfbf96ca5872c426325c05e18e7245e27c165cb73ee6e8fb21b5553"
+      }
+    },
+    {
+      "agent": "/root/standard_sol_00004",
+      "finished_utc": "2026-12-13 20:29:54 UTC",
+      "old_status": "completed",
+      "original_child_event": null,
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 6,
+          "request_id": "gpt3-full-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+        },
+        "standard": {
+          "index": 4,
+          "request_id": "gpt3-standard-00004",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00049399",
+      "standard_request": {
+        "index": 4,
+        "request_id": "gpt3-standard-00004",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "1984eadb1c0440b03ab76e48d6f58aacb0888920c3c37d7e12e8f1eea14e4a3d"
+      }
+    },
+    {
+      "agent": "01a27119-cad5-7fc1-887a-f5f37e33cfcd",
+      "finished_utc": "2026-12-13T20:33:18.885220+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 50,
+        "path": "native_standard_batches/0004.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 7,
+          "request_id": "gpt3-full-00007",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        },
+        "minimum": {
+          "index": 4,
+          "request_id": "gpt3-minimum-00004",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        },
+        "standard": {
+          "index": 5,
+          "request_id": "gpt3-standard-00005",
+          "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+          "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "h3-00002235",
+      "standard_request": {
+        "index": 5,
+        "request_id": "gpt3-standard-00005",
+        "system_sha256": "0d685fbfb4ab3f8988820bf2303cc6d64a10f5a93126876176f7fc224a153875",
+        "user_sha256": "be9fde7d096824b35a11dbdd9829c7a2c3bb0da28fbf77027ce5c7dfdb175cf6"
+      }
+    },
+    {
+      "agent": "01a2711e-ef57-7340-bb00-4afa8383891f",
+      "finished_utc": "2026-12-13T20:38:25.592443+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 64,
+        "path": "native_standard_batches/0005.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 8,
+          "request_id": "gpt3-full-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+        },
+        "standard": {
+          "index": 6,
+          "request_id": "gpt3-standard-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00032467",
+      "standard_request": {
+        "index": 6,
+        "request_id": "gpt3-standard-00006",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "e24be3076829071083630290ae646638ea08454318fa3398909d44856ba6b66f"
+      }
+    },
+    {
+      "agent": "01a2711e-ef8d-7823-bf0f-a4ed4a78db9a",
+      "finished_utc": "2026-12-13T20:38:25.592443+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 70,
+        "path": "native_standard_batches/0005.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 11,
+          "request_id": "gpt3-full-00011",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+        },
+        "standard": {
+          "index": 7,
+          "request_id": "gpt3-standard-00007",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00011652",
+      "standard_request": {
+        "index": 7,
+        "request_id": "gpt3-standard-00007",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "87171e4cf488c6efeb80006296e014a4bd4573cf7ba1cd89dd6d133d131c75f4"
+      }
+    },
+    {
+      "agent": "01a27122-f0e5-7400-bda8-9b3ef2410ed0",
+      "finished_utc": "2026-12-13T20:42:48.043288+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 58,
+        "path": "native_standard_batches/0006.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 12,
+          "request_id": "gpt3-full-00012",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        },
+        "minimum": {
+          "index": 5,
+          "request_id": "gpt3-minimum-00005",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        },
+        "standard": {
+          "index": 8,
+          "request_id": "gpt3-standard-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00026709",
+      "standard_request": {
+        "index": 8,
+        "request_id": "gpt3-standard-00008",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "ea8a2a9edb07026a6845561b5c44811a42dd1016c7e84cc4195fba5324482f21"
+      }
+    },
+    {
+      "agent": "01a27122-f124-7c50-bf28-e1567f15be20",
+      "finished_utc": "2026-12-13T20:42:48.043288+00:00",
+      "old_status": "completed",
+      "original_child_event": {
+        "line": 64,
+        "path": "native_standard_batches/0006.app-events.jsonl"
+      },
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 13,
+          "request_id": "gpt3-full-00013",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        },
+        "minimum": {
+          "index": 6,
+          "request_id": "gpt3-minimum-00006",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        },
+        "standard": {
+          "index": 9,
+          "request_id": "gpt3-standard-00009",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00031391",
+      "standard_request": {
+        "index": 9,
+        "request_id": "gpt3-standard-00009",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "0013f2c5a8d052ae79c7dedde557115448ddef5cd42756b31260d14efbb7153a"
+      }
+    }
+  ],
+  "pending_child_starts_observed": 0,
+  "pending_reservations": [
+    {
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 15,
+          "request_id": "gpt3-full-00015",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        },
+        "minimum": {
+          "index": 7,
+          "request_id": "gpt3-minimum-00007",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        },
+        "standard": {
+          "index": 10,
+          "request_id": "gpt3-standard-00010",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00008095",
+      "standard_request": {
+        "index": 10,
+        "request_id": "gpt3-standard-00010",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+      }
+    },
+    {
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 20,
+          "request_id": "gpt3-full-00020",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        },
+        "minimum": {
+          "index": 8,
+          "request_id": "gpt3-minimum-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        },
+        "standard": {
+          "index": 11,
+          "request_id": "gpt3-standard-00011",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        }
+      },
+      "requested_effort": "medium",
+      "requested_model": "gpt-6-luna",
+      "source_request_id": "main-00033541",
+      "standard_request": {
+        "index": 11,
+        "request_id": "gpt3-standard-00011",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+      }
+    },
+    {
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 15,
+          "request_id": "gpt3-full-00015",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        },
+        "minimum": {
+          "index": 7,
+          "request_id": "gpt3-minimum-00007",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        },
+        "standard": {
+          "index": 10,
+          "request_id": "gpt3-standard-00010",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00008095",
+      "standard_request": {
+        "index": 10,
+        "request_id": "gpt3-standard-00010",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "362d37930f574a3a6d4a0fd0b6079af8b87b6714e1b0344d498069edaec2e0cf"
+      }
+    },
+    {
+      "replay_if_tier_selected": {
+        "full": {
+          "index": 20,
+          "request_id": "gpt3-full-00020",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        },
+        "minimum": {
+          "index": 8,
+          "request_id": "gpt3-minimum-00008",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        },
+        "standard": {
+          "index": 11,
+          "request_id": "gpt3-standard-00011",
+          "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+          "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+        }
+      },
+      "requested_effort": "low",
+      "requested_model": "gpt-6.1-sol",
+      "source_request_id": "main-00033541",
+      "standard_request": {
+        "index": 11,
+        "request_id": "gpt3-standard-00011",
+        "system_sha256": "119fcafda17ffcd6d656ff9a7069379cf2f09c0a68af5ccb5cd194753127b668",
+        "user_sha256": "a0dd93d09235cb155e92c4f2fac76e8fd90e441e69aec6366245a0c535a37245"
+      }
+    }
+  ],
+  "pending_trace": "native_standard_batches/0007.app-events.jsonl",
+  "schema_version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "amendment_sha256": "44326139b90b0e0470b90fd462a7e4ac47b06b91dfa97f391eb4b8bf48f756a7",
+  "audit_policy_sha256": "59d533ab608a8eb274bb23a46b53269c1918bfa5cfd06feece62f6e84c29f735",
+  "code_sha256": {
+    "gpt_codex_live.py": "e2a9b81a0a90b6cecb33e52e4e4a07f6ac9aec504fea7dae68b4935ecfd6fde7",
+    "gpt_codex_native_audit.py": "9409750e5ef67f3eb3f32a7460a2dd21c620c5f13979e584b32781bb73c738ed",
+    "gpt_codex_quota.py": "7fe4a61faaa6fd997f3c37f0ae1a0d8b4197f22eaf7362da79e7a32e8ca1de40",
+    "gpt_codex_session.py": "129de52cd3bd83a6d570026fe899aaf6af23b09f66bc2ceff0a00cb05be9ffbc",
+    "gpt_codex_standard.py": "b37aaf94aabb32dce2a60a45e246ad52296c2c32965e0181507645106adb00bd",
+    "gpt_codex_terra_pipeline.py": "4ebe09d1fd8182e1ea311a5f69bb9ba3b951bdeba97be2b324a82ffee18caddc"
+  },
+  "codex_binary_sha256": "3b6d00deea5fabc50ad34be1872b8e4ead1638d23c68fabb7837edc07f0cf1e0",
+  "frozen_at_beijing": "2026-12-14T05:38:05+08:00",
+  "max_weekly_usage_percent": 90,
+  "models": {
+    "gpt-6-luna": "medium",
+    "gpt-6.1-terra": "low"
+  },
+  "pilot_journal_sha256": "6d8092ed279a09ff1b97cd3d7cef8b51d39e6f00ecf24e8ad8af3e51edbd2b6f",
+  "pilot_qualification_rows_per_model": 1,
+  "pilot_report_sha256": "115f1d43e66d12b26100c4525baa0f8e128f1fba9fa99f63ad2a25d6bc7f8815",
+  "plan_sha256": "411b4b57c5d376e69f1f5270b737da19f054bc3a28c9417b83f7740835901beb",
+  "preflight_sha256": "90327560c4d2727c967f66e11be5abf6338d35c8f96196b1b244cb3b162a2598",
+  "purpose": "configured_native_codex_single_session",
+  "quota_policy_sha256": "46dc96cf70ad57b04db71397e6eefe8e8fe2e19b805d1b9a08bf0a1a31ee405d",
+  "schema_version": 1,
+  "tier": "standard"
+}

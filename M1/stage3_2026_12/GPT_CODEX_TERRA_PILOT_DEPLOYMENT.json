@@ -1,0 +1,28 @@
+{
+  "amendment_sha256": "44326139b90b0e0470b90fd462a7e4ac47b06b91dfa97f391eb4b8bf48f756a7",
+  "code_sha256": {
+    "gpt_codex_live.py": "953c5aadfcd390d3d7f9ecddba2ba746d29b54053e0d681707dc7e5870180ad8",
+    "gpt_codex_quota.py": "b1736b662003be01f066b40177de1be4a20cde7eda4bbadc7ba133cdfcf5aaab",
+    "gpt_codex_session.py": "129de52cd3bd83a6d570026fe899aaf6af23b09f66bc2ceff0a00cb05be9ffbc",
+    "gpt_codex_standard.py": "04d6512dd3fee07bc12ba7f444a2863a8f5796127f7f1879c876ef3cc28d4c7b"
+  },
+  "codex_binary_sha256": "3b6d00deea5fabc50ad34be1872b8e4ead1638d23c68fabb7837edc07f0cf1e0",
+  "frozen_at_beijing": "2026-12-14T05:21:05+08:00",
+  "initial_quota": {
+    "mins": 10080,
+    "ordinary": true,
+    "plan": "pro",
+    "reset": 1797693212,
+    "used": 29
+  },
+  "max_weekly_usage_percent": 80,
+  "models": {
+    "gpt-6-luna": "medium",
+    "gpt-6.1-terra": "low"
+  },
+  "plan_sha256": "39830d271c11b76da58bbfb620ed53b15972f692abf1f828becc73c5b4665f59",
+  "preflight_sha256": "90327560c4d2727c967f66e11be5abf6338d35c8f96196b1b244cb3b162a2598",
+  "purpose": "configured_native_codex_single_session",
+  "schema_version": 1,
+  "tier": "pilot"
+}

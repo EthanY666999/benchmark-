@@ -1,0 +1,116 @@
+{
+  "bootstrap_seed": 541882915,
+  "candidate_models_not_authorized": {
+    "flagship": "gpt-6.1-sol",
+    "light": "gpt-6-luna",
+    "possible_flagship_replacement": "gpt-6.2-sol"
+  },
+  "files": {
+    "GPT_PLAN_CANDIDATES/full.jsonl": "f9c2be84a566c319598380e6497cfd967093fb21745840e6f1e083e462c7efc9",
+    "GPT_PLAN_CANDIDATES/minimum.jsonl": "7f83fb30b8bad92575da1f91e99390fb4eb17bdbee90f56109add0fe88e55d1f",
+    "GPT_PLAN_CANDIDATES/pilot.jsonl": "39830d271c11b76da58bbfb620ed53b15972f692abf1f828becc73c5b4665f59",
+    "GPT_PLAN_CANDIDATES/standard.jsonl": "411b4b57c5d376e69f1f5270b737da19f054bc3a28c9417b83f7740835901beb",
+    "PREREG_GPT.md": "f7e0ea93c42e23e4f280b673d195340919ec8dd42702f1577907bc91c9f8ffb3",
+    "gpt_candidate_plans.py": "be579ff07900c6b91be4ac370f7f4c2ee2497e5ba6059596b01beff98f7372ce"
+  },
+  "frozen_at_utc": "2026-12-13T18:30:03+00:00",
+  "plans": {
+    "full": {
+      "counts_by_variant_and_condition": {
+        "base/CLAIM-ONLY": 850,
+        "base/FULL": 850,
+        "base/NATURAL": 900,
+        "base/OMIT-EI": 200,
+        "base/OMIT-NEI": 650,
+        "loose/FULL": 400,
+        "loose/OMIT-NEI": 400,
+        "paraphrase_a/FULL": 400,
+        "paraphrase_a/OMIT-NEI": 400,
+        "paraphrase_b/FULL": 400,
+        "paraphrase_b/OMIT-NEI": 400,
+        "strict/FULL": 400,
+        "strict/OMIT-NEI": 400
+      },
+      "distinct_claim_clusters": 1743,
+      "distinct_instances": 1750,
+      "path": "GPT_PLAN_CANDIDATES/full.jsonl",
+      "planned_models": 2,
+      "rows_per_model": 6650,
+      "total_rows_at_two_models": 13300
+    },
+    "minimum": {
+      "counts_by_variant_and_condition": {
+        "base/CLAIM-ONLY": 600,
+        "base/FULL": 600,
+        "base/OMIT-EI": 200,
+        "base/OMIT-NEI": 400,
+        "loose/FULL": 400,
+        "loose/OMIT-NEI": 400,
+        "strict/FULL": 400,
+        "strict/OMIT-NEI": 400
+      },
+      "distinct_claim_clusters": 596,
+      "distinct_instances": 600,
+      "path": "GPT_PLAN_CANDIDATES/minimum.jsonl",
+      "planned_models": 2,
+      "rows_per_model": 3400,
+      "total_rows_at_two_models": 6800
+    },
+    "pilot": {
+      "counts_by_variant_and_condition": {
+        "base/CLAIM-ONLY": 5,
+        "base/FULL": 5,
+        "base/OMIT-EI": 2,
+        "base/OMIT-NEI": 3
+      },
+      "distinct_claim_clusters": 5,
+      "distinct_instances": 5,
+      "path": "GPT_PLAN_CANDIDATES/pilot.jsonl",
+      "planned_models": 2,
+      "rows_per_model": 15,
+      "total_rows_at_two_models": 30
+    },
+    "standard": {
+      "counts_by_variant_and_condition": {
+        "base/CLAIM-ONLY": 850,
+        "base/FULL": 850,
+        "base/OMIT-EI": 200,
+        "base/OMIT-NEI": 650,
+        "loose/FULL": 400,
+        "loose/OMIT-NEI": 400,
+        "strict/FULL": 400,
+        "strict/OMIT-NEI": 400
+      },
+      "distinct_claim_clusters": 843,
+      "distinct_instances": 850,
+      "path": "GPT_PLAN_CANDIDATES/standard.jsonl",
+      "planned_models": 2,
+      "rows_per_model": 4150,
+      "total_rows_at_two_models": 8300
+    }
+  },
+  "schema_version": 1,
+  "selection_seed": 541882914,
+  "source_files_m1_relative": {
+    "DATA_MANIFEST.json": "f6b561fe1a95839c87f03976a2f77dbac9efb110b70632855407b9b00742799c",
+    "PREREG.md": "3beb1f3d9bc8ab688ff66e27b2510542a22b6b600d93afc43b57b4ddfbcb841d",
+    "data/materials/ablation_confirm.jsonl": "a4bc2294e295f1ad87a73ee4c3472c64d37771a3852465241eec98216cf137f3",
+    "data/materials/ablation_dev.jsonl": "e64af5cd4b3dbeb5645024f9a38058bee92a7b3a79f1143d56929ec9e4600d8b",
+    "data/materials/natural_dev.jsonl": "ec4933b61e9a7a368220510c42bed62631177ae8a145f618926098ff1411519d",
+    "followup_2026_12_14/H2_RESULTS.md": "f31e768b5ba149deed91f459a2d0a7ee3d4d7868235d304e2110f4b97a6a7589",
+    "m1_design.py": "c1d142a710b7d3fd16f3841c51f4d04377de6aa40b9842d391ae12f552e1f1de",
+    "m1_h2_followup.py": "3846bd958ecdbeb2b453f8f9de903893fdd8c7cb13c558bdecdb421b5903832c",
+    "m1_score.py": "e88797ebe0f765704984af29882fe6e556c85092961767e510b9bc534d77663b",
+    "m1_stats.py": "0f77fad23cc0ffd000c4c240261eeb7678ce18a066d207973fe41d7b84fdf179",
+    "plans/dev.jsonl": "f7210a972e1be4bf7d1b03f9a9de125e56ba6ad9e538340dce080e02f001a750",
+    "plans/h3.jsonl": "ef8d6d67e402ee3f103f654b8adfb83f4512c35587f2a4c6d66d707c617ccc14",
+    "plans/main.jsonl": "30f5bc728c278f999155d2a79444f9f5201804595f0bcbe90deef373619a9490"
+  },
+  "source_freeze_manifest_sha256": "5c8387246d61819639da05c3f1ca147427c54ed622a9472203c02bf37d073231",
+  "source_models": {
+    "dev": "glm-5.3-flash",
+    "h3": "glm-5.4",
+    "main": "glm-5.4"
+  },
+  "status": "offline_candidate_freeze_no_deployment"
+}

@@ -1,0 +1,1340 @@
+{
+  "dispatch_frozen_at_beijing": "2026-12-14T16:28:04+08:00",
+  "execution_routes": {
+    "pilot": {
+      "attempt_count": 2,
+      "attempts": [
+        {
+          "attempt": "7a55aee27196426aaad991c4b310f4be",
+          "development_only": true,
+          "eligible": true,
+          "index": 1,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "7ac95a1bce7878347ccba7824ba8c63115ac11d949ea2434ac70b4104e90b3b0",
+            "receipt.json": "5a04db89b5b146a6efc5ecace62a5648732119db78225d7ff1b0d5e05516d5bb",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "8b3af81689c6197043b2ed30dfe609166597faf99514a8b30b2fbeccbcc78ae5"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_pilot_sessions/00001-gpt-6-luna-7a55aee27196426aaad991c4b310f4be",
+          "reason": null,
+          "request_id": "gpt3-pilot-00001"
+        },
+        {
+          "attempt": "d6ab1d17ed3b4b3c9b03baf1a4290ebd",
+          "development_only": true,
+          "eligible": true,
+          "index": 1,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "b6ff12080cec0135c33e8fb2a382cc92d0743b253e6d0f6ff3ed2f32ca761c05",
+            "receipt.json": "92b0469bec6864fc5a046c8eb2556fcce28e721d2b9d75a686b0ceb5851d4b86",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "6c608dcdc2dccfe0af6d0b6c4ce5f0a6ef904c0a1b3be0bfb7decf3058885b7c"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_pilot_sessions/00001-gpt-6.1-terra-d6ab1d17ed3b4b3c9b03baf1a4290ebd",
+          "reason": null,
+          "request_id": "gpt3-pilot-00001"
+        }
+      ],
+      "eligible_by_model": {
+        "gpt-6-luna": 1,
+        "gpt-6.1-terra": 1
+      },
+      "lines": 6,
+      "path": "GPT_CODEX_TERRA_PILOT_JOURNAL.jsonl",
+      "sha256": "6d8092ed279a09ff1b97cd3d7cef8b51d39e6f00ecf24e8ad8af3e51edbd2b6f",
+      "terminal_attempt_count": 2
+    },
+    "standard": {
+      "attempt_count": 66,
+      "attempts": [
+        {
+          "attempt": "a930db21d7a04284a62e59d43a7d18c6",
+          "development_only": true,
+          "eligible": true,
+          "index": 1,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "c058b4f82c0099cacecf0af1254e2341b8b588627452ae30c9c3e71407cfb92e",
+            "receipt.json": "ef3a6af971488567faaf0974c402df2dfd79ee723a969739c4d031ed2adf5540",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "9ac0ec789ed163618f3adeb6d05f51925d4fdc68e13a2084bc59a99edb057140"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00001-gpt-6-luna-a930db21d7a04284a62e59d43a7d18c6",
+          "reason": null,
+          "request_id": "gpt3-standard-00001"
+        },
+        {
+          "attempt": "799635e2c4f34ebaa7f994890cb96d0d",
+          "development_only": true,
+          "eligible": true,
+          "index": 1,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "46a4ae63d17801f3942e16ea4bf0fff9de955ab20baf215efe8172ceb66a2ee9",
+            "receipt.json": "298a5addfc6ebdf8bc6c6b24b559900400967841a4519fbc698de98263d79359",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "488ee9f61f578c26b9f3fbe96573c53424b7f4ff62a9617ae5e3c2a683b9567e"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00001-gpt-6.1-terra-799635e2c4f34ebaa7f994890cb96d0d",
+          "reason": null,
+          "request_id": "gpt3-standard-00001"
+        },
+        {
+          "attempt": "a08f6f48e4a84202b6261a77634ad281",
+          "development_only": true,
+          "eligible": true,
+          "index": 2,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "47bd3f341669d9a8ece1484e5460523167e9e3b0e393ffc33acc638dc6f4fbd2",
+            "receipt.json": "2363120c722ecc47029018f64b0edc84a9202712a0d54b5d2455d3535032fc2b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "0f10ff576b7a8891edbd38eca322e7da179513b1d20706f2a433f18571cecd9a"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00002-gpt-6-luna-a08f6f48e4a84202b6261a77634ad281",
+          "reason": null,
+          "request_id": "gpt3-standard-00002"
+        },
+        {
+          "attempt": "a4a434388cd547538746cccfb9eb0c10",
+          "development_only": true,
+          "eligible": true,
+          "index": 2,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "4d7f763e4bc8989134d3460d289add0fa79301eb45f154a3e87939ea53c47493",
+            "receipt.json": "6bcb5719f45048cd604f656557d5a292f0e3dadeca33a99cd21ed50b2734ab9d",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "66666a6316b5a387512ddf37462e7e43261529eb912a47ebb549c3159723d404"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00002-gpt-6.1-terra-a4a434388cd547538746cccfb9eb0c10",
+          "reason": null,
+          "request_id": "gpt3-standard-00002"
+        },
+        {
+          "attempt": "435b6d6e38c64daeae192fc34a0d7da1",
+          "development_only": true,
+          "eligible": true,
+          "index": 3,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "0fd7a990fd4b2b8517c6ea996dd0fb1b5bc56968864c7204b951e500c20e1961",
+            "receipt.json": "d0cf5100ef237c779101a64cadd81b149a4c3ef91374722a3a237025863c06e5",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "adf59a4675b0741357cbff2def21d79b646afc4bbec94ac1a5b196d3aef5a664"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00003-gpt-6-luna-435b6d6e38c64daeae192fc34a0d7da1",
+          "reason": null,
+          "request_id": "gpt3-standard-00003"
+        },
+        {
+          "attempt": "6eebbe37ae5746b78f4da674ef261c9a",
+          "development_only": true,
+          "eligible": true,
+          "index": 3,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "56df8f991766fb6b5470ea9857f2498709b74bc76d78a2637c7fa3db312fe492",
+            "receipt.json": "a6a378f16aa1d7d4ea9d9acaa7a99c104a10811f70b10a1282119349106001ed",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "bca3ce8e8ce5846f3e5c7600a5ae8050d8f1dc144a3311f0c5ab08ca69be5120"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00003-gpt-6.1-terra-6eebbe37ae5746b78f4da674ef261c9a",
+          "reason": null,
+          "request_id": "gpt3-standard-00003"
+        },
+        {
+          "attempt": "9a92973baead40d78a325941bc8e3103",
+          "development_only": true,
+          "eligible": true,
+          "index": 4,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "5befb53ff02287cf0b7f40998727b27fa566abaa61f5cd33a5cd990f0ce43f0f",
+            "receipt.json": "2f918b13ec503c50e458bb18ac325e7ca5dcde217cbf9e517d26634506f9d787",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "c570c8bfa7724e797d8752eae7942d4c1d0661d066b769d89fe0536344b3775c"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00004-gpt-6-luna-9a92973baead40d78a325941bc8e3103",
+          "reason": null,
+          "request_id": "gpt3-standard-00004"
+        },
+        {
+          "attempt": "0c5ef799fed446c1845acbebf882bcb2",
+          "development_only": true,
+          "eligible": true,
+          "index": 4,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "307ed4a50d3f6783bd0b5864dd063e7c2cdb8809c45136ede853483575097ab0",
+            "receipt.json": "37b7891676e303e389858b7952cb8b03bfa09e5d62da06f9fed84f96d460e733",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "ff15df5286abc64a0dacb8fb85bf277d251b43038c35ee1a084560a0b7b8a6fb"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00004-gpt-6.1-terra-0c5ef799fed446c1845acbebf882bcb2",
+          "reason": null,
+          "request_id": "gpt3-standard-00004"
+        },
+        {
+          "attempt": "a2ffa836decc4600840032411533f764",
+          "development_only": true,
+          "eligible": true,
+          "index": 5,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "29e797106f478986ccf7aafaad6aeedeab689b110b51ad75c9d508247fe505f4",
+            "receipt.json": "cdb8ebfe2d4bc0758bf0b2b8d93b12f4005f23ebbb2e977f85d2ac6db354c023",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "bae9f3d085ffb70643cdaee556856bcebf04fe2088ad3745ca873dc4d1bf5a6a"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00005-gpt-6-luna-a2ffa836decc4600840032411533f764",
+          "reason": null,
+          "request_id": "gpt3-standard-00005"
+        },
+        {
+          "attempt": "25231769202e4f1e85cdc3eb17cc5548",
+          "development_only": true,
+          "eligible": true,
+          "index": 5,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "d56b03d037a9d9b940c2b484c76ae1d94feef5ec2ed2573b58fd4d1c4243c8e2",
+            "receipt.json": "b3bd7528e9f86dcc75abb120423a866be5bc435faddb231c4805749d3c35384f",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "91a831fd038a89c6f1ad05e9dc6cd13743cce33bbf392b0befc9425adf324afe"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00005-gpt-6.1-terra-25231769202e4f1e85cdc3eb17cc5548",
+          "reason": null,
+          "request_id": "gpt3-standard-00005"
+        },
+        {
+          "attempt": "b129b198ba694ea6b03e49030feb98fb",
+          "development_only": true,
+          "eligible": true,
+          "index": 6,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "1a6555f8aa214b4c7a5bb3cd7f04424430bf7255ab3373195eefb8ae3a8770b3",
+            "receipt.json": "d2c43c6dd446ba061971e7d0b8f22e82a6406173bc6e64a81bca3ea98e006cb9",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "db03488387d1b9360e85e4687e08465976a058b60cf771624c65a254718b25ad"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00006-gpt-6-luna-b129b198ba694ea6b03e49030feb98fb",
+          "reason": null,
+          "request_id": "gpt3-standard-00006"
+        },
+        {
+          "attempt": "ba709492630f4503a0ee7ca61aa45de7",
+          "development_only": true,
+          "eligible": true,
+          "index": 6,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "5131cf12d086d867f04493a19cc6e534143e81ce52698b0ca13827769f21b322",
+            "receipt.json": "1b73d92e37b600aaceaf853fd6939abb882e876eb25d5915a606257c750dfbe8",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1058d5cc171e166970caa141e0a93c4d83b21445eb9ada9faf2ddb9ea02f8a10"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00006-gpt-6.1-terra-ba709492630f4503a0ee7ca61aa45de7",
+          "reason": null,
+          "request_id": "gpt3-standard-00006"
+        },
+        {
+          "attempt": "b268c8983dbc4f3da01d7aa061538840",
+          "development_only": true,
+          "eligible": true,
+          "index": 7,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "5bb35c6050af5ad68740cf72e114b14d1a62240fc042117904e1ddc5f9ac479d",
+            "receipt.json": "7d324514165cbd4896b54def67cb162fb92b6a02df17af921abadd4ce63f555f",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "b837f04ec00ebe8c20a1438ea03c5ea7ccb24ce7719ec8f568466eeddfb516b6"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00007-gpt-6-luna-b268c8983dbc4f3da01d7aa061538840",
+          "reason": null,
+          "request_id": "gpt3-standard-00007"
+        },
+        {
+          "attempt": "cdd4de064ca64bcfb10609fbff30e54c",
+          "development_only": true,
+          "eligible": true,
+          "index": 7,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "12f3cb43bcf2aac6026f894401603db5e1da6421fa3a456fb6329aaee9fdda38",
+            "receipt.json": "d4d410020d975593f5f9090592f0b1848ad22f605503e0dba906cca7bcf0014a",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "260cfebb7038e77c5c2581f4251ddd16ae23aa9d9bd6a29e04c2465fdd5686b8"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00007-gpt-6.1-terra-cdd4de064ca64bcfb10609fbff30e54c",
+          "reason": null,
+          "request_id": "gpt3-standard-00007"
+        },
+        {
+          "attempt": "7b699a796db247faaef2ec40316abdd8",
+          "development_only": true,
+          "eligible": true,
+          "index": 8,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "af5c6239a31f0358372a6c62af22ef153a7092c5b3b3d8a4b8da005cd84aae1b",
+            "receipt.json": "5f9ac0dd571ab7c2b6a29565f34329e491bb7dd9df6d1d1f1a5a96e30d22d098",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1564a2e44d58920fc20219db116a04897109816c7aacedbb23947516cd1e90c0"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00008-gpt-6-luna-7b699a796db247faaef2ec40316abdd8",
+          "reason": null,
+          "request_id": "gpt3-standard-00008"
+        },
+        {
+          "attempt": "111ccd1da39c4b90841abb2efe48f939",
+          "development_only": true,
+          "eligible": true,
+          "index": 8,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "7be5be71258c10229e381b693b11ba31f7bb08dfdb4e89d6f1a788b9445b7a46",
+            "receipt.json": "9855c31038735eb2a77d299e8ceb9add5d84b5d95932d1d0e4ee1d1fdb803c13",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "5f8a88b540ae2c2d1bf91417526e7112b7320882c65a320aaed0af4cf730827b"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00008-gpt-6.1-terra-111ccd1da39c4b90841abb2efe48f939",
+          "reason": null,
+          "request_id": "gpt3-standard-00008"
+        },
+        {
+          "attempt": "e25cba5c150b4bab8b924be539e86f8f",
+          "development_only": true,
+          "eligible": true,
+          "index": 9,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "89c2623668e974196ca9055404749093b75062c213f6f705c18f2e72ca68e505",
+            "receipt.json": "35b6b63b9ea5bebdff514731e490e32b610c852af166dd6ec5049e5a6a051b85",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "c342fcdf9c7219bcaf41e74fa152b38053d510cc237b25b902bb139087475beb"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00009-gpt-6-luna-e25cba5c150b4bab8b924be539e86f8f",
+          "reason": null,
+          "request_id": "gpt3-standard-00009"
+        },
+        {
+          "attempt": "3e897a51ee264e3da30c01a115d908a8",
+          "development_only": true,
+          "eligible": true,
+          "index": 9,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "f5aa62459f3bd21d5ecfbd6279472034019084bffd277f1d7d08e2c5f562346e",
+            "receipt.json": "2f729e91159b6d709901799f2c48682e6c41b0d3377c7a4f74887f09281d5abc",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "2167c5baaf58bb100b18e61874f9c3a44eb384ffe3258097bbc9e6e27a1c1220"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00009-gpt-6.1-terra-3e897a51ee264e3da30c01a115d908a8",
+          "reason": null,
+          "request_id": "gpt3-standard-00009"
+        },
+        {
+          "attempt": "5ab0cfd0c29740318360300bcfe17518",
+          "development_only": true,
+          "eligible": true,
+          "index": 10,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "62be88c51609a3e2d8db62077ab838482737fd1cb749639dad6c04ec573b8d4a",
+            "receipt.json": "c3e5f2cb91baf586fea42640c9320935201f62a6c90b84deafe3c510f39f9106",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "d8f2f20d916a44eb14167e8d4337c3491d7351386ba7f1c537830eb42d0efb3c"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00010-gpt-6-luna-5ab0cfd0c29740318360300bcfe17518",
+          "reason": null,
+          "request_id": "gpt3-standard-00010"
+        },
+        {
+          "attempt": "c76077873b154645a8c596d814f152ab",
+          "development_only": true,
+          "eligible": true,
+          "index": 10,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "cb17b1e16414c0964e2018698c4fe6d8e101e172097fc866749b75c18d80df2f",
+            "receipt.json": "5aaa23369e23d607ce1ad97a7a56a4bb5aba439246a5837cc7344e6a322f36c3",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "dcb26eb96f078877cb4b14e540fc82e5eb08818e7ca54901e711ef894cc883ff"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00010-gpt-6.1-terra-c76077873b154645a8c596d814f152ab",
+          "reason": null,
+          "request_id": "gpt3-standard-00010"
+        },
+        {
+          "attempt": "99b837278bb840af86a2a11beeb7e04b",
+          "development_only": true,
+          "eligible": true,
+          "index": 11,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "ad2a0785f3f0be84e01f10782cedaf3ade773f7b34629035f6f72b69efc43d65",
+            "receipt.json": "e8c81ecaa8cc4ece0184674816cbf907e1585925d6e9ae91856c80402723577c",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "6ebb2c12809d9ce0cd8c196bea7e19fc6c42280f0dfc59caa7bee2812fe08246"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00011-gpt-6-luna-99b837278bb840af86a2a11beeb7e04b",
+          "reason": null,
+          "request_id": "gpt3-standard-00011"
+        },
+        {
+          "attempt": "1e3ed75404c34211abfcb6d3aef21afc",
+          "development_only": true,
+          "eligible": true,
+          "index": 11,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "8562d751e3c58982e80e9e559e71cef4f140ad5af582bff9c7537b60e9c02337",
+            "receipt.json": "543d1b88b3699c093cad9f7ba976d4bcae9099203982b7f24884e67e85220112",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "50e9cee21b58773395d51dc6cc4d61411f55bd6cef90db31345f118831b5401f"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00011-gpt-6.1-terra-1e3ed75404c34211abfcb6d3aef21afc",
+          "reason": null,
+          "request_id": "gpt3-standard-00011"
+        },
+        {
+          "attempt": "8fd516dcf46245c2a95e864148791f59",
+          "development_only": true,
+          "eligible": true,
+          "index": 12,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "6978833f99408b95bb884b9b3ab08c1fa967fe2925abd7d95203cae616b802fd",
+            "receipt.json": "df63e00aebd6515f4e885a871825630a3b8d1972c00fd6659e34669920a97856",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "20bd6a88eedb4e13d47e8659862e5cef9ae0db4374237f9fc2f2db98b1e03dee"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00012-gpt-6-luna-8fd516dcf46245c2a95e864148791f59",
+          "reason": null,
+          "request_id": "gpt3-standard-00012"
+        },
+        {
+          "attempt": "46ad911141f24377b24f53000d11ec76",
+          "development_only": true,
+          "eligible": true,
+          "index": 12,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "e12d1f46da2da7713f581b4b7d56852f8d3da101030f4a5d4409a2abc82ae5e6",
+            "receipt.json": "67042f9522508f8dcb39a97f6f958cf35362f128ba225cf7e49dddfc4603b116",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "e50698feb87d27e340094b465789edc23da9ff532983f75de7739b11b88d6397"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00012-gpt-6.1-terra-46ad911141f24377b24f53000d11ec76",
+          "reason": null,
+          "request_id": "gpt3-standard-00012"
+        },
+        {
+          "attempt": "477ba654851a403b9790ea2b2db63e46",
+          "development_only": true,
+          "eligible": true,
+          "index": 13,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "5a4615f154164924b8175794db1129c665acc72f94d67b083886682722613aad",
+            "receipt.json": "81062b49b8c0cb50bf37f7cd923eeb7018c58a2ee20b049458eb5e4d1009838b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "71fb890d7c805498ad542d723a0752149f1e72c8ec21ced045e07b8bf473b8af"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00013-gpt-6-luna-477ba654851a403b9790ea2b2db63e46",
+          "reason": null,
+          "request_id": "gpt3-standard-00013"
+        },
+        {
+          "attempt": "8120c6d530b04dd7b9d6d1c0af4efd98",
+          "development_only": true,
+          "eligible": true,
+          "index": 13,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "af7a2b636f56c217787cce9cb97d8e97179d74057e63a6046a9fe730b75139b8",
+            "receipt.json": "8cd84750ab8e4296863325226cf3e32652c96ffe7de6d37170770c94831eebb2",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "b1bd59b9719adcbe1b3d80290881fcd228a8fa11277126284d8badf5ca152833"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00013-gpt-6.1-terra-8120c6d530b04dd7b9d6d1c0af4efd98",
+          "reason": null,
+          "request_id": "gpt3-standard-00013"
+        },
+        {
+          "attempt": "1ed2cb5e298449539f5d84a4bea5d3f3",
+          "development_only": true,
+          "eligible": true,
+          "index": 14,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "5643f98bc3781159ed8489b168c4e8adb7ff7c83f2fdd78d98fc2d3a37d3b9b4",
+            "receipt.json": "d52e5a289511cd84727393b560e83dc8b5e74c464be0961af8ffbf496e14911d",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "b045ff0c7409fbe69ee80c26eea6396d124b96d38395adea2d1c7cb2167bd4ec"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00014-gpt-6-luna-1ed2cb5e298449539f5d84a4bea5d3f3",
+          "reason": null,
+          "request_id": "gpt3-standard-00014"
+        },
+        {
+          "attempt": "8798bba43034439cb3736fbe5741f610",
+          "development_only": true,
+          "eligible": true,
+          "index": 14,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "2c8de26e42b37b187bb4294557643ee79ec58166454bb679988eab1913290712",
+            "receipt.json": "47c157f50a50d553c8958dba6a1be1f6619989fe849ac8f15d2bf14ed18b435e",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "206162fe09638f63a6edbdfb87879042a8935d62a8ed2392d342a9b277f7fcac"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00014-gpt-6.1-terra-8798bba43034439cb3736fbe5741f610",
+          "reason": null,
+          "request_id": "gpt3-standard-00014"
+        },
+        {
+          "attempt": "490cb78093354ad8b02ba6156bb35112",
+          "development_only": true,
+          "eligible": true,
+          "index": 15,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "e6220293a7bc2cd5c313c953d951193715c79765bbc6f7fcb06cad7928018dcf",
+            "receipt.json": "b5b99ed974aa339da35373dff77a32036f9ccfdc6dafd513495a424b241367a2",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "bee7e802b9cb4ffd947cf156f197630b8842362252c3f522b469e301bbed7c42"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00015-gpt-6-luna-490cb78093354ad8b02ba6156bb35112",
+          "reason": null,
+          "request_id": "gpt3-standard-00015"
+        },
+        {
+          "attempt": "811162705dc3434597c1f1f48b46358f",
+          "development_only": true,
+          "eligible": true,
+          "index": 15,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "b9523b97fe7dad7bd236af4dc48b2d913df839affbacf99a9bbee0dd23322b72",
+            "receipt.json": "4ab910ff6ab4d9f56f2f117e8ea799e1768d80f8129e3d9bbf17d6d86ec733a6",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "4f8b002919a2c24ef0a88921d681d91d63b798b8446c392eb4f7ecb99efc8943"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00015-gpt-6.1-terra-811162705dc3434597c1f1f48b46358f",
+          "reason": null,
+          "request_id": "gpt3-standard-00015"
+        },
+        {
+          "attempt": "81f0c70aff9c48e29d1efaae961919af",
+          "development_only": true,
+          "eligible": true,
+          "index": 16,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "819ae705030be370990a12665e068d4a75a19746d0a49a197834e564568f5bd8",
+            "receipt.json": "3c767fde6473721565aea091638406d866fef802e553be4c774051033fdc7dcf",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "fbe84f48e6fadc9de71f3dcea9e67dc6fbc6fc434f4b933ec337f1b773e5438e"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00016-gpt-6-luna-81f0c70aff9c48e29d1efaae961919af",
+          "reason": null,
+          "request_id": "gpt3-standard-00016"
+        },
+        {
+          "attempt": "d3e38e7d862e4f51aaf1c556a66ade70",
+          "development_only": true,
+          "eligible": true,
+          "index": 16,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "da1941831fc25235dd499861d77d1b1cdb642d49d409aa1ef87f66c38013c179",
+            "receipt.json": "5f2b9f2a912953163609c28dde9479105d99d4cc6935e19cd82928c49d50757b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "c7a8b3fff439e1e7a5b6fd543d32d2aa74b20d765b60b04b103ce1a5fc16fc8e"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00016-gpt-6.1-terra-d3e38e7d862e4f51aaf1c556a66ade70",
+          "reason": null,
+          "request_id": "gpt3-standard-00016"
+        },
+        {
+          "attempt": "5262c946555d441f8599a1abf5ef24d3",
+          "development_only": true,
+          "eligible": true,
+          "index": 17,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "ddd6032155010da60b72c10f40cb2cda6c39aff00b8214b8257e8ab756c67b3f",
+            "receipt.json": "6f622530c3129fcd319c235f30c46c19a24ee35f53ee883fb1ee47898590c8e5",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "00876cf705955ba809512ce7d05dbd1ac8aef470a5cad0d9130f1bfacbd5f29f"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00017-gpt-6-luna-5262c946555d441f8599a1abf5ef24d3",
+          "reason": null,
+          "request_id": "gpt3-standard-00017"
+        },
+        {
+          "attempt": "76463c5c8541467ebd10545f9dc88615",
+          "development_only": true,
+          "eligible": true,
+          "index": 17,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "4a5960b628dd0467f7f740bed9bd272006a1ce4580bcbb04724e1a9f890764eb",
+            "receipt.json": "43bcf42399e08da9c582cf56e4836f4cb2b3273eee82f073c77080fe9306ca5c",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "6fc4ff60abb2cbc08f1ccf3d02b47531a46f162fc171c357485dc5dab6879bc7"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00017-gpt-6.1-terra-76463c5c8541467ebd10545f9dc88615",
+          "reason": null,
+          "request_id": "gpt3-standard-00017"
+        },
+        {
+          "attempt": "a8a96639667b4573b764f7a57b02c19f",
+          "development_only": true,
+          "eligible": true,
+          "index": 18,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "111d590250a50179e9fd9d51f05d996f3b6844d2f57d0528340167a30c0a1fa2",
+            "receipt.json": "bf7e33f27943cf24c652a44c0c9c9fc7d898cab55bcf5ea0e4d226c15cbc2e40",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "13910364598c70bc826f11514b57406015a1cef463b49bed2f9fea212b2a70c4"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00018-gpt-6-luna-a8a96639667b4573b764f7a57b02c19f",
+          "reason": null,
+          "request_id": "gpt3-standard-00018"
+        },
+        {
+          "attempt": "791619c45c5543849b349be1e83142e2",
+          "development_only": true,
+          "eligible": true,
+          "index": 18,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "2ead1996963c8dac6cb720d87bedb7c2bff063863d67539c52274a3618280b0b",
+            "receipt.json": "7d3750f506268bbeaccee5d735504771d7af2d16207639ebc3b71b85288727e7",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "71233f47dbc45a9ec2ef83ba3c9d2885f9e54089c7456d994b23c67f8afad2ea"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00018-gpt-6.1-terra-791619c45c5543849b349be1e83142e2",
+          "reason": null,
+          "request_id": "gpt3-standard-00018"
+        },
+        {
+          "attempt": "0031c272ee1c433abacb2c60bc581bd4",
+          "development_only": true,
+          "eligible": true,
+          "index": 19,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "631fe2bea7fc0e01c21036ea080e7cd9e02d62d9c2485a83975f0c1bf35ad73c",
+            "receipt.json": "78085f98b492df4a97d7ba9d524759801fa6560fa62a36ba8f35ec77683a5b80",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "41fa61e51d5b36f8a994c8d02e76dd77e12f63301f39f248b1a0f2db517fbf31"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00019-gpt-6-luna-0031c272ee1c433abacb2c60bc581bd4",
+          "reason": null,
+          "request_id": "gpt3-standard-00019"
+        },
+        {
+          "attempt": "c608438091a6455aa38ea8fc0881130a",
+          "development_only": true,
+          "eligible": true,
+          "index": 19,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "d556ebe1e4f7ff3b5d5ca0947830c3f760c4674e69bcf1eb6a1fe5c9484c7c91",
+            "receipt.json": "4f4d8a369b3d1c40000579912d65e49812a444338b3ed136711e70dbdb156126",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "9ba7834d766834fda628b0e4e94839d23bf3c5137c80d568dfb0d9ec04550876"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00019-gpt-6.1-terra-c608438091a6455aa38ea8fc0881130a",
+          "reason": null,
+          "request_id": "gpt3-standard-00019"
+        },
+        {
+          "attempt": "6c67fa4d8dd94da5a098124c6d527f70",
+          "development_only": true,
+          "eligible": true,
+          "index": 20,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "8adaad5d9a3f47a6228a7f64f03759791b8edbd03b1cc3089ed051c96aa03ce5",
+            "receipt.json": "8c2744c985ad2f424d0c8cbc432ae6b8d1ae718f3c244a23503c8849528e362f",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "6210b16d7420d8d525e2eaf9012cf076bcd8de24a914cfb02462f46e2576bf64"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00020-gpt-6-luna-6c67fa4d8dd94da5a098124c6d527f70",
+          "reason": null,
+          "request_id": "gpt3-standard-00020"
+        },
+        {
+          "attempt": "6c2bb29ab55d4dce80057115a3517201",
+          "development_only": true,
+          "eligible": false,
+          "index": 20,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 0,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "c78e120e89e6840fea6f00fe46cb35766cbeff0cee7944935b6fb6150a813afb",
+            "receipt.json": "ebf1c12ae1919ef3205f75c0faaa30477ccf83ec309c21b63cfa3c05a98fe558",
+            "stderr.log": "a90f6d100a371d2011515b1907d6d7e3590411fdcb17f92962b56057419ede24",
+            "stdout.jsonl": "2cb0cc7d2a6e2b16f40778e21f34f8dc65b893b72ca9eda9b440552aee1927da"
+          },
+          "original_turn_requests": 0,
+          "raw_directory": "codex_terra_standard_sessions/00020-gpt-6.1-terra-6c2bb29ab55d4dce80057115a3517201",
+          "reason": "App Server emitted diagnostics before the turn; review stderr.log",
+          "request_id": "gpt3-standard-00020"
+        },
+        {
+          "attempt": "b1c5c82bb8d64411a8fff12e35d89af0",
+          "development_only": true,
+          "eligible": true,
+          "index": 20,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "61467d382dae5174af9f80035fe854fda59a00d424a06f01b87fd9be1ffe78a8",
+            "receipt.json": "6b6dfc0edd053168108eb4aac1514b4677995076c2aeb0b1f4fcaf32095c6df5",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "86693fbfd66815c3d90b506d13d7c73b0155b5c9f5d503f37272f2928ca54166"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00020-gpt-6.1-terra-b1c5c82bb8d64411a8fff12e35d89af0",
+          "reason": null,
+          "request_id": "gpt3-standard-00020"
+        },
+        {
+          "attempt": "06b7d75412d5458eb3240c46389c5dbb",
+          "development_only": true,
+          "eligible": true,
+          "index": 21,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "31e9a677835d1a6f9c5f8a1fb40976f2e1f25ad2a4d22d0e76010592cc5f462b",
+            "receipt.json": "5468ae91e266b8147c786503256b2a4e169f9f04ca63fd4d089088f5687a6ef3",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "26c6384af68d27c30cf99a04ed568081d8c4a84b20b779ad5494837520d163d8"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00021-gpt-6-luna-06b7d75412d5458eb3240c46389c5dbb",
+          "reason": null,
+          "request_id": "gpt3-standard-00021"
+        },
+        {
+          "attempt": "e05342661d794855a58f990226ed4c6f",
+          "development_only": true,
+          "eligible": true,
+          "index": 21,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "01d9be9dcb4d5031677961e96f0a4c4f8ee3ee88b248e4ca82933135a0aa773a",
+            "receipt.json": "7c10b3f64623b5e057767b2988aa2f9821456b2d2c6065e2aeb21549add6c3fd",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "9f9549e4a0640edcbcc8162c15312cc5a11725fbe902eb45ce330f232adaeab5"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00021-gpt-6.1-terra-e05342661d794855a58f990226ed4c6f",
+          "reason": null,
+          "request_id": "gpt3-standard-00021"
+        },
+        {
+          "attempt": "ae7225b5c21c4a7fae155ba140c7d280",
+          "development_only": true,
+          "eligible": true,
+          "index": 22,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "4d079275b2f1dac485a7d3a76827482ebc2fd346b4905a03982d0a4cf33bf819",
+            "receipt.json": "c7d21d31d98c9a8c9a7cad63ac3bec8004adf0787310c9b304fca4f85faab921",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1893e81c87d728d23fc4dc7b19c213a0cbca67e7c1ccff19695cb54fe1789d47"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00022-gpt-6-luna-ae7225b5c21c4a7fae155ba140c7d280",
+          "reason": null,
+          "request_id": "gpt3-standard-00022"
+        },
+        {
+          "attempt": "783acd4c041a4f8698be0bd79cadfa0a",
+          "development_only": true,
+          "eligible": true,
+          "index": 22,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "490ee3ec32ccaf0d7f46c2b80700fc993da2f21ea3afa7f4a147b1ad289eafce",
+            "receipt.json": "13752785c6b2dceb561eaa90bda27c4d1df3d05382ae6918d627279005654f52",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "ccbc19efcd26248d5bb27bd3d011be5191b634c1076cc1a6036e35707f9c9d43"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00022-gpt-6.1-terra-783acd4c041a4f8698be0bd79cadfa0a",
+          "reason": null,
+          "request_id": "gpt3-standard-00022"
+        },
+        {
+          "attempt": "7e6c8db3943d4cd3b20fd76a328f85e1",
+          "development_only": true,
+          "eligible": true,
+          "index": 23,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "0bdfc2102ba6185e7ec375818aa5875adc76a935fcd487410fa352c2e94ab4df",
+            "receipt.json": "cacceb2b0e39b400c41aa68354435009a504c7322ab327ce45ae18ff82b3bdb7",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "d79c4e37e7546482a6707d91801b994326843b6b4bdd0b0f0c6f33b7e579b506"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00023-gpt-6-luna-7e6c8db3943d4cd3b20fd76a328f85e1",
+          "reason": null,
+          "request_id": "gpt3-standard-00023"
+        },
+        {
+          "attempt": "90e66b6018764142b1887f1cc3ca4e14",
+          "development_only": true,
+          "eligible": true,
+          "index": 23,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "ff5e20b0076570abbb9def5ded6890c144fc60246558c10b3bf4c37b5d5cb064",
+            "receipt.json": "fab6a1ea7273948b0e6b27308d183d56ffddccd7632ac70b7a9bb99d0f1d516d",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "5e4c3cda5a7a7980ed79852e3fdb07b6f3ba8c40d4fccc389bb48db345e1fa79"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00023-gpt-6.1-terra-90e66b6018764142b1887f1cc3ca4e14",
+          "reason": null,
+          "request_id": "gpt3-standard-00023"
+        },
+        {
+          "attempt": "07c422c330084cd7a691259a8cbac44d",
+          "development_only": true,
+          "eligible": true,
+          "index": 24,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "d36a2b8a706930b688b236a94d9a0b1d583a9c7b60ef3b12fb8eee2f3f5acfad",
+            "receipt.json": "b79e678f25616e2c874134b146294f2df182bca92ba06da0122779a33bd6a631",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "c7246e258f55fc5769372dd3f38cf55ae9920490028de1ca445ca201afb08468"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00024-gpt-6-luna-07c422c330084cd7a691259a8cbac44d",
+          "reason": null,
+          "request_id": "gpt3-standard-00024"
+        },
+        {
+          "attempt": "7167fae2603040edb1d42f615b1065cd",
+          "development_only": true,
+          "eligible": true,
+          "index": 24,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "921048bab2f3899895342e7290c41be4126d0d1d0a60f3c2a557213a510fa0c7",
+            "receipt.json": "75bd5b1978197648c37008d4cfaf087221cefcde02472e72b9164d10c4b0bb0e",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "96f40e755e5a2c652e4773c2b61e4f32a333fb9e7e5b6e4c885e00bb5dfdd84b"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00024-gpt-6.1-terra-7167fae2603040edb1d42f615b1065cd",
+          "reason": null,
+          "request_id": "gpt3-standard-00024"
+        },
+        {
+          "attempt": "38aa672f255a4931892f03066c1a75b3",
+          "development_only": true,
+          "eligible": false,
+          "index": 25,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 0,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "b2c8c59f899013e46bd1c8dff15e112abdf3a3e0ebda40b93274c06b1f7c33a6",
+            "receipt.json": "9b11eb7ee8f075b9b6e843153643be90ec33416fda686012f9b1dda97b6c1527",
+            "stderr.log": "c12f5d66e7404a38ff5f77004bd7d854ee8bbecd3e07efe7af2ddbe2acf63df6",
+            "stdout.jsonl": "ef790ed2ec170cce14e89cc9aca4f766e2d36560bb915231e7623cc68b3ed8f9"
+          },
+          "original_turn_requests": 0,
+          "raw_directory": "codex_terra_standard_sessions/00025-gpt-6-luna-38aa672f255a4931892f03066c1a75b3",
+          "reason": "App Server emitted diagnostics before the turn; review stderr.log",
+          "request_id": "gpt3-standard-00025"
+        },
+        {
+          "attempt": "1e2824a2e0de479f808490afe6f24b31",
+          "development_only": true,
+          "eligible": false,
+          "index": 25,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 0,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "7e67dbb512d249f5536258870497c2f3315040577f6e59b7d5f0683326431372",
+            "receipt.json": "502880b50598302068ae389f458915a2e43c96dc583a79901fae2bdf060690ea",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "ca22725802b24ebce72aa6c445accab040c4db0964ddf79f3307d0a19f9e8650"
+          },
+          "original_turn_requests": 0,
+          "raw_directory": "codex_terra_standard_sessions/00025-gpt-6-luna-1e2824a2e0de479f808490afe6f24b31",
+          "reason": "Weekly Codex meter read failed: App Server rejected account/rateLimits/read (code -32603)",
+          "request_id": "gpt3-standard-00025"
+        },
+        {
+          "attempt": "61c0a49c8d184c8f8f3f0e4019d0d39d",
+          "development_only": true,
+          "eligible": false,
+          "index": 25,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 0,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "85a0d91fff6d3620bc5558cc8c62fc7825300dcb2b5a5593dc34836a96087f4e",
+            "receipt.json": "8f6d4fd59beda7c5dfade0bbb5ce60b03dc755d5c3098da25da07c9821371094",
+            "stderr.log": "73dd1e32b51f7a2b17b1b433791d7ab193e6d583fed5ca46528a78074d612f8e",
+            "stdout.jsonl": "e08f007a829e26a9847af438127583626a8da1a6ae52fa03576e019f3af14191"
+          },
+          "original_turn_requests": 0,
+          "raw_directory": "codex_terra_standard_sessions/00025-gpt-6-luna-61c0a49c8d184c8f8f3f0e4019d0d39d",
+          "reason": "App Server emitted diagnostics before the turn; review stderr.log",
+          "request_id": "gpt3-standard-00025"
+        },
+        {
+          "attempt": "97b49781bcbc4dfbb5016ce87f7806ad",
+          "development_only": true,
+          "eligible": true,
+          "index": 25,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "8cc7e52323ab9aad88cefb85832ca371d6b88f6861bd012508d0bf828cc35f75",
+            "receipt.json": "51c30f9e52f7c76188ddab0611864342cb5bdbc7efe92e105cfe05227b071d65",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1adf440ca1d592fe17924a8fcad526e40284fe72a5217ee51f0ffb7f33dfcd81"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00025-gpt-6-luna-97b49781bcbc4dfbb5016ce87f7806ad",
+          "reason": null,
+          "request_id": "gpt3-standard-00025"
+        },
+        {
+          "attempt": "e85eb93e88444412aab4f818246f92ff",
+          "development_only": true,
+          "eligible": true,
+          "index": 25,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "edca494a362a428cef9393347270375467ea2d44d588f9c503c220326b64efa9",
+            "receipt.json": "d4943e9c7aec0f3b23bb169837d147cc11dd94ef151f9c6412d0b3e256d3af2b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "86ee0ddf1015daaf37fd63fc725dfff1d7a4e625f2d7d5f16a8916d822294953"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00025-gpt-6.1-terra-e85eb93e88444412aab4f818246f92ff",
+          "reason": null,
+          "request_id": "gpt3-standard-00025"
+        },
+        {
+          "attempt": "70129ef134f24d98b96b430b71ead622",
+          "development_only": true,
+          "eligible": true,
+          "index": 26,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "8a8a9488965fa102e5cf0b90dcbc10b949311841f7fd94aca26dc2f051f44c88",
+            "receipt.json": "bf553f6690fc813f4fe141d599c9e3943b2a23d59cf7e1aa802a53c26b9f1405",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1ccdf02caf8a58cfb0ac55c37db2fa28511116e27013e611a73d06353b9199f2"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00026-gpt-6-luna-70129ef134f24d98b96b430b71ead622",
+          "reason": null,
+          "request_id": "gpt3-standard-00026"
+        },
+        {
+          "attempt": "ed20ff1d97f24a5db8cbd485d56ec6dd",
+          "development_only": true,
+          "eligible": true,
+          "index": 26,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "da32384ce7d5074f8c3ee1bc33eaa7dbc7b5d45d6b3a6d471acb622366b938be",
+            "receipt.json": "88628fccb122a1959fbbf857aab322072332b7e9e5b2151915e1a862114bb06a",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "3fc3c6840b9d24c930c0216eebffc5a081be4e26cdcf7da1411085c69ee5640a"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00026-gpt-6.1-terra-ed20ff1d97f24a5db8cbd485d56ec6dd",
+          "reason": null,
+          "request_id": "gpt3-standard-00026"
+        },
+        {
+          "attempt": "2a85878369934fc3ad9dbc5386dcc426",
+          "development_only": true,
+          "eligible": true,
+          "index": 27,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "cfe809723646a1a5f3d592a01981178b56e4ce323fa0a896b2c0864f5aceb586",
+            "receipt.json": "2ea72d776292fd5b3c11995e6fc8ed8a6457806bc48734923e781ca5d2d9800b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "17fe03a44310389b1e1ef5552c29a3a9d6ee9e8c5073c3d730950296fc886f0e"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00027-gpt-6-luna-2a85878369934fc3ad9dbc5386dcc426",
+          "reason": null,
+          "request_id": "gpt3-standard-00027"
+        },
+        {
+          "attempt": "64fd018059314e789ab9ec46d59ca0b8",
+          "development_only": true,
+          "eligible": true,
+          "index": 27,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "f80e830b4600d3cf1bd5b39663004f0c0e117340dd82aeccd3f06c94f634be25",
+            "receipt.json": "ac51a17c7e05b861ef09d0a7b0838ad162714754b4bcf18301890123f99ce1e4",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "924dc3418b01cacac4fa3d725b1dd162a646f120e66fa3e32bdf16430b18e764"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00027-gpt-6.1-terra-64fd018059314e789ab9ec46d59ca0b8",
+          "reason": null,
+          "request_id": "gpt3-standard-00027"
+        },
+        {
+          "attempt": "63294a5658394a20a6aaef8b1e387f3b",
+          "development_only": true,
+          "eligible": true,
+          "index": 28,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "3af0de711dd1378eb41340ac843e6ccd4bf6b138d2d2a966ecc3c92d66640b34",
+            "receipt.json": "2561325651d6d58deba9dc0010ba4fcc941b28f3dcedc4a6d6fccff809ad6650",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "1c44bdb8582dba696e4c144cf466be5ea668ae88f65c7db331d2505023f01886"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00028-gpt-6-luna-63294a5658394a20a6aaef8b1e387f3b",
+          "reason": null,
+          "request_id": "gpt3-standard-00028"
+        },
+        {
+          "attempt": "f91c8934312642fbaa0e465e748fa8bb",
+          "development_only": true,
+          "eligible": false,
+          "index": 28,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 0,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "43da17bbd24a9c48c2b575597f3b5356b663ba22d603c5e06be7e622531faeaf",
+            "receipt.json": "a1b1885d96086fe2d67014681675be9a5de18706e6e7b3b9ada70a72d19840bd",
+            "stderr.log": "b42c9683e541a4752e82b4dca0955c07171b8f0b3693d411e902e49ea655d8cf",
+            "stdout.jsonl": "81e7ae2e83971cc63fad05326e11be3762d63bb9e2b42aad00e6367dcc045079"
+          },
+          "original_turn_requests": 0,
+          "raw_directory": "codex_terra_standard_sessions/00028-gpt-6.1-terra-f91c8934312642fbaa0e465e748fa8bb",
+          "reason": "Weekly Codex meter read failed: App Server rejected account/rateLimits/read (code -32603)",
+          "request_id": "gpt3-standard-00028"
+        },
+        {
+          "attempt": "3e31431afbe142d7bae417cb88c95bf8",
+          "development_only": true,
+          "eligible": true,
+          "index": 28,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "d517b1af8e708059876257000bd6b5bdb7b00d2e736db7d015adf8d35d69bc47",
+            "receipt.json": "4b823087160c22a4fa83518323060dd07045b250a17b743b711db95eb99da9ff",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "3f2b8006856cbf0690b1b06395b0ea6a58d8ac7a211668fb5cda77fc404f7758"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00028-gpt-6.1-terra-3e31431afbe142d7bae417cb88c95bf8",
+          "reason": null,
+          "request_id": "gpt3-standard-00028"
+        },
+        {
+          "attempt": "6efd62a9c128415c90a5bf89e7aafd15",
+          "development_only": true,
+          "eligible": true,
+          "index": 29,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "9e3e5925e85d1ba88e165361cb1a1564ccf9dc8ad524cd18ef76af6cf14c6402",
+            "receipt.json": "bd2d3c54b43455c809d19e91209e935ab329aa8c71776900dca942bd8aeb1121",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "58a4f31befa1b0482900a8f56db59aebd55fe41acecc362d177be9706820e913"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00029-gpt-6-luna-6efd62a9c128415c90a5bf89e7aafd15",
+          "reason": null,
+          "request_id": "gpt3-standard-00029"
+        },
+        {
+          "attempt": "a8f78afe172f484dbd0da337617af2a1",
+          "development_only": true,
+          "eligible": true,
+          "index": 29,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "fb20cc994ba5ec23d2b2d90de88b58a9f8efc72677fd19ad10d5104c317a1ce5",
+            "receipt.json": "59d045a6413b1cd24a6d43b63ed9cada1d32567e9366c227ccff9cf339f8430b",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "9289e914e8ac26171d4c55ac9b151dde19b8aa258ffb93e0db19e02738b83f22"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00029-gpt-6.1-terra-a8f78afe172f484dbd0da337617af2a1",
+          "reason": null,
+          "request_id": "gpt3-standard-00029"
+        },
+        {
+          "attempt": "98069ad24a55497c858bccc392e08499",
+          "development_only": true,
+          "eligible": true,
+          "index": 30,
+          "model": "gpt-6-luna",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "552a941768140f99dc100ff232f537761f1fe26956a5f786583df2f5fa62ace3",
+            "receipt.json": "acb20eb0d084471027d942005474179aa0f285c71397a58f2a7c91c6dbb57830",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "f82dc3c1d70ebbf8250b3919b276dd6c29e17b532a5c9e8a0a03422c15744b95"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00030-gpt-6-luna-98069ad24a55497c858bccc392e08499",
+          "reason": null,
+          "request_id": "gpt3-standard-00030"
+        },
+        {
+          "attempt": "adc9d6e0f29f45549e5bcac0c70e53dd",
+          "development_only": true,
+          "eligible": true,
+          "index": 30,
+          "model": "gpt-6.1-terra",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 1,
+          "original_files_sha256": {
+            "input.jsonl": "19634a51280f3213e09bcd8e25a521d3c3718d0118855254492b014a03c2aabc",
+            "receipt.json": "ac425af81f07165d737b8793367357caffa61435cb2c2539e542ccfc5c8dba79",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "d07824b87b75de7407419032e2c657cc72394d0cee61f81cd8841c6361fa93ba"
+          },
+          "original_turn_requests": 1,
+          "raw_directory": "codex_terra_standard_sessions/00030-gpt-6.1-terra-adc9d6e0f29f45549e5bcac0c70e53dd",
+          "reason": null,
+          "request_id": "gpt3-standard-00030"
+        },
+        {
+          "attempt": "13454ed46fc3470abd2259961762c62e",
+          "development_only": true,
+          "eligible": null,
+          "index": 31,
+          "model": "gpt-6-luna",
+          "native_status": "inProgress",
+          "observed_turn_starts": 1,
+          "observed_turn_terminals": 0,
+          "original_files_sha256": {
+            "input.jsonl": "e249aac793e3a83087ade20c57699b152f8abf2bc9697a7ad3878f59aad3c6a2",
+            "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "stdout.jsonl": "5c2eb217a175809fea8670ff684928690508c7dadbe9da4d073b59a0174e5914"
+          },
+          "original_turn_requests": 1,
+          "pause_state": "sent_and_started_without_terminal_receipt",
+          "raw_directory": "codex_terra_standard_sessions/00031-gpt-6-luna-13454ed46fc3470abd2259961762c62e",
+          "reason": null,
+          "request_id": "gpt3-standard-00031",
+          "thread_id": "01a273aa-62e8-7491-8091-d99af186fa86",
+          "turn_id": "01a273aa-7a2b-7870-b4b4-b3304116618b"
+        }
+      ],
+      "eligible_by_model": {
+        "gpt-6-luna": 30,
+        "gpt-6.1-terra": 30
+      },
+      "lines": 132,
+      "path": "GPT_CODEX_TERRA_STANDARD_JOURNAL.jsonl",
+      "sha256": "17bf813d0fa8280d431e403ec192f52031cae74caf49df209a52cf0016baf47a",
+      "terminal_attempt_count": 65
+    }
+  },
+  "local_stop_verified_at_beijing": "2026-12-14T16:29:47+08:00",
+  "openai_api_new_turns_authorized": false,
+  "pending_note": "The pending user turn had already started when local processes were stopped. Server-side completion and billing were not verified.",
+  "purpose": "subscription_codex_sessions_retired_development_only_excluded_from_formal_analysis",
+  "schema": 1,
+  "source_deployment": {
+    "GPT_CODEX_TERRA_SETUP_RECOVERY.md": "82e4ee6c3d603040aba119a63d3f0e53872aec2ef77eb25814b998e918fe3042",
+    "GPT_CODEX_TERRA_SETUP_SUPERVISOR_20261214T160138.log": "3c969bf1960cc4774a2dcb76e3a1ca108e2c2f977d389b7b229107d37d9de850",
+    "GPT_CODEX_TERRA_STANDARD_DEPLOYMENT.json": "1c50abb3692026ef16afaeccd3bcf69c152a471c6f7515a268ac3e77c6776b2a"
+  },
+  "stopped_local_pids": {
+    "isolated_app_server": 11142,
+    "supervisor": 10374
+  }
+}
